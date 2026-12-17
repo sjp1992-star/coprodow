@@ -1,0 +1,13 @@
+v2: (a) FCC persistence line and (b) FCC MSE reductions from the fullprec files; everything else from the sources above, as v1
+
+retention (%): ['50', '30', '20', '10', '5', '3', '2', '1']
+(a) mean gap (h), canonical masks: [0.334, 0.556, 0.838, 1.676, 3.342, 5.586, 8.547, 17.028]
+(a) Table 4 static: [0.422, 0.425, 0.432, 0.433, 0.411, 0.426, 0.437, 0.417]  corrected: [0.994, 0.986, 0.976, 0.951, 0.922, 0.900, 0.884, 0.802]  gain: [0.573, 0.561, 0.544, 0.517, 0.510, 0.474, 0.447, 0.384]  bases: [17]
+(a) static range over valid bases: lo [0.189, 0.111, 0.175, 0.237, 0.195, 0.282, 0.313, 0.293]  hi [0.555, 0.615, 0.613, 0.608, 0.643, 0.608, 0.582, 0.557]
+(a) FCC persistence, canonical masks (full precision): [0.995, 0.987, 0.977, 0.946, 0.883, 0.829, 0.780, 0.630]  7 decimals: [0.9946364, 0.9871955, 0.9766259, 0.9462842, 0.8834974, 0.8294326, 0.7801737, 0.6298467]  checked against 432 cells of ['fcc_classical', 'fcc_deep']
+(a) Dow: static 0.443, corrected 0.707 (valid-base means of Table 1), persistence 0.6811, mean gap 9.542 h, IQR 5.250-12.003 h, median 7.300 h over 627 gaps of 628 scored assays
+(b) FCC nine classical bases x 10 masks: skill (%) [-8.0, 1.8, 5.3, 19.1, 31.7, 40.2, 48.3, 50.0]  at gap [0.333, 0.555, 0.835, 1.670, 3.330, 5.526, 8.381, 16.975]  persistence [0.995, 0.987, 0.976, 0.947, 0.897, 0.852, 0.790, 0.657]
+(b) skill (%) to 3 decimals: [-8.039, 1.767, 5.283, 19.101, 31.729, 40.171, 48.322, 50.018]; v1 inputs (bundle, 5 decimals) gave [-8.0, 1.8, 5.3, 19.1, 31.7, 40.2, 48.4, 50.1], persistence [0.995, 0.987, 0.976, 0.947, 0.897, 0.852, 0.790, 0.657]
+(b) Dow HistGBDT thinned, k = [1, 2, 3, 4, 6]: skill (%) [34.5, 18.1, 48.5, 42.2, 55.9]  at gap [9.54, 19.11, 28.63, 38.23, 57.35] h  scored [628, 314, 418, 471, 523]
+(c) FCC band: [0.005, 0.012, 0.021, 0.051, 0.068, 0.087, 0.088, 0.169]  Dow band all valid 0.387, classical + hybrid 0.141
+(d) FCC mean alpha: [0.950, 0.950, 0.950, 0.927, 0.785, 0.758, 0.764, 0.778]  Dow mean alpha (valid bases): 0.514  grid max 0.95

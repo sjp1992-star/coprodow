@@ -1,0 +1,6 @@
+
+bases: 18; per family: {'Linear': 5, 'Tree': 4, 'Hybrid': 1, 'Deep TS': 5, 'Recurrent': 3}
+selectors: 8 (['collinearity_prune', 'corr_topk', 'kiv_stability', 'lasso', 'mutual_info', 'prune_lasso', 'stability', 'tree_importance'])
+lag depths: [0, 1, 5]; Dow variables 44 (dow_fe_ablation n_feat at n_lags 0 = raw file), hourly (modal step 0 days 01:00:00); FCC variables 15 (fcc_normalized_data.csv)
+FCC ticks, canonical mask 42 (test seed 1042), first 48 h of the test period: 50% 137 labels; 1% 3 labels at [34.17, 37.67, 47.67] h
+Dow ticks, 2017-02-19 20:46 + 48 h: 7 assays at [0.0, 3.98, 11.75, 17.57, 23.32, 27.57, 36.23] h

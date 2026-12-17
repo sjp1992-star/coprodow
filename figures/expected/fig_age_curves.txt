@@ -1,0 +1,87 @@
+fig_age_curves (Figure S1 of the Supplementary Material): error against feedback age
+  produced by t5_correctors/code/src/rev_t5/t5_report.py (block bootstrap, same blocks for every base,
+  mask and rule; B = 2000; percentile 95% intervals); nine classical bases
+checked: ema_held == ema_adaptive on fcc/pooled_levels and dow/native (the Dow panels use ema_held)
+printed width 7.22 in, height 5.00 in
+
+[fcc] process=fcc by=pooled_levels: 1909377 scored steps; not drawn: 3015 (0.16%) before any value had returned
+  RMSE/sigma_y, [95% interval] for banded curves
+  bin (h)      share               pers                mr            static               ema             decay            kalman
+       0-0.25    11.85%  0.030 [0.03,0.03]             0.030             0.774  0.050 [0.05,0.05]             0.048             0.038
+    0.25-0.5      8.51%  0.059 [0.05,0.07]             0.059             0.777  0.076 [0.07,0.08]             0.074             0.066
+     0.5-1       15.65%  0.109 [0.10,0.12]             0.109             0.779  0.120 [0.11,0.13]             0.119             0.113
+       1-2       15.58%  0.212 [0.18,0.25]             0.212             0.782  0.203 [0.18,0.23]             0.201             0.202
+       2-4       15.12%  0.340 [0.28,0.41]             0.338             0.791  0.288 [0.25,0.32]             0.284             0.290
+       4-8       14.47%  0.409 [0.33,0.50]             0.405             0.800  0.325 [0.29,0.36]             0.321             0.326
+       8-16      10.62%  0.550 [0.44,0.65]             0.536             0.757  0.376 [0.33,0.42]             0.367             0.370
+      16-32       5.68%  0.719 [0.56,0.88]             0.680             0.740  0.452 [0.40,0.51]             0.430             0.432
+      32-64       1.93%  0.998 [0.77,1.23]             0.910             0.654  0.602 [0.52,0.69]             0.532             0.542
+      64-128      0.43%  0.689 [0.44,0.88]             0.675             0.720  0.465 [0.38,0.53]             0.525             0.497
+  MSE reduction vs persistence (%), [95% interval] for banded curves
+  bin (h)      share                   mr                 ema               decay              kalman
+       0-0.25    11.85%                -0.1  -184.8 [-229,-149]  -158.6 [-199,-127]               -69.7
+    0.25-0.5      8.51%                -0.0     -71.1 [-96,-53]     -62.0 [-85,-45]               -29.7
+     0.5-1       15.65%                 0.3      -22.8 [-39,-9]      -18.8 [-35,-5]                -8.6
+       1-2       15.58%                 0.8         7.5 [-8,21]         9.7 [-6,23]                 9.3
+       2-4       15.12%                 1.6        28.1 [12,40]        29.8 [13,41]                26.7
+       4-8       14.47%                 2.0        36.7 [14,51]        38.2 [15,52]                36.2
+       8-16      10.62%                 4.9        53.0 [35,64]        55.2 [38,65]                54.4
+      16-32       5.68%                10.3        60.3 [46,68]        64.1 [49,72]                63.8
+      32-64       1.93%                16.7        63.5 [46,75]        71.5 [57,80]                70.5
+      64-128      0.43%                 4.1         54.1 [9,67]       40.8 [-31,68]                47.3
+  off the axis of the lower panel (triangles): ema at 0.177 h: -185%, decay at 0.177 h: -159%
+  bins below 1% of the scored steps (shaded): 64-128 h (0.43%)
+
+[dow] process=dow_thin by=pooled_k1-6: 271296 scored steps; not drawn: 1107 (0.41%) before any value had returned
+  RMSE/sigma_y, [95% interval] for banded curves
+  bin (h)      share               pers                mr            static               ema             decay            kalman
+       1-2        1.24%  0.433 [0.11,0.76]             0.439             1.159  0.707 [0.26,1.06]             0.723             0.821
+       2-4        2.33%  0.935 [0.32,1.46]             0.932             1.313  1.012 [0.43,1.50]             1.022             1.062
+       4-8       16.32%  0.616 [0.40,0.83]             0.601             0.656  0.555 [0.38,0.73]             0.549             0.553
+       8-16      23.71%  0.685 [0.51,0.85]             0.644             0.616  0.561 [0.44,0.68]             0.550             0.545
+      16-32      29.39%  0.778 [0.60,0.97]             0.717             0.609  0.583 [0.46,0.71]             0.568             0.561
+      32-64      21.22%  0.782 [0.66,0.92]             0.744             0.604  0.607 [0.49,0.72]             0.582             0.582
+      64-128      5.31%  1.018 [0.75,1.28]             0.962             0.671  0.784 [0.56,1.03]             0.697             0.716
+     128-inf      0.07%  0.681 [0.40,0.75]             1.374             0.581  0.544 [0.35,0.60]             0.555             0.578
+  MSE reduction vs persistence (%), [95% interval] for banded curves
+  bin (h)      share                   mr                 ema               decay              kalman
+       1-2        1.24%                -2.8   -171.3 [-1486,37]   -185.4 [-1554,38]              -270.7
+       2-4        2.33%                 0.7      -18.3 [-182,7]      -20.7 [-173,5]               -30.3
+       4-8       16.32%                 4.6        18.2 [-8,40]        20.2 [-4,40]                19.0
+       8-16      23.71%                11.6        32.3 [14,45]        35.0 [17,46]                36.2
+      16-32      29.39%                15.1        43.4 [31,52]        46.2 [32,55]                47.4
+      32-64      21.22%                 9.3        38.9 [25,51]        43.9 [32,55]                43.8
+      64-128      5.31%                10.7        40.3 [25,57]        52.9 [36,63]                50.3
+     128-inf      0.07%              -306.5        33.9 [17,35]       30.5 [-35,89]                24.7
+  off the axis of the lower panel (triangles): mr at 181 h: -307%, ema at 1.41 h: -171%, decay at 1.41 h: -185%, kalman at 1.41 h: -271%
+  bins below 1% of the scored steps (shaded): 128-inf h (0.07%)
+  native Dow cadence alone, open diamonds with bars in (b,d): process=dow by=native rule=ema_adaptive; 16956 scored steps; not drawn: 27 (0.16%) before any value had returned
+  drawn at 1.202 x the bin centre (inside the bin); every bin holds >= 1% of the native steps
+  bin (h)      share    RMSE/sigma_y [95% interval]   MSE reduction vs persistence (%) [95% interval]
+       1-2        3.98%   0.595 [0.228, 0.844]        -92.9 [-1475.5, +56.5]
+       2-4        4.94%   0.960 [0.398, 1.713]         +4.8 [-44.0, +37.6]
+       4-8       46.34%   0.402 [0.319, 0.504]        +31.9 [+3.8, +48.0]
+       8-16      35.19%   0.542 [0.427, 0.659]        +16.4 [-3.0, +33.9]
+      16-32       7.64%   0.372 [0.291, 0.436]        +35.3 [-2.5, +58.0]
+      32-64       1.75%   0.878 [0.292, 1.324]        -55.9 [-1943.9, +41.9]
+  bars cut at the frame: (d) 1-2 h [-1476, 56.55]; (d) 32-64 h [-1944, 41.94]
+
+caption (suggested for the native points): open diamonds with bars, the training-calibrated EMA at the native Dow cadence alone, with 95% intervals
+
+text check (Section 4, 'Error against feedback age'), recomputed from the file:
+  FCC EMA 0.5-1 h: -22.8% [-39.3, -8.5]
+  FCC EMA 1-2 h: +7.5% [-8.1, +21.0]
+  FCC EMA 2-4 h: +28.1% [+11.7, +39.8]
+  FCC EMA 8-16 h: +53.0% [+35.2, +63.8]
+  FCC EMA 16-32 h: +60.3% [+45.6, +67.9]
+  FCC EMA 32-64 h: +63.5% [+45.6, +75.2]
+  Dow native: share of scored assays aged 4-16 h 81.5%
+  Dow native EMA 4-8 h: +31.9% [+3.8, +48.0]
+  Dow native EMA 8-16 h: +16.4% [-3.0, +33.9]
+  Dow pooled EMA (alpha held) 4-8 h: +18.2% [-8.0, +39.6]
+  Dow pooled EMA (alpha held) 16-32 h: +43.4% [+30.9, +52.1]
+  Dow pooled EMA (alpha held) 32-64 h: +38.9% [+25.5, +51.1]
+  Dow pooled EMA (alpha held) 64-128 h: +40.3% [+25.2, +56.6]
+  fcc: mean-reverting persistence, max over bins with >= 1% of steps: 16.7%
+  dow: mean-reverting persistence, max over bins with >= 1% of steps: 15.1%
+  age-aware rules minus EMA, percentage points: FCC 16-64 h +3.5 to +7.9; Dow pooled >= 8 h, bins with >= 1% of steps +2.7 to +12.5; all bins >= 8 h -9.2 to +12.5

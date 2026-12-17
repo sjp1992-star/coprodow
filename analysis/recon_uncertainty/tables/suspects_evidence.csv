@@ -1,0 +1,19 @@
+quantity,timestamp,value
+ratio_to_train_max,2017-07-12 08:00:00,3.859890609038111
+ratio_to_neighbours,2017-07-12 08:00:00,8.7238677810309
+prev_gap_h,2017-07-12 08:00:00,11.534448545280156
+next_gap_h,2017-07-12 08:00:00,1.0
+max_abs_z_at_suspect,2017-07-12 08:00:00,9.118806576646245
+lag_features_complete,2017-07-12 08:00:00,0.0
+ratio_to_train_max,2017-07-30 20:00:00,1.9572652858648243
+ratio_to_neighbours,2017-07-30 20:00:00,5.829773543017096
+prev_gap_h,2017-07-30 20:00:00,12.733338578112123
+next_gap_h,2017-07-30 20:00:00,1.0
+max_abs_z_at_suspect,2017-07-30 20:00:00,9.064071520209536
+lag_features_complete,2017-07-30 20:00:00,1.0
+max_abs_z_excl_x39,2017-07-12 08:00:00,1.98
+validation_percentile_of_max_abs_z_excl_x39,2017-07-12 08:00:00,14.0
+max_abs_z_excl_x39,2017-07-30 20:00:00,3.24
+validation_percentile_of_max_abs_z_excl_x39,2017-07-30 20:00:00,76.0
+x39_z_median_validation,,9.06
+x39_share_z_above_3_validation,,0.95

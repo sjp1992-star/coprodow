@@ -1,0 +1,31 @@
+panel,row,column,key,value,printed
+,every assay,Mean gap (h),k1/gap_mean_h,9.5422647528,9.5
+,every assay,Median gap (h),k1/gap_median_h,7.2997222222,7.3
+,every assay,Scored,k1/n_scored,628,628
+,every assay,Calibrated EMA R^{2},k1/ema_r2,0.7913030371,0.791
+,every assay,Persistence R^{2},k1/persistence_r2,0.6811378364,0.681
+,every assay,MSE red. (%),k1/mse_reduction_pct,34.5494741212,+34.5
+,every 2nd,Mean gap (h),k2/gap_mean_h,19.1086261981,19.1
+,every 2nd,Median gap (h),k2/gap_median_h,16.0019444444,16.0
+,every 2nd,Scored,k2/n_scored,314,314
+,every 2nd,Calibrated EMA R^{2},k2/ema_r2,0.7772895625,0.777
+,every 2nd,Persistence R^{2},k2/persistence_r2,0.7280822971,0.728
+,every 2nd,MSE red. (%),k2/mse_reduction_pct,18.0963816843,+18.1
+,every 3rd,Mean gap (h),k3/gap_mean_h,28.6267942584,28.6
+,every 3rd,Median gap (h),k3/gap_median_h,24.2083333333,24.2
+,every 3rd,Scored,k3/n_scored,418,418
+,every 3rd,Calibrated EMA R^{2},k3/ema_r2,0.7862855281,0.786
+,every 3rd,Persistence R^{2},k3/persistence_r2,0.5852695436,0.585
+,every 3rd,MSE red. (%),k3/mse_reduction_pct,48.4690674043,+48.5
+,every 4th,Mean gap (h),k4/gap_mean_h,38.2307692308,38.2
+,every 4th,Median gap (h),k4/gap_median_h,31.3663888889,31.4
+,every 4th,Scored,k4/n_scored,471,471
+,every 4th,Calibrated EMA R^{2},k4/ema_r2,0.7508231041,0.751
+,every 4th,Persistence R^{2},k4/persistence_r2,0.5688091078,0.569
+,every 4th,MSE red. (%),k4/mse_reduction_pct,42.2119296905,+42.2
+,every 6th,Mean gap (h),k6/gap_mean_h,57.3461538462,57.3
+,every 6th,Median gap (h),k6/gap_median_h,47.8702777778,47.9
+,every 6th,Scored,k6/n_scored,523,523
+,every 6th,Calibrated EMA R^{2},k6/ema_r2,0.6948260766,0.695
+,every 6th,Persistence R^{2},k6/persistence_r2,0.3083193573,0.308
+,every 6th,MSE red. (%),k6/mse_reduction_pct,55.8793604237,+55.9

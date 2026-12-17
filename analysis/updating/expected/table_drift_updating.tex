@@ -1,0 +1,40 @@
+\begin{table}[htbp]
+  \centering
+  \caption{Model updating against the paper's static base with training-calibrated EMA under injected drift. Entries are the change in deployment MSE in percent (negative: updating better), averaged over the feedback masks (FCC: three canonical masks; Dow, every assay: one record; Dow, every 4th assay: three offsets); the $R^{2}$ rows give the reference, computed on the drifted target (a drift that adds variance can raise it). For every 4th Dow assay the base is retrained and $\hat{\alpha}$ re-selected on the thinned training labels, whereas the thinned schedules of Section~4.3 of the main text keep the base and hold $\hat{\alpha}$ at $0.50$; in both, only the assays not returned are scored. All hyperparameters are selected on training data. $^{a}$Every method and its reference carry the same innovation clip (three robust standard deviations); the $R^{2}$ is that of the clipped EMA. $^{b}$Relative to static HistGBDT with EMA.}
+  \label{tab:supp_drift_main}
+  \footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Method & No drift & Offset step & Gain $+50\%$ & Gain $-50\%$ & Drift $+100\%$ & Drift $-100\%$ & Outliers$^{a}$ \\
+\midrule
+\multicolumn{8}{l}{\textit{FCC, 10\% (1.7\,h)}} \\
+\quad $R^2$, static PLS + EMA & 0.952 & 0.953 & 0.960 & 0.937 & 0.961 & 0.931 & 0.934 \\
+\quad $R^2$, static HistGBDT + EMA & 0.950 & 0.952 & 0.956 & 0.940 & 0.956 & 0.934 & 0.935 \\
+\quad EW-RPLS & $+18$ & $+19$ & $+28$ & $+1$ & $+22$ & $-4$ & $+27$ \\
+\quad MW-PLS & $+44$ & $+50$ & $+56$ & $+18$ & $+49$ & $+12$ & $+70$ \\
+\quad MW-HistGBDT$^{b}$ & $+464$ & $+824$ & $+526$ & $+424$ & $+505$ & $+408$ & $+407$ \\
+\addlinespace
+\multicolumn{8}{l}{\textit{FCC, 1\% (17\,h)}} \\
+\quad $R^2$, static PLS + EMA & 0.829 & 0.834 & 0.829 & 0.768 & 0.821 & 0.719 & 0.794 \\
+\quad $R^2$, static HistGBDT + EMA & 0.822 & 0.831 & 0.801 & 0.794 & 0.788 & 0.761 & 0.792 \\
+\quad EW-RPLS & $+33$ & $+71$ & $+19$ & $+18$ & $+11$ & $+3$ & $+22$ \\
+\quad MW-PLS & $+58$ & $+94$ & $+41$ & $+33$ & $+30$ & $+11$ & $+30$ \\
+\quad MW-HistGBDT$^{b}$ & $+95$ & $+482$ & $+59$ & $+114$ & $+55$ & $+102$ & $+79$ \\
+\addlinespace
+\multicolumn{8}{l}{\textit{Dow, every assay (9.5\,h)}} \\
+\quad $R^2$, static PLS + EMA & 0.731 & 0.834 & 0.799 & 0.638 & 0.826 & 0.573 & 0.683 \\
+\quad $R^2$, static HistGBDT + EMA & 0.791 & 0.871 & 0.837 & 0.724 & 0.855 & 0.679 & 0.743 \\
+\quad EW-RPLS & $+13$ & $+14$ & $+22$ & $+2$ & $+24$ & $-4$ & $+10$ \\
+\quad MW-PLS & $+45$ & $+47$ & $+55$ & $+30$ & $+59$ & $+22$ & $+83$ \\
+\quad MW-HistGBDT$^{b}$ & $+37$ & $+115$ & $+49$ & $+35$ & $+47$ & $+30$ & $+11$ \\
+\addlinespace
+\multicolumn{8}{l}{\textit{Dow, every 4th assay (38\,h)}} \\
+\quad $R^2$, static PLS + EMA & 0.555 & 0.723 & 0.668 & 0.393 & 0.716 & 0.253 & 0.490 \\
+\quad $R^2$, static HistGBDT + EMA & 0.702 & 0.810 & 0.751 & 0.612 & 0.762 & 0.539 & 0.659 \\
+\quad EW-RPLS & $+9$ & $+13$ & $+13$ & $-3$ & $+13$ & $-10$ & $+14$ \\
+\quad MW-PLS & $+6$ & $+23$ & $+15$ & $-4$ & $+16$ & $-14$ & $+16$ \\
+\quad MW-HistGBDT$^{b}$ & $+4$ & $+81$ & $+10$ & $-1$ & $+8$ & $-5$ & $-8$ \\
+\bottomrule
+  \end{tabular*}
+\end{table}

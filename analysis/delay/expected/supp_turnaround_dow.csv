@@ -1,0 +1,129 @@
+panel,row,column,key,value,printed
+,"0 and 1 h (main text, D=1)",Algorithm 1,fixed_0h/newest,0.7384742000,0.738
+,"0 and 1 h (main text, D=1)",Arrival,fixed_0h/arrival,=,=
+,"0 and 1 h (main text, D=1)",Sampling,fixed_0h/sampled,=,=
+,"0 and 1 h (main text, D=1)",Band,fixed_0h/band,0.1409870000,0.141
+,"0 and 1 h (main text, D=1)",Persistence,fixed_0h/persistence,0.6811380000,0.681
+,"0 and 1 h (main text, D=1)",Margin,fixed_0h/margin,0.0573362000,0.057
+,"0 and 1 h (main text, D=1)",Out of order (%),fixed_0h/out_of_order,0.0000000000,0
+,"0 and 1 h (main text, D=1)",Age (h),fixed_0h/age_mean_h,9.5423000000,9.5
+,2 h,Algorithm 1,fixed_2h/newest,0.7240087667,0.724
+,2 h,Arrival,fixed_2h/arrival,0.7219439000,0.722
+,2 h,Sampling,fixed_2h/sampled,0.7219439000,0.722
+,2 h,Band,fixed_2h/band,0.1694990000,0.169
+,2 h,Persistence,fixed_2h/persistence,0.6670040000,0.667
+,2 h,Margin,fixed_2h/margin,0.0570047667,0.057
+,2 h,Out of order (%),fixed_2h/out_of_order,0.0000000000,0
+,2 h,Age (h),fixed_2h/age_mean_h,9.7402000000,9.7
+,4 h,Algorithm 1,fixed_4h/newest,0.6810131333,0.681
+,4 h,Arrival,fixed_4h/arrival,0.6744420333,0.674
+,4 h,Sampling,fixed_4h/sampled,0.6744420333,0.674
+,4 h,Band,fixed_4h/band,0.2429130000,0.243
+,4 h,Persistence,fixed_4h/persistence,0.5944600000,0.594
+,4 h,Margin,fixed_4h/margin,0.0865531333,0.087
+,4 h,Out of order (%),fixed_4h/out_of_order,0.0000000000,0
+,4 h,Age (h),fixed_4h/age_mean_h,10.1559000000,10.2
+,8 h,Algorithm 1,fixed_8h/newest,0.6419129333,0.642
+,8 h,Arrival,fixed_8h/arrival,0.6277147000,0.628
+,8 h,Sampling,fixed_8h/sampled,0.6277147000,0.628
+,8 h,Band,fixed_8h/band,0.2570623333,0.257
+,8 h,Persistence,fixed_8h/persistence,0.4706070000,0.471
+,8 h,Margin,fixed_8h/margin,0.1713059333,0.171
+,8 h,Out of order (%),fixed_8h/out_of_order,0.0000000000,0
+,8 h,Age (h),fixed_8h/age_mean_h,14.1702000000,14.2
+,12 h,Algorithm 1,fixed_12h/newest,0.6169434667,0.617
+,12 h,Arrival,fixed_12h/arrival,0.6077332667,0.608
+,12 h,Sampling,fixed_12h/sampled,0.6077332667,0.608
+,12 h,Band,fixed_12h/band,0.2559843333,0.256
+,12 h,Persistence,fixed_12h/persistence,0.4409890000,0.441
+,12 h,Margin,fixed_12h/margin,0.1759544667,0.176
+,12 h,Out of order (%),fixed_12h/out_of_order,0.0000000000,0
+,12 h,Age (h),fixed_12h/age_mean_h,18.1969000000,18.2
+,24 h,Algorithm 1,fixed_24h/newest,0.5808907000,0.581
+,24 h,Arrival,fixed_24h/arrival,0.5655499667,0.566
+,24 h,Sampling,fixed_24h/sampled,0.5655499667,0.566
+,24 h,Band,fixed_24h/band,0.2352150000,0.235
+,24 h,Persistence,fixed_24h/persistence,0.2318830000,0.232
+,24 h,Margin,fixed_24h/margin,0.3490077000,0.349
+,24 h,Out of order (%),fixed_24h/out_of_order,0.0000000000,0
+,24 h,Age (h),fixed_24h/age_mean_h,30.3398000000,30.3
+,"Log-normal, 2 h, sigma=0.5",Algorithm 1,lognorm_med2h_s0.5/newest,0.7103657800,0.710
+,"Log-normal, 2 h, sigma=0.5",Arrival,lognorm_med2h_s0.5/arrival,0.7074577933,0.707
+,"Log-normal, 2 h, sigma=0.5",Sampling,lognorm_med2h_s0.5/sampled,0.7076287000,0.708
+,"Log-normal, 2 h, sigma=0.5",Band,lognorm_med2h_s0.5/band,0.1820764667,0.182
+,"Log-normal, 2 h, sigma=0.5",Persistence,lognorm_med2h_s0.5/persistence,0.6431637333,0.643
+,"Log-normal, 2 h, sigma=0.5",Margin,lognorm_med2h_s0.5/margin,0.0672020467,0.067
+,"Log-normal, 2 h, sigma=0.5",Out of order (%),lognorm_med2h_s0.5/out_of_order,1.0084666667,1
+,"Log-normal, 2 h, sigma=0.5",Age (h),lognorm_med2h_s0.5/age_mean_h,9.8598133333,9.9
+,"Log-normal, 2 h, sigma=1.0",Algorithm 1,lognorm_med2h_s1.0/newest,0.7083795133,0.708
+,"Log-normal, 2 h, sigma=1.0",Arrival,lognorm_med2h_s1.0/arrival,0.7016139733,0.702
+,"Log-normal, 2 h, sigma=1.0",Sampling,lognorm_med2h_s1.0/sampled,0.7054653133,0.705
+,"Log-normal, 2 h, sigma=1.0",Band,lognorm_med2h_s1.0/band,0.1787892667,0.179
+,"Log-normal, 2 h, sigma=1.0",Persistence,lognorm_med2h_s1.0/persistence,0.6290795333,0.629
+,"Log-normal, 2 h, sigma=1.0",Margin,lognorm_med2h_s1.0/margin,0.0792999800,0.079
+,"Log-normal, 2 h, sigma=1.0",Out of order (%),lognorm_med2h_s1.0/out_of_order,7.1018000000,7
+,"Log-normal, 2 h, sigma=1.0",Age (h),lognorm_med2h_s1.0/age_mean_h,10.5407733333,10.5
+,"Log-normal, 4 h, sigma=0.5",Algorithm 1,lognorm_med4h_s0.5/newest,0.6820485333,0.682
+,"Log-normal, 4 h, sigma=0.5",Arrival,lognorm_med4h_s0.5/arrival,0.6752978867,0.675
+,"Log-normal, 4 h, sigma=0.5",Sampling,lognorm_med4h_s0.5/sampled,0.6775598733,0.678
+,"Log-normal, 4 h, sigma=0.5",Band,lognorm_med4h_s0.5/band,0.2249640000,0.225
+,"Log-normal, 4 h, sigma=0.5",Persistence,lognorm_med4h_s0.5/persistence,0.5841942000,0.584
+,"Log-normal, 4 h, sigma=0.5",Margin,lognorm_med4h_s0.5/margin,0.0978543333,0.098
+,"Log-normal, 4 h, sigma=0.5",Out of order (%),lognorm_med4h_s0.5/out_of_order,4.6284666667,5
+,"Log-normal, 4 h, sigma=0.5",Age (h),lognorm_med4h_s0.5/age_mean_h,11.0881600000,11.1
+,"Log-normal, 4 h, sigma=1.0",Algorithm 1,lognorm_med4h_s1.0/newest,0.6798279467,0.680
+,"Log-normal, 4 h, sigma=1.0",Arrival,lognorm_med4h_s1.0/arrival,0.6684926467,0.668
+,"Log-normal, 4 h, sigma=1.0",Sampling,lognorm_med4h_s1.0/sampled,0.6765965533,0.677
+,"Log-normal, 4 h, sigma=1.0",Band,lognorm_med4h_s1.0/band,0.2145106667,0.215
+,"Log-normal, 4 h, sigma=1.0",Persistence,lognorm_med4h_s1.0/persistence,0.5656008000,0.566
+,"Log-normal, 4 h, sigma=1.0",Margin,lognorm_med4h_s1.0/margin,0.1142271467,0.114
+,"Log-normal, 4 h, sigma=1.0",Out of order (%),lognorm_med4h_s1.0/out_of_order,15.4034666667,15
+,"Log-normal, 4 h, sigma=1.0",Age (h),lognorm_med4h_s1.0/age_mean_h,12.1990200000,12.2
+,"Log-normal, 8 h, sigma=0.5",Algorithm 1,lognorm_med8h_s0.5/newest,0.6433272200,0.643
+,"Log-normal, 8 h, sigma=0.5",Arrival,lognorm_med8h_s0.5/arrival,0.6363355200,0.636
+,"Log-normal, 8 h, sigma=0.5",Sampling,lognorm_med8h_s0.5/sampled,0.6391016800,0.639
+,"Log-normal, 8 h, sigma=0.5",Band,lognorm_med8h_s0.5/band,0.2682794000,0.268
+,"Log-normal, 8 h, sigma=0.5",Persistence,lognorm_med8h_s0.5/persistence,0.5010326667,0.501
+,"Log-normal, 8 h, sigma=0.5",Margin,lognorm_med8h_s0.5/margin,0.1422945533,0.142
+,"Log-normal, 8 h, sigma=0.5",Out of order (%),lognorm_med8h_s0.5/out_of_order,12.4734000000,12
+,"Log-normal, 8 h, sigma=0.5",Age (h),lognorm_med8h_s0.5/age_mean_h,14.5184400000,14.5
+,"Log-normal, 8 h, sigma=1.0",Algorithm 1,lognorm_med8h_s1.0/newest,0.6494647133,0.649
+,"Log-normal, 8 h, sigma=1.0",Arrival,lognorm_med8h_s1.0/arrival,0.6252453133,0.625
+,"Log-normal, 8 h, sigma=1.0",Sampling,lognorm_med8h_s1.0/sampled,0.6422498867,0.642
+,"Log-normal, 8 h, sigma=1.0",Band,lognorm_med8h_s1.0/band,0.2641034000,0.264
+,"Log-normal, 8 h, sigma=1.0",Persistence,lognorm_med8h_s1.0/persistence,0.4998675333,0.500
+,"Log-normal, 8 h, sigma=1.0",Margin,lognorm_med8h_s1.0/margin,0.1495971800,0.150
+,"Log-normal, 8 h, sigma=1.0",Out of order (%),lognorm_med8h_s1.0/out_of_order,26.9531333333,27
+,"Log-normal, 8 h, sigma=1.0",Age (h),lognorm_med8h_s1.0/age_mean_h,15.4898733333,15.5
+,10% lost,Algorithm 1,loss10_fixed_0h/newest,0.7285766533,0.729
+,10% lost,Arrival,loss10_fixed_0h/arrival,=,=
+,10% lost,Sampling,loss10_fixed_0h/sampled,=,=
+,10% lost,Band,loss10_fixed_0h/band,0.1456479333,0.146
+,10% lost,Persistence,loss10_fixed_0h/persistence,0.6608494000,0.661
+,10% lost,Margin,loss10_fixed_0h/margin,0.0677272533,0.068
+,10% lost,Out of order (%),loss10_fixed_0h/out_of_order,0.0000000000,0
+,10% lost,Age (h),loss10_fixed_0h/age_mean_h,10.5530733333,10.6
+,30% lost,Algorithm 1,loss30_fixed_0h/newest,0.7061461267,0.706
+,30% lost,Arrival,loss30_fixed_0h/arrival,=,=
+,30% lost,Sampling,loss30_fixed_0h/sampled,=,=
+,30% lost,Band,loss30_fixed_0h/band,0.1810514000,0.181
+,30% lost,Persistence,loss30_fixed_0h/persistence,0.6200238000,0.620
+,30% lost,Margin,loss30_fixed_0h/margin,0.0861223267,0.086
+,30% lost,Out of order (%),loss30_fixed_0h/out_of_order,0.0000000000,0
+,30% lost,Age (h),loss30_fixed_0h/age_mean_h,13.6671333333,13.7
+,50% lost,Algorithm 1,loss50_fixed_0h/newest,0.6684632267,0.668
+,50% lost,Arrival,loss50_fixed_0h/arrival,=,=
+,50% lost,Sampling,loss50_fixed_0h/sampled,=,=
+,50% lost,Band,loss50_fixed_0h/band,0.2138667333,0.214
+,50% lost,Persistence,loss50_fixed_0h/persistence,0.5282498667,0.528
+,50% lost,Margin,loss50_fixed_0h/margin,0.1402133600,0.140
+,50% lost,Out of order (%),loss50_fixed_0h/out_of_order,0.0000000000,0
+,50% lost,Age (h),loss50_fixed_0h/age_mean_h,19.3311866667,19.3
+,"30% lost, log-normal 4 h, sigma=0.5",Algorithm 1,loss30_lognorm_med4h_s0.5/newest,0.6470422600,0.647
+,"30% lost, log-normal 4 h, sigma=0.5",Arrival,loss30_lognorm_med4h_s0.5/arrival,0.6417545867,0.642
+,"30% lost, log-normal 4 h, sigma=0.5",Sampling,loss30_lognorm_med4h_s0.5/sampled,0.6428605533,0.643
+,"30% lost, log-normal 4 h, sigma=0.5",Band,loss30_lognorm_med4h_s0.5/band,0.2672099333,0.267
+,"30% lost, log-normal 4 h, sigma=0.5",Persistence,loss30_lognorm_med4h_s0.5/persistence,0.5126442000,0.513
+,"30% lost, log-normal 4 h, sigma=0.5",Margin,loss30_lognorm_med4h_s0.5/margin,0.1343980600,0.134
+,"30% lost, log-normal 4 h, sigma=0.5",Out of order (%),loss30_lognorm_med4h_s0.5/out_of_order,3.3844000000,3
+,"30% lost, log-normal 4 h, sigma=0.5",Age (h),loss30_lognorm_med4h_s0.5/age_mean_h,15.1717866667,15.2

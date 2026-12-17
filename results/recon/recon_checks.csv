@@ -1,0 +1,55 @@
+block,split,metric,value,definition
+A,train,rows,10188.0,released rows
+A,train,frac_rows_exact,0.9470946211228897,"recovered values, re-interpolated and re-rounded"
+A,train,max_dev_units,3.0029716491242198,largest |re-rounded - released| in units of the 6th s.f.
+B,train,s_star,0.48184255496210726,"run-level Chebyshev slack s* (worst row at (1 + s*) u), worst run"
+B,train,chebyshev_max_dev_tolerances,1.4818425573531442,"Chebyshev fit, largest |interp - y| / u before rounding; exact needs <= 1"
+B,train,chebyshev_max_dev_units,0.8822407959740987,"same, in units of the 6th s.f."
+B,train,stage2_frac_rows_exact,0.8641539065567334,stage-2 values re-rounded: share of rows exact (= rows_exact in alternatives_meta.csv)
+C,train,straddle_assays,1391.0,between-hour assays (collapsed straddle pairs)
+C,train,frac_on_lab_grid,0.9863407620416966,value within 1e-3 of the 0.1 reporting grid; chance 2%
+C,train,frac_within_6s_of_minute,0.5535585909417685,time within 6 s of a whole minute; chance 20%
+C,train,frac_within_6s_of_quarter_hour,0.304097771387491,time within 6 s of a quarter hour; chance 1.3%
+D,train,assays,1710.0,recovered assays
+D,train,width_le_5s,1586.0,measured width (an inner bound) of the feasible interval at most 5 s (bisection resolution)
+D,train,width_lt_30s,1638.0,feasible interval narrower than 30 s
+D,train,width_le_1min,1643.0,feasible interval at most 1 min wide
+D,train,width_ge_1h,55.0,"feasible interval of an hour or more (>= 59.5 min; an edge at a neighbouring grid row sits 1e-6 h inside it, so a full hour shows as 59.9999 min; nearest widths either side: 58.8281 and 59.9999)"
+D,train,width_gt_2h,4.0,feasible interval longer than two hours (measured width > 120 min; measured widths are inner bounds)
+D,train,width_max_min,299.9998799999594,widest feasible interval (min)
+D,train,interval_at_2u,12.0,the scan finds no feasible time at the exact bounds; interval at 2u
+D,train,line_dev_median_all,16916.581233997418,best single straight line through both pieces (Chebyshev): worst-row miss in u; median over all assays
+D,train,single_line_fits,0.0,assays whose two pieces one straight line reproduces within u (rounding-tie artefacts): 
+D,train,ge_1h_close_or_one_row,53.0,"of the >= 1 h intervals: neighbour < 2 h away, or a single other grid row on one side"
+D,train,ge_1h_nearly_collinear,2.0,"of the >= 1 h intervals: neither; 2 weak corners (single line misses by 1.44-1.59 u), 0 rounding-tie artefacts (one line fits)"
+D,train,1min_to_1h,12.0,intervals wider than 1 min and shorter than 1 h; close or one-row: 0; single line misses by 7.59-441.0 u
+D,train,le_5s_line_dev_min,1233.3372299679265,intervals of at most 5 s: smallest single-line miss in u (median 17410 u)
+A,val,rows,5959.0,released rows
+A,val,frac_rows_exact,0.9253230407786541,"recovered values, re-interpolated and re-rounded"
+A,val,max_dev_units,5.1,largest |re-rounded - released| in units of the 6th s.f.
+B,val,s_star,0.5382088777558267,"run-level Chebyshev slack s* (worst row at (1 + s*) u), worst run"
+B,val,chebyshev_max_dev_tolerances,1.5382089046056537,"Chebyshev fit, largest |interp - y| / u before rounding; exact needs <= 1"
+B,val,chebyshev_max_dev_units,0.7691044523028269,"same, in units of the 6th s.f."
+B,val,stage2_frac_rows_exact,0.9832186608491358,stage-2 values re-rounded: share of rows exact (= rows_exact in alternatives_meta.csv)
+C,val,straddle_assays,601.0,between-hour assays (collapsed straddle pairs)
+C,val,frac_on_lab_grid,0.9900166389351082,value within 1e-3 of the 0.01 reporting grid; chance 20%
+C,val,frac_within_6s_of_minute,0.5773710482529119,time within 6 s of a whole minute; chance 20%
+C,val,frac_within_6s_of_quarter_hour,0.2928452579034942,time within 6 s of a quarter hour; chance 1.3%
+D,val,assays,756.0,recovered assays
+D,val,width_le_5s,690.0,measured width (an inner bound) of the feasible interval at most 5 s (bisection resolution)
+D,val,width_lt_30s,707.0,feasible interval narrower than 30 s
+D,val,width_le_1min,708.0,feasible interval at most 1 min wide
+D,val,width_ge_1h,40.0,"feasible interval of an hour or more (>= 59.5 min; an edge at a neighbouring grid row sits 1e-6 h inside it, so a full hour shows as 59.9999 min; nearest widths either side: 7.3438 and 59.9999)"
+D,val,width_gt_2h,4.0,feasible interval longer than two hours (measured width > 120 min; measured widths are inner bounds)
+D,val,width_max_min,419.999880000014,widest feasible interval (min)
+D,val,interval_at_2u,38.0,the scan finds no feasible time at the exact bounds; interval at 2u
+D,val,line_dev_median_all,19746.802371541606,best single straight line through both pieces (Chebyshev): worst-row miss in u; median over all assays
+D,val,single_line_fits,6.0,assays whose two pieces one straight line reproduces within u (rounding-tie artefacts): 2017-04-07 22:00:00; 2017-04-07 23:00:00; 2017-04-08 00:00:00; 2017-04-08 01:00:00; 2017-07-04 02:00:00; 2017-07-04 05:00:00
+D,val,ge_1h_close_or_one_row,37.0,"of the >= 1 h intervals: neighbour < 2 h away, or a single other grid row on one side"
+D,val,ge_1h_nearly_collinear,3.0,"of the >= 1 h intervals: neither; 1 weak corners (single line misses by 2.73-2.73 u), 2 rounding-tie artefacts (one line fits)"
+D,val,1min_to_1h,8.0,intervals wider than 1 min and shorter than 1 h; close or one-row: 0; single line misses by 27.50-294.1 u
+D,val,le_5s_line_dev_min,1189.1000000001206,intervals of at most 5 s: smallest single-line miss in u (median 21161 u)
+E,val,gaps_other,751.0,validation gaps other than the four that touch a suspect
+E,val,gaps_le_1h,16.0,"of these, at most 1 h"
+E,val,frac_gaps_le_1h,0.02130492676431425,share at most 1 h
+E,val,gaps_le_1h03,18.0,"of these, at most 1 h 3 min (two are 1 h 2 s and 1 h 24 s)"

@@ -1,0 +1,4 @@
+block,first_window,last_window,n_windows,first_target_row,last_target_row
+training,0,83191,83192,9,83200
+validation,83192,93590,10399,83201,93599
+test,93591,103990,10400,93600,103999

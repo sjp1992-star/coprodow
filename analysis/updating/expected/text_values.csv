@@ -1,0 +1,16 @@
+key,printed,value,definition
+updating_worse,52 of the 60 comparisons under injected drift,52,"Table S24 cells under injected drift (5 drift columns x 4 settings x EW-RPLS, MW-PLS and MW-HistGBDT) where updating alone has a higher MSE than the EMA"
+exceptions_not_gain_decrease,all exceptions but one were gain decreases,1,"Table S24 cells where updating is better, other than the gain -50% and drift -100% columns"
+a_dow_pls_negative,"On Dow with the PLS base, where $a<0$",True,"a of the EMA, Dow with PLS, both settings"
+threshold_rise,rose by more than roughly $60$--$370\%$,60-369,"gain rise beyond which updating alone overtakes the EMA, lowest and highest over the settings of the sweep other than 20 min (gain steps; settings where it does not overtake within the sweep left out), rounded to 5"
+threshold_fall,fell by more than roughly $15$--$85\%$,15-86,the same for a gain fall
+only_dense_any,"at every size only when labels returned on average every $20$\,min",True,threshold 0 in both directions for both scenarios only at 50% FCC retention
+sweep_no_drift_worse,updating alone is worse than the EMA in every setting of the sweep except $50\%$ FCC retention,True,"the same, read at m = 0"
+ema_worse_than_static_outliers,with either base the corrected model was then worse than the uncorrected one,True,"unclipped EMA against the static base under outliers, every setting, base and mask"
+others_fail_too,persistence and the PLS updating methods failed in the same way,True,"R2 below zero under outliers for persistence, EW-RPLS and MW-PLS at FCC 10% and 1%"
+mwgb_less_affected,"while moving-window HistGBDT, refitted at most once a day, was less affected",0.4340-0.7109,"R2 of MW-HistGBDT under outliers without the clip, four settings; its MSE is below the unclipped EMA's in every setting and mask"
+clip_cost_pct,at a cost of up to $10.3\%$ in MSE on clean data,0.01-10.28,"MSE change of the clipped against the unclipped EMA without outliers, eight settings and bases (%)"
+clipped_updating_worse,updating was worse than the EMA in 11 of the 12 comparisons,11,outlier column of Table S24
+masks,"(FCC: three canonical masks; Dow, every assay: one record; Dow, every 4th assay: three offsets)",3/3/1/3,"number of feedback masks behind each mean of Table S24, without outliers"
+control_reproduces_main_sweeps,it reproduces the submitted deployed $R^{2}$ of PLS and HistGBDT to storage precision in the three submitted settings,16 cells,"clean static and EMA R2 of the control, rounded as stored, equal to results/sparse_lab (FCC 10% and 1%, three masks; Dow every assay)"
+alpha_dow_every4th,($0.2$--$0.5$),0.2-0.5,"alpha_hat re-selected on the thinned Dow training labels, every 4th assay, both bases, three offsets"

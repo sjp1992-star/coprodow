@@ -1,0 +1,43 @@
+{
+ "process": "dow",
+ "prefix": "dow",
+ "n_bins": 35,
+ "bin_unit": "week",
+ "B": 20000,
+ "L_bins": [
+  1,
+  2,
+  4
+ ],
+ "bases": [
+  "Ridge",
+  "ElasticNet",
+  "Lasso",
+  "Huber",
+  "PLS",
+  "RandomForest",
+  "ExtraTrees",
+  "XGBoost",
+  "HistGBDT",
+  "KSF-Net",
+  "DLinear",
+  "PatchTST",
+  "TSMixer",
+  "Transformer",
+  "iTransformer",
+  "LSTM",
+  "BiLSTM",
+  "GRU"
+ ],
+ "rets": [
+  1.0
+ ],
+ "n_cells": 54,
+ "rng_seed": 20261128,
+ "rng_scheme": "default_rng([rng, round(ret*1000)]) per level; msk: [rng+1, ...]",
+ "cache": [
+  "dow_classical",
+  "dow_deep"
+ ],
+ "skill_def": "ratio_of_means"
+}

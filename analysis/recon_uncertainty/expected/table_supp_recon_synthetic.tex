@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Synthetic recovery check: schedules interpolated, rounded and stored like the released Dow column, then recovered with the same algorithm. S1: the recovered schedule with every time redrawn within its feasible range; S2: independent gaps from the recovered gap distribution with values from a random walk quantised to the laboratory reporting grid; S2s: as S2 with 30\% of consecutive assays repeating the previous value; S3: as S1 with 5\% additional re-assays one to two hours later. Mean over 20 replicates (range in parentheses). Time error and input hour refer to matched assays; close pairs are assays less than 2~h from a neighbour.}
+\label{tab:supp_recon_synthetic}
+\begin{tabular}{@{}llrrrrrrr@{}}
+\toprule
+Design & Split & \begin{tabular}[b]{@{}c@{}}Recall\\(\%)\end{tabular} & \begin{tabular}[b]{@{}c@{}}Precision\\(\%)\end{tabular} & \begin{tabular}[b]{@{}c@{}}Error $<$1\\min (\%)\end{tabular} & \begin{tabular}[b]{@{}c@{}}p99 error\\(min)\end{tabular} & \begin{tabular}[b]{@{}c@{}}Same input\\hour (\%)\end{tabular} & \begin{tabular}[b]{@{}c@{}}Close\\pairs (\%)\end{tabular} & \begin{tabular}[b]{@{}c@{}}Isolated,\\$<$1 min (\%)\end{tabular} \\
+\midrule
+S1 & train & 100.0 (99.9--100.0) & 99.7 (99.4--99.9) & 97.7 & 11 & 98.9 & 5.5 & 99.8 \\
+ & val. & 100.0 (99.9--100.0) & 99.6 (99.2--99.9) & 96.9 & 12 & 98.1 & 6.6 & 99.7 \\
+S2 & train & 98.0 (97.1--98.6) & 99.6 (99.4--99.8) & 96.3 & 18 & 98.9 & 6.2 & 99.7 \\
+ & val. & 99.6 (98.8--100.0) & 99.6 (99.0--100.0) & 95.0 & 21 & 98.5 & 7.4 & 99.7 \\
+S2s & train & 85.0 (83.1--86.7) & 99.7 (99.4--99.9) & 96.6 & 19 & 98.9 & 5.8 & 99.8 \\
+ & val. & 90.1 (86.9--92.2) & 99.6 (99.0--100.0) & 95.1 & 21 & 98.3 & 7.4 & 99.8 \\
+S3 & train & 99.9 (99.7--100.0) & 99.3 (99.0--99.7) & 93.0 & 23 & 97.4 & 15.1 & 99.8 \\
+ & val. & 99.9 (99.7--100.0) & 99.3 (98.8--100.0) & 92.7 & 22 & 97.0 & 15.8 & 99.6 \\
+\bottomrule
+\end{tabular}
+\end{table}

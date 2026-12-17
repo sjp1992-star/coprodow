@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+\centering
+\caption{The training-calibrated EMA under gain changes and gross laboratory errors. $b$ and $a$: coefficients of the excess MSE, $am+bm^{2}$, under a gain step of relative size $m$, as fractions of the EMA's clean MSE; exact for the EMA, fitted from $m=0,\pm0.5$ for the updating methods (EW-RPLS / MW-PLS on PLS, MW-HistGBDT on HistGBDT). $\pm50\%$: change in the EMA's MSE under a gain step of that size. Outliers: $5\%$ of the returned values shifted by $\pm5\sigma_y$; $R^{2}$ of the EMA without and with the innovation clip, and the MSE change that the clip costs on clean data.}
+\label{tab:supp_drift_ema}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{5}{c}{Gain step} & \multicolumn{3}{c}{Outliers} \\
+\cmidrule(lr){3-7}\cmidrule(lr){8-10}
+Setting & Base & $b$ & $a$ & $b$, updating & $+50\%$ & $-50\%$ & $R^{2}$ & $R^{2}$, clip & Clip cost \\
+\midrule
+    FCC, 10\% (1.7\,h) & PLS & $0.29$ & $-0.02$ & $0.18$ / $0.07$ & $+6.0$ & $+8.3$ & $-0.95$ & $0.934$ & $+7.1$ \\
+     & HistGBDT & $0.29$ & $0.12$ & $2.07$ & $+13.4$ & $+1.1$ & $-0.65$ & $0.935$ & $+4.2$ \\
+    \addlinespace
+    FCC, 1\% (17\,h) & PLS & $0.83$ & $0.11$ & $0.40$ / $0.30$ & $+26.2$ & $+15.4$ & $-0.94$ & $0.794$ & $+6.0$ \\
+     & HistGBDT & $0.81$ & $0.45$ & $0.88$ & $+42.9$ & $-2.5$ & $-0.73$ & $0.792$ & $+0.0$ \\
+    \addlinespace
+    Dow, every assay (9.5\,h) & PLS & $0.14$ & $-0.13$ & $0.10$ / $0.09$ & $-2.7$ & $+10.0$ & $0.26$ & $0.683$ & $+3.3$ \\
+     & HistGBDT & $0.19$ & $-0.06$ & $0.43$ & $+1.4$ & $+7.9$ & $0.33$ & $0.743$ & $+10.3$ \\
+    \addlinespace
+    Dow, every 4th assay (38\,h) & PLS & $0.18$ & $-0.15$ & $0.01$ / $0.15$ & $-3.1$ & $+12.2$ & $0.19$ & $0.490$ & $+0.8$ \\
+     & HistGBDT & $0.30$ & $0.02$ & $0.33$ & $+8.6$ & $+6.3$ & $0.45$ & $0.659$ & $+3.2$ \\
+\bottomrule
+\end{tabular*}
+\end{table}

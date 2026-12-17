@@ -1,0 +1,6 @@
+
+rho within Dow 0.7198, FCC 0.1411; cross-process -0.2853
+highlighted: {'Dow': ['HistGBDT', 'TSMixer'], 'FCC': ['Lasso', 'TSMixer'], 'cross': ['HistGBDT', 'Lasso']}
+Dow widths: {'static_spread': 0.641, 'deployed_band': 0.387, 'classical_band': 0.141}
+FCC widths: {'static_spread': 0.325, 'deployed_band': 0.062, 'classical_band': 0.031}
+invalid: Dow iTransformer, FCC KSF-Net

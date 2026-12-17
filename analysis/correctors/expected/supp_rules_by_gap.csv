@@ -1,0 +1,196 @@
+panel,row,column,key,value,printed
+A,Persistence,Native,dow/native/persistence,0.6811378364,0.681
+A,Persistence,k=2,dow_thin_all/k2/persistence,0.5929894938,0.593
+A,Persistence,k=3,dow_thin_all/k3/persistence,0.5239725449,0.524
+A,Persistence,k=4,dow_thin_all/k4/persistence,0.4446840597,0.445
+A,Persistence,k=6,dow_thin_all/k6/persistence,0.3015859681,0.302
+A,Mean-reverting persistence,Native,dow/native/mr_persistence,0.6959763185,0.696
+A,Mean-reverting persistence,k=2,dow_thin_all/k2/mr_persistence,0.6229634430,0.623*
+A,Mean-reverting persistence,k=3,dow_thin_all/k3/mr_persistence,0.5622037539,0.562
+A,Mean-reverting persistence,k=4,dow_thin_all/k4/mr_persistence,0.5064390430,0.506*
+A,Mean-reverting persistence,k=6,dow_thin_all/k6/mr_persistence,0.3910856300,0.391*
+A,Static base (no correction),Native,dow/native/static,0.5665356712,0.567*
+A,Static base (no correction),k=2,dow_thin_all/k2/static,0.5665356712,0.567
+A,Static base (no correction),k=3,dow_thin_all/k3/static,0.5665356712,0.567
+A,Static base (no correction),k=4,dow_thin_all/k4/static,0.5665356712,0.567*
+A,Static base (no correction),k=6,dow_thin_all/k6/static,0.5665356712,0.567*
+A,Naive,Native,dow/native/naive,0.6958321346,0.696
+A,Naive,k=2,dow_thin_all/k2/naive,0.6438675905,0.644
+A,Naive,k=3,dow_thin_all/k3/naive,0.6083267021,0.608*
+A,Naive,k=4,dow_thin_all/k4/naive,0.5682485044,0.568*
+A,Naive,k=6,dow_thin_all/k6/naive,0.5002866944,0.500*
+A,Mean bias,Native,dow/native/mean_bias,0.5584273296,0.558*
+A,Mean bias,k=2,dow_thin_all/k2/mean_bias,0.5589968277,0.559
+A,Mean bias,k=3,dow_thin_all/k3/mean_bias,0.5548832517,0.555
+A,Mean bias,k=4,dow_thin_all/k4/mean_bias,0.5645460462,0.565*
+A,Mean bias,k=6,dow_thin_all/k6/mean_bias,0.5566051864,0.557*
+A,Fixed-alpha EMA (alpha=0.3),Native,dow/native/ema,0.7159001066,0.716
+A,Fixed-alpha EMA (alpha=0.3),k=2,dow_thin_all/k2/ema,0.6675653747,0.668
+A,Fixed-alpha EMA (alpha=0.3),k=3,dow_thin_all/k3/ema,0.6331298661,0.633*
+A,Fixed-alpha EMA (alpha=0.3),k=4,dow_thin_all/k4/ema,0.6182095506,0.618*
+A,Fixed-alpha EMA (alpha=0.3),k=6,dow_thin_all/k6/ema,0.5930954533,0.593*
+A,AR(1),Native,dow/native/ar1,0.7323410931,0.732
+A,AR(1),k=2,dow_thin_all/k2/ar1,0.6955930019,0.696*
+A,AR(1),k=3,dow_thin_all/k3/ar1,0.6794383866,0.679*
+A,AR(1),k=4,dow_thin_all/k4/ar1,0.6447125066,0.645*
+A,AR(1),k=6,dow_thin_all/k6/ar1,0.6172433356,0.617*
+A,Huber AR(1),Native,dow/native/ar1_huber,0.7211497585,0.721
+A,Huber AR(1),k=2,dow_thin_all/k2/ar1_huber,0.6934719741,0.693*
+A,Huber AR(1),k=3,dow_thin_all/k3/ar1_huber,0.6747801966,0.675*
+A,Huber AR(1),k=4,dow_thin_all/k4/ar1_huber,0.6530255941,0.653*
+A,Huber AR(1),k=6,dow_thin_all/k6/ar1_huber,0.6269998747,0.627*
+A,Constant K=0.83,Native,dow/native/constK_0.83,0.7195122237,0.720
+A,Constant K=0.83,k=2,dow_thin_all/k2/constK_0.83,0.6735956871,0.674*
+A,Constant K=0.83,k=3,dow_thin_all/k3/constK_0.83,0.6370468326,0.637*
+A,Constant K=0.83,k=4,dow_thin_all/k4/constK_0.83,0.6061869604,0.606*
+A,Constant K=0.83,k=6,dow_thin_all/k6/constK_0.83,0.5511013063,0.551*
+A,Constant K=0.74,Native,dow/native/constK_0.74,0.7275050830,0.728
+A,Constant K=0.74,k=2,dow_thin_all/k2/constK_0.74,0.6826930545,0.683*
+A,Constant K=0.74,k=3,dow_thin_all/k3/constK_0.74,0.6457920112,0.646*
+A,Constant K=0.74,k=4,dow_thin_all/k4/constK_0.74,0.6182324743,0.618*
+A,Constant K=0.74,k=6,dow_thin_all/k6/constK_0.74,0.5684829788,0.568*
+A,"Decreasing gain, K=1/(n+1)",Native,dow/native/qin_obl,0.5736703639,0.574*
+A,"Decreasing gain, K=1/(n+1)",k=2,dow_thin_all/k2/qin_obl,0.5723251787,0.572
+A,"Decreasing gain, K=1/(n+1)",k=3,dow_thin_all/k3/qin_obl,0.5726478232,0.573
+A,"Decreasing gain, K=1/(n+1)",k=4,dow_thin_all/k4/qin_obl,0.5715493360,0.572*
+A,"Decreasing gain, K=1/(n+1)",k=6,dow_thin_all/k6/qin_obl,0.5705109082,0.571*
+A,Training-calibrated EMA,Native,dow/native/ema_adaptive,0.7341561687,0.734
+A,Training-calibrated EMA,k=2,dow_thin_all/k2/ema_held,0.6869318269,0.687*
+A,Training-calibrated EMA,k=3,dow_thin_all/k3/ema_held,0.6486173352,0.649*
+A,Training-calibrated EMA,k=4,dow_thin_all/k4/ema_held,0.6263681903,0.626*
+A,Training-calibrated EMA,k=6,dow_thin_all/k6/ema_held,0.5872391618,0.587*
+A,Kalman (random walk),Native,dow/native/kalman_rw,0.7219475397,0.722
+A,Kalman (random walk),k=2,dow_thin_all/k2/kalman_rw,0.6780336017,0.678*
+A,Kalman (random walk),k=3,dow_thin_all/k3/kalman_rw,0.6401891986,0.640*
+A,Kalman (random walk),k=4,dow_thin_all/k4/kalman_rw,0.6240254240,0.624*
+A,Kalman (random walk),k=6,dow_thin_all/k6/kalman_rw,0.5879218218,0.588*
+A,Kalman (OU),Native,dow/native/kalman_ou,0.7366163470,0.737
+A,Kalman (OU),k=2,dow_thin_all/k2/kalman_ou,0.6969137891,0.697*
+A,Kalman (OU),k=3,dow_thin_all/k3/kalman_ou,0.6690492224,0.669*
+A,Kalman (OU),k=4,dow_thin_all/k4/kalman_ou,0.6469437687,0.647*
+A,Kalman (OU),k=6,dow_thin_all/k6/kalman_ou,0.6098448028,0.610*
+A,Age-decayed EMA,Native,dow/native/ema_decay,0.7555343824,0.756*
+A,Age-decayed EMA,k=2,dow_thin_all/k2/ema_decay,0.7103139222,0.710*
+A,Age-decayed EMA,k=3,dow_thin_all/k3/ema_decay,0.6753318623,0.675*
+A,Age-decayed EMA,k=4,dow_thin_all/k4/ema_decay,0.6574783131,0.657*
+A,Age-decayed EMA,k=6,dow_thin_all/k6/ema_decay,0.5997695664,0.600*
+B,Persistence,1%,fcc/1%/persistence,0.6298467443,0.630
+B,Persistence,2%,fcc/2%/persistence,0.7801736716,0.780
+B,Persistence,3%,fcc/3%/persistence,0.8294326190,0.829
+B,Persistence,5%,fcc/5%/persistence,0.8834974181,0.883
+B,Persistence,10%,fcc/10%/persistence,0.9462841514,0.946
+B,Persistence,20%,fcc/20%/persistence,0.9766259237,0.977
+B,Persistence,30%,fcc/30%/persistence,0.9871955058,0.987
+B,Persistence,50%,fcc/50%/persistence,0.9946364469,0.995
+B,Mean-reverting persistence,1%,fcc/1%/mr_persistence,0.6733179642,0.673*
+B,Mean-reverting persistence,2%,fcc/2%/mr_persistence,0.7942817068,0.794*
+B,Mean-reverting persistence,3%,fcc/3%/mr_persistence,0.8373091440,0.837*
+B,Mean-reverting persistence,5%,fcc/5%/mr_persistence,0.8863096568,0.886*
+B,Mean-reverting persistence,10%,fcc/10%/mr_persistence,0.9480178339,0.948*
+B,Mean-reverting persistence,20%,fcc/20%/mr_persistence,0.9772195828,0.977*
+B,Mean-reverting persistence,30%,fcc/30%/mr_persistence,0.9873479689,0.987*
+B,Mean-reverting persistence,50%,fcc/50%/mr_persistence,0.9946593617,0.995*
+B,Static base (no correction),1%,fcc/1%/static,0.3974912184,0.397*
+B,Static base (no correction),2%,fcc/2%/static,0.4028164547,0.403*
+B,Static base (no correction),3%,fcc/3%/static,0.3902698024,0.390*
+B,Static base (no correction),5%,fcc/5%/static,0.3836791413,0.384*
+B,Static base (no correction),10%,fcc/10%/static,0.4002976971,0.400*
+B,Static base (no correction),20%,fcc/20%/static,0.3975689825,0.398*
+B,Static base (no correction),30%,fcc/30%/static,0.3967444546,0.397*
+B,Static base (no correction),50%,fcc/50%/static,0.3910291984,0.391*
+B,Naive,1%,fcc/1%/naive,0.8180822026,0.818*
+B,Naive,2%,fcc/2%/naive,0.8930908962,0.893*
+B,Naive,3%,fcc/3%/naive,0.9067712675,0.907*
+B,Naive,5%,fcc/5%/naive,0.9227908948,0.923*
+B,Naive,10%,fcc/10%/naive,0.9535134806,0.954
+B,Naive,20%,fcc/20%/naive,0.9773101137,0.977
+B,Naive,30%,fcc/30%/naive,0.9866635984,0.987
+B,Naive,50%,fcc/50%/naive,0.9944445595,0.994
+B,Mean bias,1%,fcc/1%/mean_bias,0.4707100540,0.471
+B,Mean bias,2%,fcc/2%/mean_bias,0.4978707001,0.498*
+B,Mean bias,3%,fcc/3%/mean_bias,0.4970110251,0.497*
+B,Mean bias,5%,fcc/5%/mean_bias,0.4921197474,0.492*
+B,Mean bias,10%,fcc/10%/mean_bias,0.5106414689,0.511*
+B,Mean bias,20%,fcc/20%/mean_bias,0.5143411838,0.514*
+B,Mean bias,30%,fcc/30%/mean_bias,0.5085489056,0.509*
+B,Mean bias,50%,fcc/50%/mean_bias,0.5053379013,0.505*
+B,Fixed-alpha EMA (alpha=0.3),1%,fcc/1%/ema,0.7769857875,0.777*
+B,Fixed-alpha EMA (alpha=0.3),2%,fcc/2%/ema,0.8661572821,0.866*
+B,Fixed-alpha EMA (alpha=0.3),3%,fcc/3%/ema,0.8846201176,0.885*
+B,Fixed-alpha EMA (alpha=0.3),5%,fcc/5%/ema,0.9099134308,0.910
+B,Fixed-alpha EMA (alpha=0.3),10%,fcc/10%/ema,0.9443938910,0.944
+B,Fixed-alpha EMA (alpha=0.3),20%,fcc/20%/ema,0.9624146179,0.962*
+B,Fixed-alpha EMA (alpha=0.3),30%,fcc/30%/ema,0.9725750103,0.973*
+B,Fixed-alpha EMA (alpha=0.3),50%,fcc/50%/ema,0.9827787875,0.983*
+B,AR(1),1%,fcc/1%/ar1,0.8321063344,0.832*
+B,AR(1),2%,fcc/2%/ar1,0.8972677526,0.897*
+B,AR(1),3%,fcc/3%/ar1,0.9096934184,0.910*
+B,AR(1),5%,fcc/5%/ar1,0.9252754712,0.925*
+B,AR(1),10%,fcc/10%/ar1,0.9546360327,0.955
+B,AR(1),20%,fcc/20%/ar1,0.9774209692,0.977
+B,AR(1),30%,fcc/30%/ar1,0.9861798860,0.986
+B,AR(1),50%,fcc/50%/ar1,0.9935246814,0.994
+B,Huber AR(1),1%,fcc/1%/ar1_huber,0.8287264765,0.829*
+B,Huber AR(1),2%,fcc/2%/ar1_huber,0.8969014131,0.897*
+B,Huber AR(1),3%,fcc/3%/ar1_huber,0.9096895994,0.910*
+B,Huber AR(1),5%,fcc/5%/ar1_huber,0.9252396041,0.925*
+B,Huber AR(1),10%,fcc/10%/ar1_huber,0.9545905725,0.955
+B,Huber AR(1),20%,fcc/20%/ar1_huber,0.9773335941,0.977
+B,Huber AR(1),30%,fcc/30%/ar1_huber,0.9860274139,0.986
+B,Huber AR(1),50%,fcc/50%/ar1_huber,0.9933643720,0.993*
+B,Constant K=0.83,1%,fcc/1%/constK_0.83,0.8258136265,0.826*
+B,Constant K=0.83,2%,fcc/2%/constK_0.83,0.8981133911,0.898*
+B,Constant K=0.83,3%,fcc/3%/constK_0.83,0.9108006004,0.911*
+B,Constant K=0.83,5%,fcc/5%/constK_0.83,0.9260592728,0.926*
+B,Constant K=0.83,10%,fcc/10%/constK_0.83,0.9547387532,0.955
+B,Constant K=0.83,20%,fcc/20%/constK_0.83,0.9761353255,0.976
+B,Constant K=0.83,30%,fcc/30%/constK_0.83,0.9854305173,0.985
+B,Constant K=0.83,50%,fcc/50%/constK_0.83,0.9935245709,0.994*
+B,Constant K=0.74,1%,fcc/1%/constK_0.74,0.8252813610,0.825*
+B,Constant K=0.74,2%,fcc/2%/constK_0.74,0.8987212168,0.899*
+B,Constant K=0.74,3%,fcc/3%/constK_0.74,0.9111658224,0.911*
+B,Constant K=0.74,5%,fcc/5%/constK_0.74,0.9266077068,0.927*
+B,Constant K=0.74,10%,fcc/10%/constK_0.74,0.9547746318,0.955
+B,Constant K=0.74,20%,fcc/20%/constK_0.74,0.9751142369,0.975
+B,Constant K=0.74,30%,fcc/30%/constK_0.74,0.9844258972,0.984*
+B,Constant K=0.74,50%,fcc/50%/constK_0.74,0.9927848511,0.993*
+B,"Decreasing gain, K=1/(n+1)",1%,fcc/1%/qin_obl,0.5224047373,0.522
+B,"Decreasing gain, K=1/(n+1)",2%,fcc/2%/qin_obl,0.5697346872,0.570*
+B,"Decreasing gain, K=1/(n+1)",3%,fcc/3%/qin_obl,0.5655118331,0.566*
+B,"Decreasing gain, K=1/(n+1)",5%,fcc/5%/qin_obl,0.5898838570,0.590*
+B,"Decreasing gain, K=1/(n+1)",10%,fcc/10%/qin_obl,0.6005216991,0.601*
+B,"Decreasing gain, K=1/(n+1)",20%,fcc/20%/qin_obl,0.6021186854,0.602*
+B,"Decreasing gain, K=1/(n+1)",30%,fcc/30%/qin_obl,0.6013469005,0.601*
+B,"Decreasing gain, K=1/(n+1)",50%,fcc/50%/qin_obl,0.6004295325,0.600*
+B,Training-calibrated EMA,1%,fcc/1%/ema_adaptive,0.8244735055,0.824*
+B,Training-calibrated EMA,2%,fcc/2%/ema_adaptive,0.8978959815,0.898*
+B,Training-calibrated EMA,3%,fcc/3%/ema_adaptive,0.9108423127,0.911*
+B,Training-calibrated EMA,5%,fcc/5%/ema_adaptive,0.9266712951,0.927*
+B,Training-calibrated EMA,10%,fcc/10%/ema_adaptive,0.9543037333,0.954
+B,Training-calibrated EMA,20%,fcc/20%/ema_adaptive,0.9770592501,0.977
+B,Training-calibrated EMA,30%,fcc/30%/ema_adaptive,0.9863834593,0.986
+B,Training-calibrated EMA,50%,fcc/50%/ema_adaptive,0.9942274302,0.994
+B,Kalman (random walk),1%,fcc/1%/kalman_rw,0.8236056922,0.824*
+B,Kalman (random walk),2%,fcc/2%/kalman_rw,0.8973341507,0.897*
+B,Kalman (random walk),3%,fcc/3%/kalman_rw,0.9077861538,0.908*
+B,Kalman (random walk),5%,fcc/5%/kalman_rw,0.9229350718,0.923*
+B,Kalman (random walk),10%,fcc/10%/kalman_rw,0.9535117201,0.954
+B,Kalman (random walk),20%,fcc/20%/kalman_rw,0.9773101137,0.977
+B,Kalman (random walk),30%,fcc/30%/kalman_rw,0.9866635984,0.987
+B,Kalman (random walk),50%,fcc/50%/kalman_rw,0.9944445595,0.994
+B,Kalman (OU),1%,fcc/1%/kalman_ou,0.8418884140,0.842*
+B,Kalman (OU),2%,fcc/2%/kalman_ou,0.9007173031,0.901*
+B,Kalman (OU),3%,fcc/3%/kalman_ou,0.9102117081,0.910*
+B,Kalman (OU),5%,fcc/5%/kalman_ou,0.9259177541,0.926*
+B,Kalman (OU),10%,fcc/10%/kalman_ou,0.9547473671,0.955
+B,Kalman (OU),20%,fcc/20%/kalman_ou,0.9777602770,0.978
+B,Kalman (OU),30%,fcc/30%/kalman_ou,0.9867924793,0.987
+B,Kalman (OU),50%,fcc/50%/kalman_ou,0.9944715542,0.994
+B,Age-decayed EMA,1%,fcc/1%/ema_decay,0.8419717073,0.842*
+B,Age-decayed EMA,2%,fcc/2%/ema_decay,0.9021133378,0.902*
+B,Age-decayed EMA,3%,fcc/3%/ema_decay,0.9125428733,0.913*
+B,Age-decayed EMA,5%,fcc/5%/ema_decay,0.9288534563,0.929*
+B,Age-decayed EMA,10%,fcc/10%/ema_decay,0.9558001561,0.956
+B,Age-decayed EMA,20%,fcc/20%/ema_decay,0.9779359162,0.978
+B,Age-decayed EMA,30%,fcc/30%/ema_decay,0.9866564377,0.987
+B,Age-decayed EMA,50%,fcc/50%/ema_decay,0.9942823158,0.994

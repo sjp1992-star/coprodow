@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering\small
+\caption{Canonical Dow cell with the 30 July 2017 suspect assay excluded (as in the main text, 628 scored assays) or retained (629). Deployed accuracy of the training-calibrated EMA, mean over seeds. The 12 July suspect value is never scored (missing input).}
+\label{tab:supp_suspects}
+\begin{tabular}{lrr}
+\toprule
+ & \multicolumn{2}{c}{Deployed $R^2$} \\
+\cmidrule(lr){2-3}
+ & Excluded & Retained \\
+\midrule
+Persistence & 0.681 & 0.297 \\
+\midrule
+Ridge & 0.650 & 0.371 \\
+ElasticNet & 0.707 & 0.459 \\
+Lasso & 0.698 & 0.451 \\
+Huber & 0.749 & 0.498 \\
+PLS & 0.731 & 0.486 \\
+Random forest & 0.734 & 0.492 \\
+ExtraTrees & 0.783 & 0.533 \\
+XGBoost & 0.763 & 0.508 \\
+HistGBDT & 0.791 & 0.507 \\
+KSF-Net & 0.777 & 0.417 \\
+\midrule
+Kendall $\tau$ of the ranking & \multicolumn{2}{c}{0.64} \\
+Bases with lower MSE than persistence & 9/10 & 10/10 \\
+\bottomrule
+\end{tabular}
+\end{table}

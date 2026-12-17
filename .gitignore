@@ -1,0 +1,24 @@
+# data are not redistributed (see data/README.md)
+data/dow_data/
+cep-fcc-benchmark/
+*.xlsx
+# files derived from the Dow data that hold assay values: never commit
+results/recon/intervals/
+results/recon/manifest/
+**/intervals_raw*.csv
+**/manifest_full*.csv
+**/dow_trace_*.csv
+figures/private_inputs/
+# local outputs
+results/repro/
+xgb_libcxx/
+analysis/*/out/
+results/_smoke/
+.cache/
+__pycache__/
+*.pyc
+.venv/
+results/paper_numbers/paper_numbers_previous.json
+results/paper_numbers/paper_numbers_diff.txt
+# generated tables and macros for the manuscript ($CEP_PAPER_DIR, default paper/)
+paper/

@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Alternative reconstructions of the Dow assay schedule. Canonical cell (regular schedule, $L = 1$, $D = 1$, training-calibrated EMA), seed 42 for every schedule; $\Delta R^2$ is the change in deployed $R^2$ against the canonical schedule. The random column gives the range over the twenty alternatives.}
+\label{tab:supp_alternatives}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcccccc@{}}
+\toprule
+ & \begin{tabular}[b]{@{}c@{}}Canonical\end{tabular} & \begin{tabular}[b]{@{}c@{}}20 random\\(range)\end{tabular} & \begin{tabular}[b]{@{}c@{}}Densest\\hidden\end{tabular} & \begin{tabular}[b]{@{}c@{}}Earliest /\\latest\end{tabular} & \begin{tabular}[b]{@{}c@{}}Bounds\\$\times$2 / $\times$3\end{tabular} & \begin{tabular}[b]{@{}c@{}}Straddles\\split\end{tabular} \\
+\midrule
+Validation assays per day & 3.03 & 3.04--3.09 & 3.17 & 3.03 / 3.03 & 3.00 / 3.01 & 5.43 \\
+Scored validation assays & 628 & 629--641 & 657 & 628 / 628 & 622 / 623 & 1132 \\
+Median gap between scored assays (h) & 7.30 & 7.24--7.29 & 7.09 & 7.30 / 7.30 & 7.34 / 7.33 & 3.00 \\
+Scored gaps shorter than 2 h (\%) & 4.0 & 4.0--4.9 & 3.8 & 4.1 / 4.0 & 3.1 / 3.1 & 46.0 \\
+Persistence $R^2$ & 0.681 & 0.681--0.690 & 0.694 & 0.681 / 0.681 & 0.681 / 0.682 & 0.831 \\
+Huber and PLS hyperparameters as canonical & yes & 18 of 20 & yes & yes / yes & yes / yes & no \\
+Largest $|\Delta R^2|$, KSF-Net & -- & 0.036 & 0.026 & 0.006 / 0.003 & 0.027 / 0.020 & 0.072 \\
+Largest $|\Delta R^2|$, other bases$^a$ & -- & 0.019 & 0.019 & 0.004 / 0.003 & 0.009 / 0.014 & 0.099 \\
+Kendall $\tau$ of the ranking$^b$ & -- & 0.56--1.00 & 0.91 & 1.00 / 1.00 & 0.87 / 0.87 & 0.82 \\
+Bases with lower MSE than persistence$^c$ & 9 & 9 (18), 7 (2) & 9 & 9 / 9 & 9 / 9 & 4 \\
+Best MSE reduction vs persistence (\%) & 34.5 & 32.8--38.0 & 33.7 & 34.0 / 34.9 & 36.4 / 35.7 & 20.7 \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\raggedright $^a$ Huber and PLS only where their cross-validated hyperparameters are unchanged. $^b$ Ten bases, against the canonical ranking; 0.87--1.00 in the schedules where the hyperparameters are unchanged. $^c$ Of ten; in the random column, the number of schedules in brackets.
+\end{table}

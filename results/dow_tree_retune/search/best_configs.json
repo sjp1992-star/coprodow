@@ -1,0 +1,57 @@
+{
+ "RandomForest": {
+  "trial": 22,
+  "params": {
+   "n_estimators": 475,
+   "max_depth": null,
+   "min_samples_leaf": 4,
+   "max_features": 0.9080406455004911
+  },
+  "cv_median": 0.5526384360655598,
+  "handset_cv_median": 0.5523509806595838,
+  "n_trials": 25,
+  "n_failed": 0
+ },
+ "ExtraTrees": {
+  "trial": 11,
+  "params": {
+   "n_estimators": 326,
+   "max_depth": 15,
+   "min_samples_leaf": 2,
+   "max_features": 0.3685850401581017
+  },
+  "cv_median": 0.5238556603970836,
+  "handset_cv_median": 0.46781631622204733,
+  "n_trials": 25,
+  "n_failed": 0
+ },
+ "XGBoost": {
+  "trial": 4,
+  "params": {
+   "n_estimators": 273,
+   "max_depth": 4,
+   "learning_rate": 0.06252287916406217,
+   "min_child_weight": 2,
+   "subsample": 0.7168578594140873,
+   "colsample_bytree": 0.7465447373174767
+  },
+  "cv_median": 0.6152746869425453,
+  "handset_cv_median": 0.58860958963961,
+  "n_trials": 25,
+  "n_failed": 0
+ },
+ "HistGBDT": {
+  "trial": 18,
+  "params": {
+   "max_depth": 6,
+   "learning_rate": 0.07035048118838952,
+   "max_iter": 245,
+   "min_samples_leaf": 10,
+   "l2_regularization": 0.0007018818478102202
+  },
+  "cv_median": 0.5951998797742573,
+  "handset_cv_median": 0.5373416546963862,
+  "n_trials": 25,
+  "n_failed": 0
+ }
+}

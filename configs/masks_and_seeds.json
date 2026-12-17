@@ -1,0 +1,157 @@
+{
+ "seeds": [
+  42,
+  52,
+  62
+ ],
+ "fcc": {
+  "schedule": "random_uniform (i.i.d. Bernoulli over time steps)",
+  "retention_pct": [
+   50,
+   30,
+   20,
+   10,
+   5,
+   3,
+   2,
+   1
+  ],
+  "training_label_mask_seed": "s",
+  "feedback_mask_seed": "s + 1000",
+  "network_early_stopping_mask_seed": "s + 2000 (validation block)",
+  "ten_mask_analyses_extra_seeds": [
+   72,
+   82,
+   92,
+   102,
+   112,
+   122,
+   132
+  ],
+  "code": "src/sparse_lab.py::make_lab_schedule, called by src/run_sparse_lab_sweep.py::build_masks and src/run_sparse_lab_deep.py::build_masks, build_val_mask",
+  "every_mask": "configs/splits/fcc_masks.csv (seed, retention level, kept labels, checksum)",
+  "realised_retention_pct_train_test": {
+   "50": [
+    [
+     49.7091066448697,
+     50.38461538461539
+    ],
+    [
+     50.039667275699586,
+     50.00961538461538
+    ],
+    [
+     49.96634291758823,
+     49.99038461538461
+    ]
+   ],
+   "30": [
+    [
+     29.86344840850082,
+     29.990384615384613
+    ],
+    [
+     30.0209154726416,
+     29.35576923076923
+    ],
+    [
+     30.09784594672565,
+     29.788461538461537
+    ]
+   ],
+   "20": [
+    [
+     19.848062313684007,
+     19.98076923076923
+    ],
+    [
+     19.864890854889893,
+     19.432692307692307
+    ],
+    [
+     19.985094720646217,
+     19.5
+    ]
+   ],
+   "10": [
+    [
+     9.863929223963842,
+     9.865384615384615
+    ],
+    [
+     9.954082123281085,
+     9.60576923076923
+    ],
+    [
+     10.009375901528992,
+     9.769230769230768
+    ]
+   ],
+   "5": [
+    [
+     5.002884892778152,
+     5.0
+    ],
+    [
+     4.958409462448312,
+     4.740384615384615
+    ],
+    [
+     4.995672660832772,
+     4.836538461538462
+    ]
+   ],
+   "3": [
+    [
+     2.9930762573324357,
+     3.0096153846153846
+    ],
+    [
+     3.0219251851139535,
+     2.9326923076923075
+    ],
+    [
+     2.9317722857967112,
+     2.9134615384615383
+    ]
+   ],
+   "2": [
+    [
+     1.9689393210885662,
+     2.173076923076923
+    ],
+    [
+     1.9376863159919222,
+     1.932692307692308
+    ],
+    [
+     1.9388883546494855,
+     1.903846153846154
+    ]
+   ],
+   "1": [
+    [
+     1.037359361477065,
+     1.0288461538461537
+    ],
+    [
+     0.9423983075295702,
+     0.9903846153846154
+    ],
+    [
+     0.9604288873930186,
+     0.9326923076923076
+    ]
+   ]
+  }
+ },
+ "dow": {
+  "schedule": "regular, L = 1 (every assay kept and fed back), D = 1 assay step",
+  "code": "src/run_sparse_lab_dow.py::build_masks",
+  "assays": "results/recon/manifest_release.csv (split, model set)"
+ },
+ "split": {
+  "fcc": "chronological 80/10/10 of the windowed series (83,192 / 10,399 / 10,400 windows of 10 steps); configs/splits/fcc_split.csv",
+  "dow": "challenge training file (1,585 assays) / validation file (628 assays)"
+ }
+}

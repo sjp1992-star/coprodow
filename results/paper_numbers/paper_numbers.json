@@ -1,0 +1,3233 @@
+{
+  "SpreadStaticDowMin": {
+    "value": 0.04509,
+    "formatted": "0.05",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "Dow static x->y R^2, min over valid bases (sparse-lab, ema_adaptive, seed-mean)",
+    "used_in": "abstract; \u00a74 spread-collapse table",
+    "error": null
+  },
+  "SpreadStaticDowMax": {
+    "value": 0.6856333333333332,
+    "formatted": "0.69",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "Dow static x->y R^2, max over valid bases",
+    "used_in": "abstract; \u00a74 spread-collapse table",
+    "error": null
+  },
+  "BandDeployedDowMin": {
+    "value": 0.404,
+    "formatted": "0.404",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "Dow base+correction R^2, min over valid bases",
+    "used_in": "abstract; \u00a74 spread-collapse table",
+    "error": null
+  },
+  "BandDeployedDowMax": {
+    "value": 0.791,
+    "formatted": "0.791",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "Dow base+correction R^2, max over valid bases",
+    "used_in": "abstract; \u00a74 spread-collapse table",
+    "error": null
+  },
+  "BandWidthDow": {
+    "value": 0.387,
+    "formatted": "0.387",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "Dow deployed band width (residual base ranking, valid bases)",
+    "used_in": "abstract; \u00a74 spread-collapse",
+    "error": null
+  },
+  "DeployedMeanDow": {
+    "value": 0.7070588235294117,
+    "formatted": "0.707",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "Dow mean deployed R^2 over valid bases",
+    "used_in": "\u00a74 spread-collapse; reproduce-Qin",
+    "error": null
+  },
+  "SpreadStaticFCCMin": {
+    "value": 0.23959166666666668,
+    "formatted": "0.24",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "FCC static x->y R^2, min over valid bases (sparse-lab, ema_adaptive, seed-mean)",
+    "used_in": "abstract; \u00a74 spread-collapse table",
+    "error": null
+  },
+  "SpreadStaticFCCMax": {
+    "value": 0.56455,
+    "formatted": "0.56",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "FCC static x->y R^2, max over valid bases",
+    "used_in": "abstract; \u00a74 spread-collapse table",
+    "error": null
+  },
+  "BandDeployedFCCMin": {
+    "value": 0.884,
+    "formatted": "0.884",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "FCC base+correction R^2, min over valid bases",
+    "used_in": "abstract; \u00a74 spread-collapse table",
+    "error": null
+  },
+  "BandDeployedFCCMax": {
+    "value": 0.946,
+    "formatted": "0.946",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "FCC base+correction R^2, max over valid bases",
+    "used_in": "abstract; \u00a74 spread-collapse table",
+    "error": null
+  },
+  "BandWidthFCC": {
+    "value": 0.061999999999999944,
+    "formatted": "0.062",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "FCC deployed band width (residual base ranking, valid bases)",
+    "used_in": "abstract; \u00a74 spread-collapse",
+    "error": null
+  },
+  "DeployedMeanFCC": {
+    "value": 0.9267647058823529,
+    "formatted": "0.927",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "FCC mean deployed R^2 over valid bases",
+    "used_in": "\u00a74 spread-collapse; reproduce-Qin",
+    "error": null
+  },
+  "QinDowHistGBDTStatic": {
+    "value": 0.681,
+    "formatted": "0.681",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow HistGBDT static R^2 (~Qin PLS 0.698 with generic lag features)",
+    "used_in": "abstract; \u00a74 reproduce-Qin",
+    "error": null
+  },
+  "QinDowHistGBDTDeployed": {
+    "value": 0.791,
+    "formatted": "0.791",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow HistGBDT base+correction R^2 (~Qin PLS+OBL 0.880)",
+    "used_in": "abstract; \u00a74 reproduce-Qin",
+    "error": null
+  },
+  "DeployedDowRidge": {
+    "value": 0.65,
+    "formatted": "0.650",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow Ridge deployed R^2",
+    "used_in": "abstract; \u00a74 no-deep-advantage",
+    "error": null
+  },
+  "DeployedDowHistGBDT": {
+    "value": 0.791,
+    "formatted": "0.791",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow HistGBDT deployed R^2 (best classical)",
+    "used_in": "\u00a74 no-deep-advantage",
+    "error": null
+  },
+  "DeployedDowTransformer": {
+    "value": 0.658,
+    "formatted": "0.658",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow Transformer deployed R^2 (best deep; leads classical by ~0.003)",
+    "used_in": "abstract; \u00a74 no-deep-advantage",
+    "error": null
+  },
+  "DeployedFccBestClassical": {
+    "value": 0.946,
+    "formatted": "0.946",
+    "csv": "__per_method__",
+    "n_rows": 9,
+    "desc": "FCC best classical deployed R^2 (Lasso; classical leads deep on FCC)",
+    "used_in": "\u00a74 no-deep-advantage",
+    "error": null
+  },
+  "DeployedFccBestDeep": {
+    "value": 0.939,
+    "formatted": "0.939",
+    "csv": "__per_method__",
+    "n_rows": 8,
+    "desc": "FCC best neural deployed R^2 (DLinear)",
+    "used_in": "\u00a74 no-deep-advantage",
+    "error": null
+  },
+  "FccSparsityGainRet50": {
+    "value": 0.572576274509804,
+    "formatted": "0.57",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC correction gain over static at 50% lab retention",
+    "used_in": "abstract; \u00a74 FCC sparsity map",
+    "error": null
+  },
+  "FccSparsityArrcRet50": {
+    "value": 0.9941294117647059,
+    "formatted": "0.994",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC base+correction R^2 at 50% lab retention",
+    "used_in": "\u00a74 FCC sparsity map",
+    "error": null
+  },
+  "FccSparsityHoursRet50": {
+    "value": 0.334,
+    "formatted": "0.3",
+    "csv": "sparse_lab/fcc_sparse_lab_classical.csv",
+    "n_rows": 30,
+    "desc": "FCC mean lab-return interval at 50% retention (hours/sample)",
+    "used_in": "\u00a74 FCC sparsity map table",
+    "error": null
+  },
+  "FccSparsityGainRet30": {
+    "value": 0.5606482352941177,
+    "formatted": "0.56",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC correction gain over static at 30% lab retention",
+    "used_in": "abstract; \u00a74 FCC sparsity map",
+    "error": null
+  },
+  "FccSparsityArrcRet30": {
+    "value": 0.9857839215686275,
+    "formatted": "0.99",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC base+correction R^2 at 30% lab retention",
+    "used_in": "\u00a74 FCC sparsity map",
+    "error": null
+  },
+  "FccSparsityHoursRet30": {
+    "value": 0.5556666666666668,
+    "formatted": "0.6",
+    "csv": "sparse_lab/fcc_sparse_lab_classical.csv",
+    "n_rows": 30,
+    "desc": "FCC mean lab-return interval at 30% retention (hours/sample)",
+    "used_in": "\u00a74 FCC sparsity map table",
+    "error": null
+  },
+  "FccSparsityGainRet20": {
+    "value": 0.5439627450980392,
+    "formatted": "0.54",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC correction gain over static at 20% lab retention",
+    "used_in": "abstract; \u00a74 FCC sparsity map",
+    "error": null
+  },
+  "FccSparsityArrcRet20": {
+    "value": 0.9760486274509804,
+    "formatted": "0.98",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC base+correction R^2 at 20% lab retention",
+    "used_in": "\u00a74 FCC sparsity map",
+    "error": null
+  },
+  "FccSparsityHoursRet20": {
+    "value": 0.8376666666666666,
+    "formatted": "0.8",
+    "csv": "sparse_lab/fcc_sparse_lab_classical.csv",
+    "n_rows": 30,
+    "desc": "FCC mean lab-return interval at 20% retention (hours/sample)",
+    "used_in": "\u00a74 FCC sparsity map table",
+    "error": null
+  },
+  "FccSparsityGainRet10": {
+    "value": 0.5174647058823529,
+    "formatted": "0.52",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC correction gain over static at 10% lab retention",
+    "used_in": "abstract; \u00a74 FCC sparsity map",
+    "error": null
+  },
+  "FccSparsityArrcRet10": {
+    "value": 0.9506580392156863,
+    "formatted": "0.95",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC base+correction R^2 at 10% lab retention",
+    "used_in": "\u00a74 FCC sparsity map",
+    "error": null
+  },
+  "FccSparsityHoursRet10": {
+    "value": 1.676,
+    "formatted": "1.7",
+    "csv": "sparse_lab/fcc_sparse_lab_classical.csv",
+    "n_rows": 30,
+    "desc": "FCC mean lab-return interval at 10% retention (hours/sample)",
+    "used_in": "\u00a74 FCC sparsity map table",
+    "error": null
+  },
+  "FccSparsityGainRet5": {
+    "value": 0.5104407843137255,
+    "formatted": "0.51",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC correction gain over static at 5% lab retention",
+    "used_in": "abstract; \u00a74 FCC sparsity map",
+    "error": null
+  },
+  "FccSparsityArrcRet5": {
+    "value": 0.921654705882353,
+    "formatted": "0.92",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC base+correction R^2 at 5% lab retention",
+    "used_in": "\u00a74 FCC sparsity map",
+    "error": null
+  },
+  "FccSparsityHoursRet5": {
+    "value": 3.342333333333334,
+    "formatted": "3.3",
+    "csv": "sparse_lab/fcc_sparse_lab_classical.csv",
+    "n_rows": 30,
+    "desc": "FCC mean lab-return interval at 5% retention (hours/sample)",
+    "used_in": "\u00a74 FCC sparsity map table",
+    "error": null
+  },
+  "FccSparsityGainRet3": {
+    "value": 0.47364686274509804,
+    "formatted": "0.47",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC correction gain over static at 3% lab retention",
+    "used_in": "abstract; \u00a74 FCC sparsity map",
+    "error": null
+  },
+  "FccSparsityArrcRet3": {
+    "value": 0.9001264705882353,
+    "formatted": "0.90",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC base+correction R^2 at 3% lab retention",
+    "used_in": "\u00a74 FCC sparsity map",
+    "error": null
+  },
+  "FccSparsityHoursRet3": {
+    "value": 5.586333333333332,
+    "formatted": "5.6",
+    "csv": "sparse_lab/fcc_sparse_lab_classical.csv",
+    "n_rows": 30,
+    "desc": "FCC mean lab-return interval at 3% retention (hours/sample)",
+    "used_in": "\u00a74 FCC sparsity map table",
+    "error": null
+  },
+  "FccSparsityGainRet2": {
+    "value": 0.44736000000000004,
+    "formatted": "0.45",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC correction gain over static at 2% lab retention",
+    "used_in": "abstract; \u00a74 FCC sparsity map",
+    "error": null
+  },
+  "FccSparsityArrcRet2": {
+    "value": 0.8842919607843137,
+    "formatted": "0.88",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC base+correction R^2 at 2% lab retention",
+    "used_in": "\u00a74 FCC sparsity map",
+    "error": null
+  },
+  "FccSparsityHoursRet2": {
+    "value": 8.547333333333333,
+    "formatted": "8.5",
+    "csv": "sparse_lab/fcc_sparse_lab_classical.csv",
+    "n_rows": 30,
+    "desc": "FCC mean lab-return interval at 2% retention (hours/sample)",
+    "used_in": "\u00a74 FCC sparsity map table",
+    "error": null
+  },
+  "FccSparsityGainRet1": {
+    "value": 0.38430137254901964,
+    "formatted": "0.38",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC correction gain over static at 1% lab retention",
+    "used_in": "abstract; \u00a74 FCC sparsity map",
+    "error": null
+  },
+  "FccSparsityArrcRet1": {
+    "value": 0.801686274509804,
+    "formatted": "0.80",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC base+correction R^2 at 1% lab retention",
+    "used_in": "\u00a74 FCC sparsity map",
+    "error": null
+  },
+  "FccSparsityHoursRet1": {
+    "value": 17.028333333333325,
+    "formatted": "17.0",
+    "csv": "sparse_lab/fcc_sparse_lab_classical.csv",
+    "n_rows": 30,
+    "desc": "FCC mean lab-return interval at 1% retention (hours/sample)",
+    "used_in": "\u00a74 FCC sparsity map table",
+    "error": null
+  },
+  "FccSparsityBaseRet50": {
+    "value": 0.421553137254902,
+    "formatted": "0.42",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC static base R^2 at 50% retention (~flat ~0.43, valid bases)",
+    "used_in": "\u00a74 FCC sparsity map",
+    "error": null
+  },
+  "FccSparsityBaseRet1": {
+    "value": 0.4173849019607843,
+    "formatted": "0.42",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC static base R^2 at 1% retention (~flat ~0.43, valid bases)",
+    "used_in": "\u00a74 FCC sparsity map",
+    "error": null
+  },
+  "FeStaticSwingMax": {
+    "value": 0.05600000000000005,
+    "formatted": "0.06",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 12,
+    "desc": "Max static-base R^2 swing across n_lags {0,1,5} over the four bases other than Ridge (HistGBDT 0.625->0.681)",
+    "used_in": "abstract; \u00a74 FE ablation",
+    "error": null
+  },
+  "FeCorrectedSwingMax": {
+    "value": 0.040000000000000036,
+    "formatted": "0.04",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 12,
+    "desc": "Max base+correction R^2 swing across n_lags over the four bases other than Ridge",
+    "used_in": "abstract; \u00a74 FE ablation",
+    "error": null
+  },
+  "FeRidgeCorrectedSwing": {
+    "value": 0.34700000000000003,
+    "formatted": "0.347",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 3,
+    "desc": "Ridge base+correction R^2 swing across n_lags (the exception)",
+    "used_in": "\u00a74 FE ablation Ridge disclosure",
+    "error": null
+  },
+  "FeElasticNetStaticLagZero": {
+    "value": 0.552,
+    "formatted": "0.55",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow ElasticNet static R^2 at n_lags=0",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeElasticNetStaticLagFive": {
+    "value": 0.506,
+    "formatted": "0.51",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow ElasticNet static R^2 at n_lags=5",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "BrokenDowiTransformerStatic": {
+    "value": -0.13915333333333332,
+    "formatted": "-0.14",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow iTransformer static R^2 (broken base, disclosed)",
+    "used_in": "\u00a74 limitation",
+    "error": null
+  },
+  "BrokenFccKSFNetStatic": {
+    "value": -0.38857333333333327,
+    "formatted": "-0.39",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC KSF-Net static R^2 (broken base, disclosed)",
+    "used_in": "\u00a74 limitation",
+    "error": null
+  },
+  "NBaseModels": {
+    "value": 18.0,
+    "formatted": "18",
+    "csv": "__per_method__",
+    "n_rows": 18,
+    "desc": "Number of base models benchmarked",
+    "used_in": "abstract; \u00a73 protocol",
+    "error": null
+  },
+  "NProcesses": {
+    "value": 2.0,
+    "formatted": "2",
+    "csv": "__per_method__",
+    "n_rows": 36,
+    "desc": "Number of processes",
+    "used_in": "abstract; \u00a73 protocol",
+    "error": null
+  },
+  "DowNModelLabels": {
+    "value": 1585.0,
+    "formatted": "1585",
+    "csv": "sparse_lab/dow_real_cadence_classical.csv",
+    "n_rows": 30,
+    "desc": "Dow real assay training rows after 5-lag feature prep (recovered events)",
+    "used_in": "\u00a73 dataset",
+    "error": null
+  },
+  "PerBaseDowRidgeStatic": {
+    "value": 0.444,
+    "formatted": "0.444",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow Ridge static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowRidgeArrc": {
+    "value": 0.65,
+    "formatted": "0.650",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow Ridge base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowElasticNetStatic": {
+    "value": 0.506,
+    "formatted": "0.506",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow ElasticNet static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowElasticNetArrc": {
+    "value": 0.707,
+    "formatted": "0.707",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow ElasticNet base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowLassoStatic": {
+    "value": 0.504,
+    "formatted": "0.504",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow Lasso static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowLassoArrc": {
+    "value": 0.698,
+    "formatted": "0.698",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow Lasso base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowHuberStatic": {
+    "value": 0.647,
+    "formatted": "0.647",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow Huber static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowHuberArrc": {
+    "value": 0.749,
+    "formatted": "0.749",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow Huber base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowPLSStatic": {
+    "value": 0.599,
+    "formatted": "0.599",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow PLS static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowPLSArrc": {
+    "value": 0.731,
+    "formatted": "0.731",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow PLS base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowRandomForestStatic": {
+    "value": 0.509,
+    "formatted": "0.509",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow RandomForest static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowRandomForestArrc": {
+    "value": 0.734,
+    "formatted": "0.734",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow RandomForest base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowXGBoostStatic": {
+    "value": 0.624,
+    "formatted": "0.624",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow XGBoost static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowXGBoostArrc": {
+    "value": 0.763,
+    "formatted": "0.763",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow XGBoost base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowHistGBDTStatic": {
+    "value": 0.681,
+    "formatted": "0.681",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow HistGBDT static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowHistGBDTArrc": {
+    "value": 0.791,
+    "formatted": "0.791",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow HistGBDT base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowExtraTreesStatic": {
+    "value": 0.586,
+    "formatted": "0.586",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow ExtraTrees static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowExtraTreesArrc": {
+    "value": 0.783,
+    "formatted": "0.783",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow ExtraTrees base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowKSFNetStatic": {
+    "value": 0.686,
+    "formatted": "0.686",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow KSF-Net static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowKSFNetArrc": {
+    "value": 0.777,
+    "formatted": "0.777",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow KSF-Net base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowDLinearStatic": {
+    "value": 0.048,
+    "formatted": "0.048",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow DLinear static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowDLinearArrc": {
+    "value": 0.404,
+    "formatted": "0.404",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow DLinear base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowPatchTSTStatic": {
+    "value": 0.434,
+    "formatted": "0.434",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow PatchTST static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowPatchTSTArrc": {
+    "value": 0.693,
+    "formatted": "0.693",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow PatchTST base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowTSMixerStatic": {
+    "value": 0.045,
+    "formatted": "0.045",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow TSMixer static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowTSMixerArrc": {
+    "value": 0.728,
+    "formatted": "0.728",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow TSMixer base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowTransformerStatic": {
+    "value": 0.385,
+    "formatted": "0.385",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow Transformer static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowTransformerArrc": {
+    "value": 0.658,
+    "formatted": "0.658",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow Transformer base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowiTransformerStatic": {
+    "value": -0.139,
+    "formatted": "-0.139",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow iTransformer static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowiTransformerArrc": {
+    "value": 0.699,
+    "formatted": "0.699",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow iTransformer base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowLSTMStatic": {
+    "value": 0.252,
+    "formatted": "0.252",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow LSTM static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowLSTMArrc": {
+    "value": 0.682,
+    "formatted": "0.682",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow LSTM base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowBiLSTMStatic": {
+    "value": 0.269,
+    "formatted": "0.269",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow BiLSTM static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowBiLSTMArrc": {
+    "value": 0.728,
+    "formatted": "0.728",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow BiLSTM base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowGRUStatic": {
+    "value": 0.319,
+    "formatted": "0.319",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow GRU static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseDowGRUArrc": {
+    "value": 0.744,
+    "formatted": "0.744",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "Dow GRU base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCRidgeStatic": {
+    "value": 0.44,
+    "formatted": "0.440",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC Ridge static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCRidgeArrc": {
+    "value": 0.937,
+    "formatted": "0.937",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC Ridge base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCElasticNetStatic": {
+    "value": 0.442,
+    "formatted": "0.442",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC ElasticNet static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCElasticNetArrc": {
+    "value": 0.945,
+    "formatted": "0.945",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC ElasticNet base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCLassoStatic": {
+    "value": 0.437,
+    "formatted": "0.437",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC Lasso static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCLassoArrc": {
+    "value": 0.946,
+    "formatted": "0.946",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC Lasso base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCHuberStatic": {
+    "value": 0.422,
+    "formatted": "0.422",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC Huber static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCHuberArrc": {
+    "value": 0.936,
+    "formatted": "0.936",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC Huber base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCPLSStatic": {
+    "value": 0.38,
+    "formatted": "0.380",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC PLS static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCPLSArrc": {
+    "value": 0.933,
+    "formatted": "0.933",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC PLS base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCRandomForestStatic": {
+    "value": 0.356,
+    "formatted": "0.356",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC RandomForest static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCRandomForestArrc": {
+    "value": 0.915,
+    "formatted": "0.915",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC RandomForest base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCXGBoostStatic": {
+    "value": 0.344,
+    "formatted": "0.344",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC XGBoost static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCXGBoostArrc": {
+    "value": 0.934,
+    "formatted": "0.934",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC XGBoost base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCHistGBDTStatic": {
+    "value": 0.34,
+    "formatted": "0.340",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC HistGBDT static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCHistGBDTArrc": {
+    "value": 0.929,
+    "formatted": "0.929",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC HistGBDT base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCExtraTreesStatic": {
+    "value": 0.393,
+    "formatted": "0.393",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC ExtraTrees static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCExtraTreesArrc": {
+    "value": 0.932,
+    "formatted": "0.932",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC ExtraTrees base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCKSFNetStatic": {
+    "value": -0.389,
+    "formatted": "-0.389",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC KSF-Net static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCKSFNetArrc": {
+    "value": 0.911,
+    "formatted": "0.911",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC KSF-Net base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCDLinearStatic": {
+    "value": 0.474,
+    "formatted": "0.474",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC DLinear static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCDLinearArrc": {
+    "value": 0.939,
+    "formatted": "0.939",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC DLinear base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCPatchTSTStatic": {
+    "value": 0.508,
+    "formatted": "0.508",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC PatchTST static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCPatchTSTArrc": {
+    "value": 0.914,
+    "formatted": "0.914",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC PatchTST base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCTSMixerStatic": {
+    "value": 0.565,
+    "formatted": "0.565",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC TSMixer static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCTSMixerArrc": {
+    "value": 0.884,
+    "formatted": "0.884",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC TSMixer base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCTransformerStatic": {
+    "value": 0.549,
+    "formatted": "0.549",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC Transformer static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCTransformerArrc": {
+    "value": 0.938,
+    "formatted": "0.938",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC Transformer base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCiTransformerStatic": {
+    "value": 0.24,
+    "formatted": "0.240",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC iTransformer static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCiTransformerArrc": {
+    "value": 0.91,
+    "formatted": "0.910",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC iTransformer base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCLSTMStatic": {
+    "value": 0.342,
+    "formatted": "0.342",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC LSTM static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCLSTMArrc": {
+    "value": 0.908,
+    "formatted": "0.908",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC LSTM base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCBiLSTMStatic": {
+    "value": 0.494,
+    "formatted": "0.494",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC BiLSTM static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCBiLSTMArrc": {
+    "value": 0.929,
+    "formatted": "0.929",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC BiLSTM base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCGRUStatic": {
+    "value": 0.508,
+    "formatted": "0.508",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC GRU static x->y R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "PerBaseFCCGRUArrc": {
+    "value": 0.926,
+    "formatted": "0.926",
+    "csv": "__per_method__",
+    "n_rows": 1,
+    "desc": "FCC GRU base+correction R^2 (sparse-lab, seed-mean)",
+    "used_in": "\u00a74 spread-collapse 18x2 table",
+    "error": null
+  },
+  "FccSparsityBaseRet30": {
+    "value": 0.4251356862745098,
+    "formatted": "0.43",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC static base R^2 at 30% retention",
+    "used_in": "\u00a74 FCC sparsity map table",
+    "error": null
+  },
+  "FccSparsityBaseRet20": {
+    "value": 0.4320858823529412,
+    "formatted": "0.43",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC static base R^2 at 20% retention",
+    "used_in": "\u00a74 FCC sparsity map table",
+    "error": null
+  },
+  "FccSparsityBaseRet10": {
+    "value": 0.4331933333333334,
+    "formatted": "0.43",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC static base R^2 at 10% retention",
+    "used_in": "\u00a74 FCC sparsity map table",
+    "error": null
+  },
+  "FccSparsityBaseRet5": {
+    "value": 0.41121392156862746,
+    "formatted": "0.41",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC static base R^2 at 5% retention",
+    "used_in": "\u00a74 FCC sparsity map table",
+    "error": null
+  },
+  "FccSparsityBaseRet3": {
+    "value": 0.42647960784313727,
+    "formatted": "0.43",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC static base R^2 at 3% retention",
+    "used_in": "\u00a74 FCC sparsity map table",
+    "error": null
+  },
+  "FccSparsityBaseRet2": {
+    "value": 0.4369319607843137,
+    "formatted": "0.44",
+    "csv": "__per_sparsity__",
+    "n_rows": 1,
+    "desc": "FCC static base R^2 at 2% retention",
+    "used_in": "\u00a74 FCC sparsity map table",
+    "error": null
+  },
+  "FeElasticNetLagZeroStatic": {
+    "value": 0.552,
+    "formatted": "0.552",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation ElasticNet static R^2 at n_lags=0",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeElasticNetLagZeroArrc": {
+    "value": 0.679,
+    "formatted": "0.679",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation ElasticNet base+correction R^2 at n_lags=0",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeElasticNetLagOneStatic": {
+    "value": 0.55,
+    "formatted": "0.550",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation ElasticNet static R^2 at n_lags=1",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeElasticNetLagOneArrc": {
+    "value": 0.674,
+    "formatted": "0.674",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation ElasticNet base+correction R^2 at n_lags=1",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeElasticNetLagFiveStatic": {
+    "value": 0.506,
+    "formatted": "0.506",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation ElasticNet static R^2 at n_lags=5",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeElasticNetLagFiveArrc": {
+    "value": 0.707,
+    "formatted": "0.707",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation ElasticNet base+correction R^2 at n_lags=5",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeHistGBDTLagZeroStatic": {
+    "value": 0.625,
+    "formatted": "0.625",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation HistGBDT static R^2 at n_lags=0",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeHistGBDTLagZeroArrc": {
+    "value": 0.751,
+    "formatted": "0.751",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation HistGBDT base+correction R^2 at n_lags=0",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeHistGBDTLagOneStatic": {
+    "value": 0.648,
+    "formatted": "0.648",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation HistGBDT static R^2 at n_lags=1",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeHistGBDTLagOneArrc": {
+    "value": 0.761,
+    "formatted": "0.761",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation HistGBDT base+correction R^2 at n_lags=1",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeHistGBDTLagFiveStatic": {
+    "value": 0.681,
+    "formatted": "0.681",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation HistGBDT static R^2 at n_lags=5",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeHistGBDTLagFiveArrc": {
+    "value": 0.791,
+    "formatted": "0.791",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation HistGBDT base+correction R^2 at n_lags=5",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeXGBoostLagZeroStatic": {
+    "value": 0.593,
+    "formatted": "0.593",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation XGBoost static R^2 at n_lags=0",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeXGBoostLagZeroArrc": {
+    "value": 0.732,
+    "formatted": "0.732",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation XGBoost base+correction R^2 at n_lags=0",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeXGBoostLagOneStatic": {
+    "value": 0.596,
+    "formatted": "0.596",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation XGBoost static R^2 at n_lags=1",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeXGBoostLagOneArrc": {
+    "value": 0.744,
+    "formatted": "0.744",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation XGBoost base+correction R^2 at n_lags=1",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeXGBoostLagFiveStatic": {
+    "value": 0.624,
+    "formatted": "0.624",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation XGBoost static R^2 at n_lags=5",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeXGBoostLagFiveArrc": {
+    "value": 0.763,
+    "formatted": "0.763",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation XGBoost base+correction R^2 at n_lags=5",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeRandomForestLagZeroStatic": {
+    "value": 0.491,
+    "formatted": "0.491",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation RandomForest static R^2 at n_lags=0",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeRandomForestLagZeroArrc": {
+    "value": 0.697,
+    "formatted": "0.697",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation RandomForest base+correction R^2 at n_lags=0",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeRandomForestLagOneStatic": {
+    "value": 0.471,
+    "formatted": "0.471",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation RandomForest static R^2 at n_lags=1",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeRandomForestLagOneArrc": {
+    "value": 0.713,
+    "formatted": "0.713",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation RandomForest base+correction R^2 at n_lags=1",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeRandomForestLagFiveStatic": {
+    "value": 0.509,
+    "formatted": "0.509",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation RandomForest static R^2 at n_lags=5",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeRandomForestLagFiveArrc": {
+    "value": 0.734,
+    "formatted": "0.734",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation RandomForest base+correction R^2 at n_lags=5",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeRidgeLagZeroStatic": {
+    "value": 0.27,
+    "formatted": "0.270",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation Ridge static R^2 at n_lags=0",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeRidgeLagZeroArrc": {
+    "value": 0.38,
+    "formatted": "0.380",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation Ridge base+correction R^2 at n_lags=0",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeRidgeLagOneStatic": {
+    "value": 0.04,
+    "formatted": "0.040",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation Ridge static R^2 at n_lags=1",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeRidgeLagOneArrc": {
+    "value": 0.303,
+    "formatted": "0.303",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation Ridge base+correction R^2 at n_lags=1",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeRidgeLagFiveStatic": {
+    "value": 0.444,
+    "formatted": "0.444",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation Ridge static R^2 at n_lags=5",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeRidgeLagFiveArrc": {
+    "value": 0.65,
+    "formatted": "0.650",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "Dow FE ablation Ridge base+correction R^2 at n_lags=5",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeNFeatLagZero": {
+    "value": 44.0,
+    "formatted": "44",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "FE ablation feature count at n_lags=0",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeNFeatLagOne": {
+    "value": 88.0,
+    "formatted": "88",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "FE ablation feature count at n_lags=1",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "FeNFeatLagFive": {
+    "value": 264.0,
+    "formatted": "264",
+    "csv": "sparse_lab/dow_fe_ablation.csv",
+    "n_rows": 1,
+    "desc": "FE ablation feature count at n_lags=5",
+    "used_in": "\u00a74 FE ablation table",
+    "error": null
+  },
+  "SpreadStaticSDDow": {
+    "value": 0.20107618544457515,
+    "formatted": "0.201",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "Dow static x->y R^2 SD over valid bases",
+    "used_in": "\u00a74 stats table",
+    "error": null
+  },
+  "BandDeployedSDDow": {
+    "value": 0.08822873014800457,
+    "formatted": "0.088",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "Dow deployed R^2 SD over valid bases",
+    "used_in": "\u00a74 stats table",
+    "error": null
+  },
+  "ReductionSDDow": {
+    "value": 56.121740646246735,
+    "formatted": "56",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "Dow SD-based spread reduction (%)",
+    "used_in": "abstract; \u00a74 stats table",
+    "error": null
+  },
+  "DowFriedmanP": {
+    "value": 0.0006822313750106477,
+    "formatted": "<10^{-3}",
+    "csv": "__sparse_raw__",
+    "n_rows": 54,
+    "desc": "Dow within-process Friedman p over valid bases",
+    "used_in": "\u00a74 stats table; \u00a74 significance",
+    "error": null
+  },
+  "DowClassicalSeedSDMax": {
+    "value": 0.006855559787500968,
+    "formatted": "0.007",
+    "csv": "__sparse_raw__",
+    "n_rows": 27,
+    "desc": "Dow max classical-pipeline seed SD of deployed R^2",
+    "used_in": "\u00a74 stats table; \u00a74 significance",
+    "error": null
+  },
+  "DowClassicalHybridSeedSDMax": {
+    "value": 0.01333251789173126,
+    "formatted": "0.013",
+    "csv": "__sparse_raw__",
+    "n_rows": 30,
+    "desc": "Dow max classical+hybrid seed SD of deployed R^2 (KSF-Net is the max on Dow)",
+    "used_in": "\u00a74 spread-collapse table caption",
+    "error": null
+  },
+  "FamilyMwuPDow": {
+    "value": 0.07115384615384615,
+    "formatted": "0.07",
+    "csv": "__sparse_raw__",
+    "n_rows": 54,
+    "desc": "Dow classical-vs-deep deployed Mann-Whitney p",
+    "used_in": "\u00a74 stats table; \u00a74 no-deep-advantage",
+    "error": null
+  },
+  "FamilyGapDow": {
+    "value": 0.07168179894179894,
+    "formatted": "0.072",
+    "csv": "__sparse_raw__",
+    "n_rows": 54,
+    "desc": "Dow |classical-mean - deep-mean| deployed R^2 (KSF-Net excluded)",
+    "used_in": "\u00a74 no-deep-advantage",
+    "error": null
+  },
+  "SpreadStaticSDFCC": {
+    "value": 0.08634532243197864,
+    "formatted": "0.086",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "FCC static x->y R^2 SD over valid bases",
+    "used_in": "\u00a74 stats table",
+    "error": null
+  },
+  "BandDeployedSDFCC": {
+    "value": 0.015931609349672988,
+    "formatted": "0.016",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "FCC deployed R^2 SD over valid bases",
+    "used_in": "\u00a74 stats table",
+    "error": null
+  },
+  "ReductionSDFCC": {
+    "value": 81.54896073006893,
+    "formatted": "82",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "FCC SD-based spread reduction (%)",
+    "used_in": "abstract; \u00a74 stats table",
+    "error": null
+  },
+  "FCCFriedmanP": {
+    "value": 6.150162402009633e-48,
+    "formatted": "<10^{-6}",
+    "csv": "__sparse_raw__",
+    "n_rows": 432,
+    "desc": "FCC within-process Friedman p over valid bases",
+    "used_in": "\u00a74 stats table; \u00a74 significance",
+    "error": null
+  },
+  "FCCClassicalSeedSDMax": {
+    "value": 0.021015459785595908,
+    "formatted": "0.021",
+    "csv": "__sparse_raw__",
+    "n_rows": 216,
+    "desc": "FCC max classical-pipeline seed SD of deployed R^2",
+    "used_in": "\u00a74 stats table; \u00a74 significance",
+    "error": null
+  },
+  "FCCClassicalHybridSeedSDMax": {
+    "value": 0.021015459785595908,
+    "formatted": "0.021",
+    "csv": "__sparse_raw__",
+    "n_rows": 240,
+    "desc": "FCC max classical+hybrid seed SD of deployed R^2 (KSF-Net is the max on Dow)",
+    "used_in": "\u00a74 spread-collapse table caption",
+    "error": null
+  },
+  "FamilyMwuPFCC": {
+    "value": 0.07445495680789799,
+    "formatted": "0.07",
+    "csv": "__sparse_raw__",
+    "n_rows": 432,
+    "desc": "FCC classical-vs-deep deployed Mann-Whitney p",
+    "used_in": "\u00a74 stats table; \u00a74 no-deep-advantage",
+    "error": null
+  },
+  "FamilyGapFCC": {
+    "value": 0.015494947916666613,
+    "formatted": "0.015",
+    "csv": "__sparse_raw__",
+    "n_rows": 432,
+    "desc": "FCC |classical-mean - deep-mean| deployed R^2 (KSF-Net excluded)",
+    "used_in": "\u00a74 no-deep-advantage",
+    "error": null
+  },
+  "FsAllDowStatic": {
+    "value": 0.5526986666666667,
+    "formatted": "0.55",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Dow mean static R^2 over classical bases, method=all",
+    "used_in": "\u00a74.3 FS table",
+    "error": null
+  },
+  "FsAllDeployedRank": {
+    "value": 2.56,
+    "formatted": "2.56",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Dem\u0161ar mean deployed rank over 9 environments, method=all",
+    "used_in": "\u00a74.3 FS table",
+    "error": null
+  },
+  "FsLassoDowStatic": {
+    "value": 0.5481713333333332,
+    "formatted": "0.55",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Dow mean static R^2 over classical bases, method=lasso",
+    "used_in": "\u00a74.3 FS table",
+    "error": null
+  },
+  "FsLassoDeployedRank": {
+    "value": 2.33,
+    "formatted": "2.33",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Dem\u0161ar mean deployed rank over 9 environments, method=lasso",
+    "used_in": "\u00a74.3 FS table",
+    "error": null
+  },
+  "FsLassoDeployedDelta": {
+    "value": 0.0025524444444444436,
+    "formatted": "+0.003",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: mean deployed R^2 delta vs all-features, method=lasso",
+    "used_in": "\u00a74.3 FS table",
+    "error": null
+  },
+  "FsLassoFeatFrac": {
+    "value": 14.07103825136612,
+    "formatted": "14",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: percent of features kept, method=lasso",
+    "used_in": "\u00a74.3 FS table",
+    "error": null
+  },
+  "FsPruneDowStatic": {
+    "value": 0.5454726666666668,
+    "formatted": "0.55",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Dow mean static R^2 over classical bases, method=prune_lasso",
+    "used_in": "\u00a74.3 FS table",
+    "error": null
+  },
+  "FsPruneDeployedRank": {
+    "value": 3.22,
+    "formatted": "3.22",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Dem\u0161ar mean deployed rank over 9 environments, method=prune_lasso",
+    "used_in": "\u00a74.3 FS table",
+    "error": null
+  },
+  "FsPruneDeployedDelta": {
+    "value": 0.0017619259259259322,
+    "formatted": "+0.002",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: mean deployed R^2 delta vs all-features, method=prune_lasso",
+    "used_in": "\u00a74.3 FS table",
+    "error": null
+  },
+  "FsPruneFeatFrac": {
+    "value": 8.583788706739526,
+    "formatted": "9",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: percent of features kept, method=prune_lasso",
+    "used_in": "\u00a74.3 FS table",
+    "error": null
+  },
+  "FsStabilityDowStatic": {
+    "value": 0.55847,
+    "formatted": "0.56",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Dow mean static R^2 over classical bases, method=stability",
+    "used_in": "\u00a74.3 FS table",
+    "error": null
+  },
+  "FsStabilityDeployedRank": {
+    "value": 4.67,
+    "formatted": "4.67",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Dem\u0161ar mean deployed rank over 9 environments, method=stability",
+    "used_in": "\u00a74.3 FS table",
+    "error": null
+  },
+  "FsStabilityDeployedDelta": {
+    "value": -0.004367999999999989,
+    "formatted": "-0.004",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: mean deployed R^2 delta vs all-features, method=stability",
+    "used_in": "\u00a74.3 FS table",
+    "error": null
+  },
+  "FsStabilityFeatFrac": {
+    "value": 34.31238615664845,
+    "formatted": "34",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: percent of features kept, method=stability",
+    "used_in": "\u00a74.3 FS table",
+    "error": null
+  },
+  "FsCorrDowStatic": {
+    "value": 0.642896,
+    "formatted": "0.64",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Dow mean static R^2 over classical bases, method=corr_topk",
+    "used_in": "\u00a74.3 FS table",
+    "error": null
+  },
+  "FsCorrDeployedRank": {
+    "value": 8.11,
+    "formatted": "8.11",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Dem\u0161ar mean deployed rank over 9 environments, method=corr_topk",
+    "used_in": "\u00a74.3 FS table",
+    "error": null
+  },
+  "FsCorrDeployedDelta": {
+    "value": -0.02953007407407408,
+    "formatted": "-0.030",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: mean deployed R^2 delta vs all-features, method=corr_topk",
+    "used_in": "\u00a74.3 FS table",
+    "error": null
+  },
+  "FsCorrFeatFrac": {
+    "value": 14.07103825136612,
+    "formatted": "14",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: percent of features kept, method=corr_topk",
+    "used_in": "\u00a74.3 FS table",
+    "error": null
+  },
+  "FsMiDowStatic": {
+    "value": 0.5620046666666667,
+    "formatted": "0.56",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Dow mean static R^2 over classical bases, method=mutual_info",
+    "used_in": "\u00a74.3 FS table",
+    "error": null
+  },
+  "FsMiDeployedRank": {
+    "value": 7.33,
+    "formatted": "7.33",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Dem\u0161ar mean deployed rank over 9 environments, method=mutual_info",
+    "used_in": "\u00a74.3 FS table",
+    "error": null
+  },
+  "FsMiDeployedDelta": {
+    "value": -0.028195185185185195,
+    "formatted": "-0.028",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: mean deployed R^2 delta vs all-features, method=mutual_info",
+    "used_in": "\u00a74.3 FS table",
+    "error": null
+  },
+  "FsMiFeatFrac": {
+    "value": 14.07103825136612,
+    "formatted": "14",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: percent of features kept, method=mutual_info",
+    "used_in": "\u00a74.3 FS table",
+    "error": null
+  },
+  "FsMiFeatFracDow": {
+    "value": 17.424242424242426,
+    "formatted": "17",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: percent of features mutual_info keeps on Dow alone (46/264)",
+    "used_in": "\u00a74.3 Ridge MI gain sentence",
+    "error": null
+  },
+  "FsElasticNetStaticAll": {
+    "value": 0.5061,
+    "formatted": "0.51",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: ElasticNet Dow static R^2 with all features",
+    "used_in": "\u00a74.3 FS prose",
+    "error": null
+  },
+  "FsElasticNetStaticBest": {
+    "value": 0.63644,
+    "formatted": "0.64",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: ElasticNet Dow static R^2 with the best selector",
+    "used_in": "\u00a74.3 FS prose",
+    "error": null
+  },
+  "FsRidgeDowDeployedAll": {
+    "value": 0.65032,
+    "formatted": "0.650",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Dow Ridge deployed R^2 with all 264 features",
+    "used_in": "\u00a74.3 FS reversal",
+    "error": null
+  },
+  "FsRidgeDowDeployedBest": {
+    "value": 0.76538,
+    "formatted": "0.765",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Dow Ridge deployed R^2 with the best selector",
+    "used_in": "\u00a74.3 FS reversal",
+    "error": null
+  },
+  "FsRidgeDowDeployedGain": {
+    "value": 0.11505999999999994,
+    "formatted": "+0.115",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Dow Ridge deployed gain of the best selector over all-features",
+    "used_in": "\u00a74.3 FS reversal",
+    "error": null
+  },
+  "FsElasticNetDowDeployedAll": {
+    "value": 0.70691,
+    "formatted": "0.707",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Dow ElasticNet deployed R^2 with all 264 features",
+    "used_in": "\u00a74.3 FS reversal",
+    "error": null
+  },
+  "FsElasticNetDowDeployedBest": {
+    "value": 0.76172,
+    "formatted": "0.762",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Dow ElasticNet deployed R^2 with the best selector",
+    "used_in": "\u00a74.3 FS reversal",
+    "error": null
+  },
+  "FsElasticNetDowDeployedGain": {
+    "value": 0.054809999999999914,
+    "formatted": "+0.055",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Dow ElasticNet deployed gain of the best selector over all-features",
+    "used_in": "\u00a74.3 FS reversal",
+    "error": null
+  },
+  "FsHistGBDTDowDeployedAll": {
+    "value": 0.7913,
+    "formatted": "0.791",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Dow HistGBDT deployed R^2 with all 264 features",
+    "used_in": "\u00a74.3 FS reversal",
+    "error": null
+  },
+  "FsHistGBDTDowDeployedBest": {
+    "value": 0.80272,
+    "formatted": "0.803",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Dow HistGBDT deployed R^2 with the best selector",
+    "used_in": "\u00a74.3 FS reversal",
+    "error": null
+  },
+  "FsHistGBDTDowDeployedGain": {
+    "value": 0.011419999999999986,
+    "formatted": "+0.011",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Dow HistGBDT deployed gain of the best selector over all-features",
+    "used_in": "\u00a74.3 FS reversal",
+    "error": null
+  },
+  "FsDemsarDeployedP": {
+    "value": 1.490678023672144e-06,
+    "formatted": "<10^{-5}",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Friedman p across 9 environments, deployed",
+    "used_in": "\u00a74.3 FS table caption",
+    "error": null
+  },
+  "FsDemsarStaticP": {
+    "value": 9.255676258845689e-08,
+    "formatted": "<10^{-6}",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Friedman p across 9 environments, static",
+    "used_in": "\u00a74.3 FS table caption",
+    "error": null
+  },
+  "FsNemenyiCD": {
+    "value": 4.0046647799784685,
+    "formatted": "4.0",
+    "csv": "__fs_sweep__",
+    "n_rows": 1215,
+    "desc": "FS: Nemenyi critical difference (k=9 conditions, n=9 environments)",
+    "used_in": "\u00a74.3 FS table caption",
+    "error": null
+  },
+  "StaticDeployedSpearmanDow": {
+    "value": 0.7198039366421816,
+    "formatted": "0.72",
+    "csv": "__per_method__",
+    "n_rows": 18,
+    "desc": "Dow within-process Spearman of static vs deployed R^2 (valid bases)",
+    "used_in": "\u00a74 rank decoupling",
+    "error": null
+  },
+  "StaticDeployedSpearmanPDow": {
+    "value": 0.0011222967349074871,
+    "formatted": "0.001",
+    "csv": "__per_method__",
+    "n_rows": 18,
+    "desc": "Dow p-value of the static-vs-deployed rank correlation",
+    "used_in": "\u00a74 rank decoupling",
+    "error": null
+  },
+  "StaticDeployedSpearmanFCC": {
+    "value": 0.14110429447852763,
+    "formatted": "0.14",
+    "csv": "__per_method__",
+    "n_rows": 18,
+    "desc": "FCC within-process Spearman of static vs deployed R^2 (valid bases)",
+    "used_in": "\u00a74 rank decoupling",
+    "error": null
+  },
+  "StaticDeployedSpearmanPFCC": {
+    "value": 0.5890670159322869,
+    "formatted": "0.59",
+    "csv": "__per_method__",
+    "n_rows": 18,
+    "desc": "FCC p-value of the static-vs-deployed rank correlation",
+    "used_in": "\u00a74 rank decoupling",
+    "error": null
+  },
+  "AlphaDow": {
+    "value": 0.5,
+    "formatted": "0.50",
+    "csv": "__sparse_raw__",
+    "n_rows": 54,
+    "desc": "median selected ema_adaptive alpha over Dow valid-base cells",
+    "used_in": "\u00a73 adaptive alpha; \u00a74.6 robustness",
+    "error": null
+  },
+  "AlphaDowMeanWeight": {
+    "value": 0.5137254901960784,
+    "formatted": "0.51",
+    "csv": "__sparse_raw__",
+    "n_rows": 54,
+    "desc": "mean selected ema_adaptive alpha over the 17 valid Dow bases x 3 seeds",
+    "used_in": "\u00a74.5 rule robustness",
+    "error": null
+  },
+  "AlphaFccDense": {
+    "value": 0.9500000000000002,
+    "formatted": "0.95",
+    "csv": "__sparse_raw__",
+    "n_rows": 432,
+    "desc": "mean selected alpha over valid FCC bases at 50% retention (densest)",
+    "used_in": "\u00a73 adaptive alpha",
+    "error": null
+  },
+  "AlphaFccSparsest": {
+    "value": 0.7784313725490196,
+    "formatted": "0.78",
+    "csv": "__sparse_raw__",
+    "n_rows": 432,
+    "desc": "mean selected alpha over valid FCC bases at 1% retention (sparsest)",
+    "used_in": "\u00a73 adaptive alpha",
+    "error": null
+  },
+  "FccEffectiveBlocks": {
+    "value": 8.0,
+    "formatted": "8",
+    "csv": "__sparse_raw__",
+    "n_rows": 432,
+    "desc": "FCC independent feedback strata (retention levels), the effective block count for the within-process test (seeds are deterministic)",
+    "used_in": "\u00a74 significance",
+    "error": null
+  },
+  "FccKendallW": {
+    "value": 0.8517922794117647,
+    "formatted": "0.85",
+    "csv": "__sparse_raw__",
+    "n_rows": 432,
+    "desc": "FCC Kendall's W concordance of the model ranking across the 8 retention strata (dependence-aware within-process evidence)",
+    "used_in": "\u00a74 significance",
+    "error": null
+  },
+  "FccFriedmanNSigStrata": {
+    "value": 7.0,
+    "formatted": "7",
+    "csv": "__sparse_raw__",
+    "n_rows": 432,
+    "desc": "FCC: number of the 8 retention strata with a significant model effect (per-stratum Friedman, 10 mask-seed blocks x 9 classical bases); 7 of 8",
+    "used_in": "\u00a74 significance",
+    "error": null
+  },
+  "FccFriedmanPRetOne": {
+    "value": 0.13530777504722144,
+    "formatted": "0.14",
+    "csv": "__sparse_raw__",
+    "n_rows": 432,
+    "desc": "FCC: per-stratum Friedman p at the sparsest 1% retention (10 mask blocks; not significant)",
+    "used_in": "\u00a74 significance",
+    "error": null
+  },
+  "FccClassicalBandRetOne": {
+    "value": 0.03453499999999998,
+    "formatted": "0.035",
+    "csv": "__sparse_raw__",
+    "n_rows": 432,
+    "desc": "FCC classical deployed band at 1% retention (10-mask means; the CI comparison panel)",
+    "used_in": "\u00a74.4 mask replication; S5",
+    "error": null
+  },
+  "StaticXProcSpearman": {
+    "value": -0.6558823529411765,
+    "formatted": "-0.66",
+    "csv": "__sparse_raw__",
+    "n_rows": 486,
+    "desc": "cross-process Spearman rho of static R^2 (valid-on-both bases)",
+    "used_in": "\u00a74 stats table; \u00a74 no-systematic-winner",
+    "error": null
+  },
+  "DeployedXProcSpearman": {
+    "value": -0.28529411764705886,
+    "formatted": "-0.29",
+    "csv": "__sparse_raw__",
+    "n_rows": 486,
+    "desc": "cross-process Spearman rho of deployed R^2 (valid-on-both bases)",
+    "used_in": "\u00a74 stats table; \u00a74 no-systematic-winner",
+    "error": null
+  },
+  "DeployedXProcSpearmanP": {
+    "value": 0.28413874015956303,
+    "formatted": "0.28",
+    "csv": "__sparse_raw__",
+    "n_rows": 486,
+    "desc": "cross-process Spearman p of deployed R^2 (valid-on-both bases)",
+    "used_in": "\u00a74 stats table; \u00a74 no-systematic-winner",
+    "error": null
+  },
+  "StaticXProcSpearmanP": {
+    "value": 0.005800736962231502,
+    "formatted": "0.006",
+    "csv": "__sparse_raw__",
+    "n_rows": 486,
+    "desc": "cross-process Spearman p of static R^2 (valid-on-both bases)",
+    "used_in": "\u00a74 stats table; \u00a74 no-systematic-winner",
+    "error": null
+  },
+  "RuleBandNaiveDow": {
+    "value": 0.424,
+    "formatted": "0.424",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow deployed band width under rule naive (valid bases)",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleLoNaiveDow": {
+    "value": 0.335,
+    "formatted": "0.335",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow deployed R^2 under rule naive, min over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleHiNaiveDow": {
+    "value": 0.759,
+    "formatted": "0.759",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow deployed R^2 under rule naive, max over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleBandMeanBiasDow": {
+    "value": 0.895,
+    "formatted": "0.895",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow deployed band width under rule mean_bias (valid bases)",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleLoMeanBiasDow": {
+    "value": -0.219,
+    "formatted": "-0.219",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow deployed R^2 under rule mean_bias, min over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleHiMeanBiasDow": {
+    "value": 0.676,
+    "formatted": "0.676",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow deployed R^2 under rule mean_bias, max over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleBandAROneDow": {
+    "value": 0.36800000000000005,
+    "formatted": "0.368",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow deployed band width under rule ar1 (valid bases)",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleLoAROneDow": {
+    "value": 0.426,
+    "formatted": "0.426",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow deployed R^2 under rule ar1, min over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleHiAROneDow": {
+    "value": 0.794,
+    "formatted": "0.794",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow deployed R^2 under rule ar1, max over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleBandAROneHuberDow": {
+    "value": 0.36200000000000004,
+    "formatted": "0.362",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow deployed band width under rule ar1_huber (valid bases)",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleLoAROneHuberDow": {
+    "value": 0.41,
+    "formatted": "0.410",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow deployed R^2 under rule ar1_huber, min over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleHiAROneHuberDow": {
+    "value": 0.772,
+    "formatted": "0.772",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow deployed R^2 under rule ar1_huber, max over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleBandEmaFixedDow": {
+    "value": 0.331,
+    "formatted": "0.331",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow deployed band width under rule ema (valid bases)",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleLoEmaFixedDow": {
+    "value": 0.464,
+    "formatted": "0.464",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow deployed R^2 under rule ema, min over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleHiEmaFixedDow": {
+    "value": 0.795,
+    "formatted": "0.795",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow deployed R^2 under rule ema, max over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleBandEmaAdaptiveDow": {
+    "value": 0.387,
+    "formatted": "0.387",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow deployed band width under rule ema_adaptive (valid bases)",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleLoEmaAdaptiveDow": {
+    "value": 0.404,
+    "formatted": "0.404",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow deployed R^2 under rule ema_adaptive, min over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleHiEmaAdaptiveDow": {
+    "value": 0.791,
+    "formatted": "0.791",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow deployed R^2 under rule ema_adaptive, max over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleBandQinOblDow": {
+    "value": 0.44199999999999995,
+    "formatted": "0.442",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow deployed band width under rule qin_obl (valid bases)",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleLoQinOblDow": {
+    "value": 0.258,
+    "formatted": "0.258",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow deployed R^2 under rule qin_obl, min over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleHiQinOblDow": {
+    "value": 0.7,
+    "formatted": "0.700",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow deployed R^2 under rule qin_obl, max over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RecursiveBandMinDow": {
+    "value": 0.331,
+    "formatted": "0.331",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 119,
+    "desc": "Dow narrowest deployed band across the five recursive rules",
+    "used_in": "\u00a74.5 rule robustness",
+    "error": null
+  },
+  "RecursiveBandMaxDow": {
+    "value": 0.424,
+    "formatted": "0.424",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 119,
+    "desc": "Dow widest deployed band across the five recursive rules",
+    "used_in": "\u00a74.5 rule robustness",
+    "error": null
+  },
+  "MeanBiasBandRatioDow": {
+    "value": 2.3126614987080103,
+    "formatted": "2.3",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 119,
+    "desc": "Dow mean_bias band width divided by the ema_adaptive band width",
+    "used_in": "\u00a74.5 rule robustness",
+    "error": null
+  },
+  "RuleMeanEmaAdaptiveDow": {
+    "value": 0.7070588235294117,
+    "formatted": "0.707",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow mean deployed R^2 over valid bases under rule ema_adaptive",
+    "used_in": "\u00a74.5 gain schedule",
+    "error": null
+  },
+  "RuleMeanAROneDow": {
+    "value": 0.7038235294117646,
+    "formatted": "0.704",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow mean deployed R^2 over valid bases under rule ar1",
+    "used_in": "\u00a74.5 gain schedule",
+    "error": null
+  },
+  "RuleMeanNaiveDow": {
+    "value": 0.6876470588235294,
+    "formatted": "0.688",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow mean deployed R^2 over valid bases under rule naive",
+    "used_in": "\u00a74.5 gain schedule",
+    "error": null
+  },
+  "RuleMeanQinOblDow": {
+    "value": 0.49147058823529416,
+    "formatted": "0.491",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow mean deployed R^2 over valid bases under rule qin_obl",
+    "used_in": "\u00a74.5 gain schedule",
+    "error": null
+  },
+  "RuleMeanMeanBiasDow": {
+    "value": 0.35770588235294115,
+    "formatted": "0.358",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "Dow mean deployed R^2 over valid bases under rule mean_bias",
+    "used_in": "\u00a74.5 gain schedule",
+    "error": null
+  },
+  "RuleBandNaiveFcc": {
+    "value": 0.06999999999999995,
+    "formatted": "0.070",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC deployed band width under rule naive (valid bases)",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleLoNaiveFcc": {
+    "value": 0.875,
+    "formatted": "0.875",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC deployed R^2 under rule naive, min over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleHiNaiveFcc": {
+    "value": 0.945,
+    "formatted": "0.945",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC deployed R^2 under rule naive, max over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleBandMeanBiasFcc": {
+    "value": 0.20800000000000002,
+    "formatted": "0.208",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC deployed band width under rule mean_bias (valid bases)",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleLoMeanBiasFcc": {
+    "value": 0.426,
+    "formatted": "0.426",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC deployed R^2 under rule mean_bias, min over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleHiMeanBiasFcc": {
+    "value": 0.634,
+    "formatted": "0.634",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC deployed R^2 under rule mean_bias, max over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleBandAROneFcc": {
+    "value": 0.06099999999999994,
+    "formatted": "0.061",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC deployed band width under rule ar1 (valid bases)",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleLoAROneFcc": {
+    "value": 0.886,
+    "formatted": "0.886",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC deployed R^2 under rule ar1, min over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleHiAROneFcc": {
+    "value": 0.947,
+    "formatted": "0.947",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC deployed R^2 under rule ar1, max over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleBandAROneHuberFcc": {
+    "value": 0.061999999999999944,
+    "formatted": "0.062",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC deployed band width under rule ar1_huber (valid bases)",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleLoAROneHuberFcc": {
+    "value": 0.885,
+    "formatted": "0.885",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC deployed R^2 under rule ar1_huber, min over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleHiAROneHuberFcc": {
+    "value": 0.947,
+    "formatted": "0.947",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC deployed R^2 under rule ar1_huber, max over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleBandEmaFixedFcc": {
+    "value": 0.07100000000000006,
+    "formatted": "0.071",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC deployed band width under rule ema (valid bases)",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleLoEmaFixedFcc": {
+    "value": 0.854,
+    "formatted": "0.854",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC deployed R^2 under rule ema, min over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleHiEmaFixedFcc": {
+    "value": 0.925,
+    "formatted": "0.925",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC deployed R^2 under rule ema, max over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleBandEmaAdaptiveFcc": {
+    "value": 0.061999999999999944,
+    "formatted": "0.062",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC deployed band width under rule ema_adaptive (valid bases)",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleLoEmaAdaptiveFcc": {
+    "value": 0.884,
+    "formatted": "0.884",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC deployed R^2 under rule ema_adaptive, min over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleHiEmaAdaptiveFcc": {
+    "value": 0.946,
+    "formatted": "0.946",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC deployed R^2 under rule ema_adaptive, max over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleBandQinOblFcc": {
+    "value": 0.19000000000000006,
+    "formatted": "0.190",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC deployed band width under rule qin_obl (valid bases)",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleLoQinOblFcc": {
+    "value": 0.497,
+    "formatted": "0.497",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC deployed R^2 under rule qin_obl, min over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RuleHiQinOblFcc": {
+    "value": 0.687,
+    "formatted": "0.687",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC deployed R^2 under rule qin_obl, max over valid bases",
+    "used_in": "\u00a74.5 rule robustness table",
+    "error": null
+  },
+  "RecursiveBandMinFcc": {
+    "value": 0.06099999999999994,
+    "formatted": "0.061",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 119,
+    "desc": "FCC narrowest deployed band across the five recursive rules",
+    "used_in": "\u00a74.5 rule robustness",
+    "error": null
+  },
+  "RecursiveBandMaxFcc": {
+    "value": 0.07100000000000006,
+    "formatted": "0.071",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 119,
+    "desc": "FCC widest deployed band across the five recursive rules",
+    "used_in": "\u00a74.5 rule robustness",
+    "error": null
+  },
+  "MeanBiasBandRatioFcc": {
+    "value": 3.3548387096774226,
+    "formatted": "3.4",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 119,
+    "desc": "FCC mean_bias band width divided by the ema_adaptive band width",
+    "used_in": "\u00a74.5 rule robustness",
+    "error": null
+  },
+  "RuleMeanEmaAdaptiveFcc": {
+    "value": 0.9267647058823529,
+    "formatted": "0.927",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC mean deployed R^2 over valid bases under rule ema_adaptive",
+    "used_in": "\u00a74.5 gain schedule",
+    "error": null
+  },
+  "RuleMeanAROneFcc": {
+    "value": 0.9279411764705883,
+    "formatted": "0.928",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC mean deployed R^2 over valid bases under rule ar1",
+    "used_in": "\u00a74.5 gain schedule",
+    "error": null
+  },
+  "RuleMeanNaiveFcc": {
+    "value": 0.9234705882352942,
+    "formatted": "0.923",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC mean deployed R^2 over valid bases under rule naive",
+    "used_in": "\u00a74.5 gain schedule",
+    "error": null
+  },
+  "RuleMeanQinOblFcc": {
+    "value": 0.6015294117647059,
+    "formatted": "0.602",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC mean deployed R^2 over valid bases under rule qin_obl",
+    "used_in": "\u00a74.5 gain schedule",
+    "error": null
+  },
+  "RuleMeanMeanBiasFcc": {
+    "value": 0.5242941176470589,
+    "formatted": "0.524",
+    "csv": "__per_method_by_mode__",
+    "n_rows": 17,
+    "desc": "FCC mean deployed R^2 over valid bases under rule mean_bias",
+    "used_in": "\u00a74.5 gain schedule",
+    "error": null
+  },
+  "DowSigmaY": {
+    "value": 1.0528786353690105,
+    "formatted": "1.053",
+    "csv": "sparse_lab/dow_real_cadence_classical.csv",
+    "n_rows": 30,
+    "desc": "Dow evaluation target std (impurity units)",
+    "used_in": "\u00a74 error metrics",
+    "error": null
+  },
+  "StaticNrmseDowMin": {
+    "value": 0.5603570290448759,
+    "formatted": "0.560",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "Dow static nRMSE, best base",
+    "used_in": "\u00a74 error metrics",
+    "error": null
+  },
+  "StaticNrmseDowMax": {
+    "value": 0.9772410142846032,
+    "formatted": "0.977",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "Dow static nRMSE, worst base",
+    "used_in": "\u00a74 error metrics",
+    "error": null
+  },
+  "DeployedNrmseDowMin": {
+    "value": 0.45716517802649836,
+    "formatted": "0.457",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "Dow deployed nRMSE, best base",
+    "used_in": "\u00a74 error metrics",
+    "error": null
+  },
+  "DeployedNrmseDowMax": {
+    "value": 0.7720103626247513,
+    "formatted": "0.772",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "Dow deployed nRMSE, worst base",
+    "used_in": "\u00a74 error metrics",
+    "error": null
+  },
+  "StaticNrmseFCCMin": {
+    "value": 0.659545297913646,
+    "formatted": "0.660",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "FCC static nRMSE, best base",
+    "used_in": "\u00a74 error metrics",
+    "error": null
+  },
+  "StaticNrmseFCCMax": {
+    "value": 0.8717797887081347,
+    "formatted": "0.872",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "FCC static nRMSE, worst base",
+    "used_in": "\u00a74 error metrics",
+    "error": null
+  },
+  "DeployedNrmseFCCMin": {
+    "value": 0.2323790007724451,
+    "formatted": "0.232",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "FCC deployed nRMSE, best base",
+    "used_in": "\u00a74 error metrics",
+    "error": null
+  },
+  "DeployedNrmseFCCMax": {
+    "value": 0.340587727318528,
+    "formatted": "0.341",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "FCC deployed nRMSE, worst base",
+    "used_in": "\u00a74 error metrics",
+    "error": null
+  },
+  "DowPhysStaticRmseMin": {
+    "value": 0.5899879440602019,
+    "formatted": "0.590",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "Dow static RMSE (impurity units), best base",
+    "used_in": "\u00a74 error metrics",
+    "error": null
+  },
+  "DowPhysStaticRmseMax": {
+    "value": 1.0289161855466007,
+    "formatted": "1.029",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "Dow static RMSE (impurity units), worst base",
+    "used_in": "\u00a74 error metrics",
+    "error": null
+  },
+  "DowPhysDeployedRmseMin": {
+    "value": 0.48133944877877033,
+    "formatted": "0.481",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "Dow deployed RMSE (impurity units), best base",
+    "used_in": "\u00a74 error metrics",
+    "error": null
+  },
+  "DowPhysDeployedRmseMax": {
+    "value": 0.8128332170910831,
+    "formatted": "0.813",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "Dow deployed RMSE (impurity units), worst base",
+    "used_in": "\u00a74 error metrics",
+    "error": null
+  },
+  "BandWidthDowClassical": {
+    "value": 0.14100000000000001,
+    "formatted": "0.141",
+    "csv": "__per_method__",
+    "n_rows": 10,
+    "desc": "Dow deployed band width over the classical+hybrid bases",
+    "used_in": "abstract; \u00a74 spread-collapse",
+    "error": null
+  },
+  "BandDeployedDowClassicalMin": {
+    "value": 0.65,
+    "formatted": "0.650",
+    "csv": "__per_method__",
+    "n_rows": 10,
+    "desc": "Dow deployed R^2, min over classical+hybrid bases",
+    "used_in": "abstract; \u00a74 spread-collapse",
+    "error": null
+  },
+  "BandDeployedDowClassicalMax": {
+    "value": 0.791,
+    "formatted": "0.791",
+    "csv": "__per_method__",
+    "n_rows": 10,
+    "desc": "Dow deployed R^2, max over classical+hybrid bases",
+    "used_in": "abstract; \u00a74 spread-collapse",
+    "error": null
+  },
+  "BandDeployedDowClassicalMinTwo": {
+    "value": 0.65032,
+    "formatted": "0.65",
+    "csv": "__per_method__",
+    "n_rows": 10,
+    "desc": "Dow deployed R^2 min over classical+hybrid (2 d.p., abstract)",
+    "used_in": "abstract",
+    "error": null
+  },
+  "BandDeployedDowClassicalMaxTwo": {
+    "value": 0.7913,
+    "formatted": "0.79",
+    "csv": "__per_method__",
+    "n_rows": 10,
+    "desc": "Dow deployed R^2 max over classical+hybrid (2 d.p., abstract)",
+    "used_in": "abstract",
+    "error": null
+  },
+  "BandWidthFCCClassical": {
+    "value": 0.030999999999999917,
+    "formatted": "0.031",
+    "csv": "__per_method__",
+    "n_rows": 9,
+    "desc": "FCC deployed band width over the classical+hybrid bases",
+    "used_in": "abstract; \u00a74 spread-collapse",
+    "error": null
+  },
+  "BandDeployedFCCClassicalMin": {
+    "value": 0.915,
+    "formatted": "0.915",
+    "csv": "__per_method__",
+    "n_rows": 9,
+    "desc": "FCC deployed R^2, min over classical+hybrid bases",
+    "used_in": "abstract; \u00a74 spread-collapse",
+    "error": null
+  },
+  "BandDeployedFCCClassicalMax": {
+    "value": 0.946,
+    "formatted": "0.946",
+    "csv": "__per_method__",
+    "n_rows": 9,
+    "desc": "FCC deployed R^2, max over classical+hybrid bases",
+    "used_in": "abstract; \u00a74 spread-collapse",
+    "error": null
+  },
+  "BandDeployedFCCClassicalMinTwo": {
+    "value": 0.9150125,
+    "formatted": "0.92",
+    "csv": "__per_method__",
+    "n_rows": 9,
+    "desc": "FCC deployed R^2 min over classical+hybrid (2 d.p., abstract)",
+    "used_in": "abstract",
+    "error": null
+  },
+  "BandDeployedFCCClassicalMaxTwo": {
+    "value": 0.9457233333333334,
+    "formatted": "0.95",
+    "csv": "__per_method__",
+    "n_rows": 9,
+    "desc": "FCC deployed R^2 max over classical+hybrid (2 d.p., abstract)",
+    "used_in": "abstract",
+    "error": null
+  },
+  "DeployedDowBestClassical": {
+    "value": 0.791,
+    "formatted": "0.791",
+    "csv": "__per_method__",
+    "n_rows": 9,
+    "desc": "Dow best classical deployed R^2 (HistGBDT)",
+    "used_in": "\u00a74 no-deep-advantage",
+    "error": null
+  },
+  "DeployedDowBestDeep": {
+    "value": 0.744,
+    "formatted": "0.744",
+    "csv": "__per_method__",
+    "n_rows": 7,
+    "desc": "Dow best deep/recurrent deployed R^2 (GRU; inside the classical band)",
+    "used_in": "\u00a74 no-deep-advantage",
+    "error": null
+  },
+  "BandWidthDowExclDLinear": {
+    "value": 0.14100000000000001,
+    "formatted": "0.141",
+    "csv": "__per_method__",
+    "n_rows": 17,
+    "desc": "Dow deployed band over valid bases excluding DLinear",
+    "used_in": "\u00a74 significance; \u00a74 stats table",
+    "error": null
+  },
+  "FccBandRet50": {
+    "value": 0.004836666666666711,
+    "formatted": "0.005",
+    "csv": "__sparse_raw__",
+    "n_rows": 54,
+    "desc": "FCC deployed band at 50% retention over 17 valid bases",
+    "used_in": "\u00a74 significance; \u00a74 FCC sparsity",
+    "error": null
+  },
+  "FccBandRet30": {
+    "value": 0.012183333333333435,
+    "formatted": "0.012",
+    "csv": "__sparse_raw__",
+    "n_rows": 54,
+    "desc": "FCC deployed band at 30% retention over 17 valid bases",
+    "used_in": "\u00a74 significance; \u00a74 FCC sparsity",
+    "error": null
+  },
+  "FccBandRet20": {
+    "value": 0.0212633333333333,
+    "formatted": "0.021",
+    "csv": "__sparse_raw__",
+    "n_rows": 54,
+    "desc": "FCC deployed band at 20% retention over 17 valid bases",
+    "used_in": "\u00a74 significance; \u00a74 FCC sparsity",
+    "error": null
+  },
+  "FccBandRet10": {
+    "value": 0.05134000000000005,
+    "formatted": "0.051",
+    "csv": "__sparse_raw__",
+    "n_rows": 54,
+    "desc": "FCC deployed band at 10% retention over 17 valid bases",
+    "used_in": "\u00a74 significance; \u00a74 FCC sparsity",
+    "error": null
+  },
+  "FccBandRet5": {
+    "value": 0.06773666666666678,
+    "formatted": "0.068",
+    "csv": "__sparse_raw__",
+    "n_rows": 54,
+    "desc": "FCC deployed band at 5% retention over 17 valid bases",
+    "used_in": "\u00a74 significance; \u00a74 FCC sparsity",
+    "error": null
+  },
+  "FccBandRet3": {
+    "value": 0.08682000000000001,
+    "formatted": "0.087",
+    "csv": "__sparse_raw__",
+    "n_rows": 54,
+    "desc": "FCC deployed band at 3% retention over 17 valid bases",
+    "used_in": "\u00a74 significance; \u00a74 FCC sparsity",
+    "error": null
+  },
+  "FccBandRet2": {
+    "value": 0.08811666666666684,
+    "formatted": "0.088",
+    "csv": "__sparse_raw__",
+    "n_rows": 54,
+    "desc": "FCC deployed band at 2% retention over 17 valid bases",
+    "used_in": "\u00a74 significance; \u00a74 FCC sparsity",
+    "error": null
+  },
+  "FccBandRet1": {
+    "value": 0.16910666666666674,
+    "formatted": "0.169",
+    "csv": "__sparse_raw__",
+    "n_rows": 54,
+    "desc": "FCC deployed band at 1% retention over 17 valid bases",
+    "used_in": "\u00a74 significance; \u00a74 FCC sparsity",
+    "error": null
+  },
+  "DowTrainRows": {
+    "value": 10188.0,
+    "formatted": "10188",
+    "csv": "__assay_stats__",
+    "n_rows": 1,
+    "desc": "Dow training grid rows (hourly)",
+    "used_in": "\u00a73 assay recovery",
+    "error": null
+  },
+  "DowValRows": {
+    "value": 5959.0,
+    "formatted": "5959",
+    "csv": "__assay_stats__",
+    "n_rows": 1,
+    "desc": "Dow validation grid rows (hourly)",
+    "used_in": "\u00a73 assay recovery",
+    "error": null
+  },
+  "DowTrainAssays": {
+    "value": 1710.0,
+    "formatted": "1710",
+    "csv": "__assay_stats__",
+    "n_rows": 1,
+    "desc": "Dow real assays recovered, training",
+    "used_in": "\u00a73 assay recovery",
+    "error": null
+  },
+  "DowValAssays": {
+    "value": 756.0,
+    "formatted": "756",
+    "csv": "__assay_stats__",
+    "n_rows": 1,
+    "desc": "Dow real assays recovered, validation",
+    "used_in": "\u00a73 assay recovery",
+    "error": null
+  },
+  "DowValSpikeAssays": {
+    "value": 2.0,
+    "formatted": "2",
+    "csv": "__assay_stats__",
+    "n_rows": 1,
+    "desc": "Dow validation spike-artefact assays removed",
+    "used_in": "\u00a73 assay recovery",
+    "error": null
+  },
+  "DowAssaysPerDayTrain": {
+    "value": 3.8385680260537556,
+    "formatted": "3.8",
+    "csv": "__assay_stats__",
+    "n_rows": 1,
+    "desc": "Dow assays per day, training",
+    "used_in": "\u00a73 assay recovery",
+    "error": null
+  },
+  "DowAssaysPerDayVal": {
+    "value": 3.028669198347452,
+    "formatted": "3.0",
+    "csv": "__assay_stats__",
+    "n_rows": 1,
+    "desc": "Dow assays per day, validation",
+    "used_in": "\u00a73 assay recovery",
+    "error": null
+  },
+  "DowAssayGapMedianTrainH": {
+    "value": 5.831982349746795,
+    "formatted": "5.8",
+    "csv": "__assay_stats__",
+    "n_rows": 1,
+    "desc": "Dow median assay gap (h), training",
+    "used_in": "\u00a73 assay recovery",
+    "error": null
+  },
+  "DowAssayGapMedianValH": {
+    "value": 6.8342000167883725,
+    "formatted": "6.8",
+    "csv": "__assay_stats__",
+    "n_rows": 1,
+    "desc": "Dow median assay gap (h), validation",
+    "used_in": "\u00a73 assay recovery",
+    "error": null
+  },
+  "DowInterpRowsPctTrain": {
+    "value": 96.80015704750687,
+    "formatted": "97",
+    "csv": "__assay_stats__",
+    "n_rows": 1,
+    "desc": "Dow % of published training rows that are interpolation",
+    "used_in": "\u00a73 assay recovery",
+    "error": null
+  },
+  "DowInterpRowsPctVal": {
+    "value": 97.31498573586173,
+    "formatted": "97",
+    "csv": "__assay_stats__",
+    "n_rows": 1,
+    "desc": "Dow % of published validation rows that are interpolation",
+    "used_in": "\u00a73 assay recovery",
+    "error": null
+  },
+  "DowLegacySurvivorsVal": {
+    "value": 3502.0,
+    "formatted": "3502",
+    "csv": "__assay_stats__",
+    "n_rows": 1,
+    "desc": "rows the legacy |d2y|<1e-10 detector kept as real (validation)",
+    "used_in": "\u00a73 assay recovery",
+    "error": null
+  },
+  "DowLegacyOneHourPctVal": {
+    "value": 71.57954870037132,
+    "formatted": "72",
+    "csv": "__assay_stats__",
+    "n_rows": 1,
+    "desc": "% one-hour gaps in the legacy survivor series (validation)",
+    "used_in": "\u00a73 assay recovery",
+    "error": null
+  },
+  "DowTrueOneHourPctVal": {
+    "value": 2.384105960264901,
+    "formatted": "2.4",
+    "csv": "__assay_stats__",
+    "n_rows": 1,
+    "desc": "% one-hour gaps between recovered assays (validation)",
+    "used_in": "\u00a73 assay recovery",
+    "error": null
+  },
+  "DowValScoredAssays": {
+    "value": 754.0,
+    "formatted": "754",
+    "csv": "__assay_stats__",
+    "n_rows": 1,
+    "desc": "Dow validation assays surviving spike removal (before lag-feature completeness)",
+    "used_in": "\u00a73 assay recovery",
+    "error": null
+  },
+  "DowValModelAssays": {
+    "value": 628.0,
+    "formatted": "628",
+    "csv": "sparse_lab/dow_real_cadence_classical.csv",
+    "n_rows": 30,
+    "desc": "Dow validation assays actually scored by the model runs (spike-cleaned assays with complete depth-5 lag features)",
+    "used_in": "\u00a73 dataset",
+    "error": null
+  },
+  "FccTargetAcf": {
+    "value": 0.9997926335312954,
+    "formatted": "0.9998",
+    "csv": "__fcc_target_stats__",
+    "n_rows": 1,
+    "desc": "Lag-1 (10-minute) autocorrelation of the FCC target series",
+    "used_in": "\u00a73 dataset (random-walk characterisation)",
+    "error": null
+  },
+  "DowAssayGapPTwoFiveValH": {
+    "value": 5.144746035793901,
+    "formatted": "5.1",
+    "csv": "__assay_stats__",
+    "n_rows": 1,
+    "desc": "Dow validation assay gap, 25th percentile (h)",
+    "used_in": "\u00a73 assay recovery (irregularity)",
+    "error": null
+  },
+  "DowAssayGapPSevenFiveValH": {
+    "value": 11.666649355709069,
+    "formatted": "11.7",
+    "csv": "__assay_stats__",
+    "n_rows": 1,
+    "desc": "Dow validation assay gap, 75th percentile (h)",
+    "used_in": "\u00a73 assay recovery (irregularity)",
+    "error": null
+  },
+  "DowSpikeInclStaticDropMin": {
+    "value": 0.05284999999999995,
+    "formatted": "0.05",
+    "csv": "__spike_sens__",
+    "n_rows": 1,
+    "desc": "Dow suspect-assay retention: smallest per-base static R^2 drop",
+    "used_in": "supp S5 suspect-assay sensitivity",
+    "error": null
+  },
+  "DowSpikeInclStaticDropMax": {
+    "value": 0.1520566666666665,
+    "formatted": "0.15",
+    "csv": "__spike_sens__",
+    "n_rows": 1,
+    "desc": "Dow suspect-assay retention: largest per-base static R^2 drop",
+    "used_in": "supp S5 suspect-assay sensitivity",
+    "error": null
+  },
+  "DowSpikeInclDeployedDropMin": {
+    "value": 0.2427499999999999,
+    "formatted": "0.24",
+    "csv": "__spike_sens__",
+    "n_rows": 1,
+    "desc": "Dow suspect-assay retention: smallest per-base deployed R^2 drop",
+    "used_in": "supp S5 suspect-assay sensitivity",
+    "error": null
+  },
+  "DowSpikeInclDeployedDropMax": {
+    "value": 0.3606633333333334,
+    "formatted": "0.36",
+    "csv": "__spike_sens__",
+    "n_rows": 1,
+    "desc": "Dow suspect-assay retention: largest per-base deployed R^2 drop",
+    "used_in": "supp S5 suspect-assay sensitivity",
+    "error": null
+  },
+  "DelayDeployedMeanDTwo": {
+    "value": 0.6567069999999999,
+    "formatted": "0.657",
+    "csv": "sparse_lab/dow_delay_sensitivity.csv",
+    "n_rows": 630,
+    "desc": "Dow deployed mean when returns lag 2 assay intervals",
+    "used_in": "S5 delay sensitivity",
+    "error": null
+  },
+  "DelayBandDTwo": {
+    "value": 0.2447399999999999,
+    "formatted": "0.245",
+    "csv": "sparse_lab/dow_delay_sensitivity.csv",
+    "n_rows": 630,
+    "desc": "Dow deployed band when returns lag 2 assay intervals",
+    "used_in": "S5 delay sensitivity",
+    "error": null
+  },
+  "DelayDeployedMeanDThree": {
+    "value": 0.5981513333333333,
+    "formatted": "0.598",
+    "csv": "sparse_lab/dow_delay_sensitivity.csv",
+    "n_rows": 630,
+    "desc": "Dow deployed mean when returns lag 3 assay intervals",
+    "used_in": "S5 delay sensitivity",
+    "error": null
+  },
+  "DelayBandDThree": {
+    "value": 0.3429833333333334,
+    "formatted": "0.343",
+    "csv": "sparse_lab/dow_delay_sensitivity.csv",
+    "n_rows": 630,
+    "desc": "Dow deployed band when returns lag 3 assay intervals",
+    "used_in": "S5 delay sensitivity",
+    "error": null
+  },
+  "DecoupleTrainfixMaxDev": {
+    "value": 0.005931309274416208,
+    "formatted": "0.006",
+    "csv": "sparse_lab/fcc_decouple_trainfix50.csv",
+    "n_rows": 1512,
+    "desc": "max |deployed mean deviation| of the fixed-dense-training cell from the canonical joint sweep, over the 8 feedback retentions",
+    "used_in": "\u00a74.4 decoupling; S5",
+    "error": null
+  },
+  "DecoupleFeedfixDeployedDrop": {
+    "value": 0.0033292592592591985,
+    "formatted": "0.003",
+    "csv": "sparse_lab/fcc_decouple_feedfix50.csv",
+    "n_rows": 1512,
+    "desc": "deployed-mean drop when TRAINING retention falls 50%->1% with feedback fixed at 50% (a 50x label cut)",
+    "used_in": "\u00a74.4 decoupling; S5",
+    "error": null
+  },
+  "FccMaskCiRetOne": {
+    "value": 0.0216040937494648,
+    "formatted": "0.022",
+    "csv": "sparse_lab/fcc_mask_repeats.csv",
+    "n_rows": 3528,
+    "desc": "95% CI half-width of the nine-base mean deployed R^2 over 10 mask seeds at 1% retention (compare the classical band)",
+    "used_in": "\u00a74.4 mask replication; S5",
+    "error": null
+  },
+  "FccMaskSeeds": {
+    "value": 10.0,
+    "formatted": "10",
+    "csv": "sparse_lab/fcc_mask_repeats.csv",
+    "n_rows": 3528,
+    "desc": "total independent mask seeds per retention (3 canonical + 7 new)",
+    "used_in": "\u00a74.4 mask replication; S5",
+    "error": null
+  }
+}

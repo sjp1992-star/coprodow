@@ -1,0 +1,141 @@
+panel,row,column,key,value,printed
+A,1%,"Algorithm 1, Random",A/bernoulli/1/arrival,0.8244627778,0.824
+A,1%,"Algorithm 1, Outage 12 h",A/clustered_off12h/1/arrival,0.8178960370,0.818
+A,1%,"Algorithm 1, Outage 48 h",A/clustered_off48h/1/arrival,0.7652675926,0.765
+A,1%,"Algorithm 1, beta=-0.5",A/mnar_high_b0.5/1/arrival,0.7924123333,0.792
+A,1%,"Algorithm 1, beta=-1.0",A/mnar_high_b1.0/1/arrival,0.7086000370,0.709
+A,1%,"Persistence, Random",A/bernoulli/1/persistence_r2,0.6299550000,0.630
+A,1%,"Persistence, Outage 12 h",A/clustered_off12h/1/persistence_r2,0.5799220000,0.580
+A,1%,"Persistence, Outage 48 h",A/clustered_off48h/1/persistence_r2,0.5721373333,0.572
+A,1%,"Persistence, beta=-0.5",A/mnar_high_b0.5/1/persistence_r2,0.5679676667,0.568
+A,1%,"Persistence, beta=-1.0",A/mnar_high_b1.0/1/persistence_r2,0.3734430000,0.373
+A,2%,"Algorithm 1, Random",A/bernoulli/2/arrival,0.8976215185,0.898
+A,2%,"Algorithm 1, Outage 12 h",A/clustered_off12h/2/arrival,0.8719817778,0.872
+A,2%,"Algorithm 1, Outage 48 h",A/clustered_off48h/2/arrival,0.8165957407,0.817
+A,2%,"Algorithm 1, beta=-0.5",A/mnar_high_b0.5/2/arrival,0.8710722222,0.871
+A,2%,"Algorithm 1, beta=-1.0",A/mnar_high_b1.0/2/arrival,0.8180282593,0.818
+A,2%,"Persistence, Random",A/bernoulli/2/persistence_r2,0.7797153333,0.780
+A,2%,"Persistence, Outage 12 h",A/clustered_off12h/2/persistence_r2,0.7173350000,0.717
+A,2%,"Persistence, Outage 48 h",A/clustered_off48h/2/persistence_r2,0.6325110000,0.633
+A,2%,"Persistence, beta=-0.5",A/mnar_high_b0.5/2/persistence_r2,0.7475840000,0.748
+A,2%,"Persistence, beta=-1.0",A/mnar_high_b1.0/2/persistence_r2,0.5539130000,0.554
+A,3%,"Algorithm 1, Random",A/bernoulli/3/arrival,0.9107226667,0.911
+A,3%,"Algorithm 1, Outage 12 h",A/clustered_off12h/3/arrival,0.8858274444,0.886
+A,3%,"Algorithm 1, Outage 48 h",A/clustered_off48h/3/arrival,0.8364150000,0.836
+A,3%,"Algorithm 1, beta=-0.5",A/mnar_high_b0.5/3/arrival,0.9064631481,0.906
+A,3%,"Algorithm 1, beta=-1.0",A/mnar_high_b1.0/3/arrival,0.8564659630,0.856
+A,3%,"Persistence, Random",A/bernoulli/3/persistence_r2,0.8293446667,0.829
+A,3%,"Persistence, Outage 12 h",A/clustered_off12h/3/persistence_r2,0.7502130000,0.750
+A,3%,"Persistence, Outage 48 h",A/clustered_off48h/3/persistence_r2,0.6701136667,0.670
+A,3%,"Persistence, beta=-0.5",A/mnar_high_b0.5/3/persistence_r2,0.8331283333,0.833
+A,3%,"Persistence, beta=-1.0",A/mnar_high_b1.0/3/persistence_r2,0.7176620000,0.718
+A,5%,"Algorithm 1, Random",A/bernoulli/5/arrival,0.9268305556,0.927
+A,5%,"Algorithm 1, Outage 12 h",A/clustered_off12h/5/arrival,0.9140462963,0.914
+A,5%,"Algorithm 1, Outage 48 h",A/clustered_off48h/5/arrival,0.8612807778,0.861
+A,5%,"Algorithm 1, beta=-0.5",A/mnar_high_b0.5/5/arrival,0.9272707407,0.927
+A,5%,"Algorithm 1, beta=-1.0",A/mnar_high_b1.0/5/arrival,0.9069622963,0.907
+A,5%,"Persistence, Random",A/bernoulli/5/persistence_r2,0.8840233333,0.884
+A,5%,"Persistence, Outage 12 h",A/clustered_off12h/5/persistence_r2,0.8511353333,0.851
+A,5%,"Persistence, Outage 48 h",A/clustered_off48h/5/persistence_r2,0.7086546667,0.709
+A,5%,"Persistence, beta=-0.5",A/mnar_high_b0.5/5/persistence_r2,0.9006913333,0.901
+A,5%,"Persistence, beta=-1.0",A/mnar_high_b1.0/5/persistence_r2,0.8508276667,0.851
+A,10%,"Algorithm 1, Random",A/bernoulli/10/arrival,0.9543878148,0.954
+A,10%,"Algorithm 1, Outage 12 h",A/clustered_off12h/10/arrival,0.9363648889,0.936
+A,10%,"Algorithm 1, Outage 48 h",A/clustered_off48h/10/arrival,0.8923671481,0.892
+A,10%,"Algorithm 1, beta=-0.5",A/mnar_high_b0.5/10/arrival,0.9593315185,0.959
+A,10%,"Algorithm 1, beta=-1.0",A/mnar_high_b1.0/10/arrival,0.9392021852,0.939
+A,10%,"Persistence, Random",A/bernoulli/10/persistence_r2,0.9462120000,0.946
+A,10%,"Persistence, Outage 12 h",A/clustered_off12h/10/persistence_r2,0.8969990000,0.897
+A,10%,"Persistence, Outage 48 h",A/clustered_off48h/10/persistence_r2,0.7499053333,0.750
+A,10%,"Persistence, beta=-0.5",A/mnar_high_b0.5/10/persistence_r2,0.9551260000,0.955
+A,10%,"Persistence, beta=-1.0",A/mnar_high_b1.0/10/persistence_r2,0.9158693333,0.916
+A,20%,"Algorithm 1, Random",A/bernoulli/20/arrival,0.9773000000,0.977
+A,20%,"Algorithm 1, Outage 12 h",A/clustered_off12h/20/arrival,0.9526402593,0.953
+A,20%,"Algorithm 1, Outage 48 h",A/clustered_off48h/20/arrival,0.9063076667,0.906
+A,20%,"Algorithm 1, beta=-0.5",A/mnar_high_b0.5/20/arrival,0.9766855556,0.977
+A,20%,"Algorithm 1, beta=-1.0",A/mnar_high_b1.0/20/arrival,0.9652443704,0.965
+A,20%,"Persistence, Random",A/bernoulli/20/persistence_r2,0.9765320000,0.977
+A,20%,"Persistence, Outage 12 h",A/clustered_off12h/20/persistence_r2,0.9184766667,0.918
+A,20%,"Persistence, Outage 48 h",A/clustered_off48h/20/persistence_r2,0.7636296667,0.764
+A,20%,"Persistence, beta=-0.5",A/mnar_high_b0.5/20/persistence_r2,0.9765586667,0.977
+A,20%,"Persistence, beta=-1.0",A/mnar_high_b1.0/20/persistence_r2,0.9632956667,0.963
+A,30%,"Algorithm 1, Random",A/bernoulli/30/arrival,0.9864991852,0.986
+A,30%,"Algorithm 1, Outage 12 h",A/clustered_off12h/30/arrival,0.9573213704,0.957
+A,30%,"Algorithm 1, Outage 48 h",A/clustered_off48h/30/arrival,0.9049001481,0.905
+A,30%,"Algorithm 1, beta=-0.5",A/mnar_high_b0.5/30/arrival,0.9851299259,0.985
+A,30%,"Algorithm 1, beta=-1.0",A/mnar_high_b1.0/30/arrival,0.9766568889,0.977
+A,30%,"Persistence, Random",A/bernoulli/30/persistence_r2,0.9871336667,0.987
+A,30%,"Persistence, Outage 12 h",A/clustered_off12h/30/persistence_r2,0.9256556667,0.926
+A,30%,"Persistence, Outage 48 h",A/clustered_off48h/30/persistence_r2,0.7667366667,0.767
+A,30%,"Persistence, beta=-0.5",A/mnar_high_b0.5/30/persistence_r2,0.9864786667,0.986
+A,30%,"Persistence, beta=-1.0",A/mnar_high_b1.0/30/persistence_r2,0.9765583333,0.977
+A,50%,"Algorithm 1, Random",A/bernoulli/50/arrival,0.9943125185,0.994
+A,50%,"Algorithm 1, Outage 12 h",A/clustered_off12h/50/arrival,0.9619640000,0.962
+A,50%,"Algorithm 1, Outage 48 h",A/clustered_off48h/50/arrival,0.9072518519,0.907
+A,50%,"Algorithm 1, beta=-0.5",A/mnar_high_b0.5/50/arrival,0.9927456296,0.993
+A,50%,"Algorithm 1, beta=-1.0",A/mnar_high_b1.0/50/arrival,0.9895305185,0.990
+A,50%,"Persistence, Random",A/bernoulli/50/persistence_r2,0.9947470000,0.995
+A,50%,"Persistence, Outage 12 h",A/clustered_off12h/50/persistence_r2,0.9308586667,0.931
+A,50%,"Persistence, Outage 48 h",A/clustered_off48h/50/persistence_r2,0.7674586667,0.767
+A,50%,"Persistence, beta=-0.5",A/mnar_high_b0.5/50/persistence_r2,0.9937883333,0.994
+A,50%,"Persistence, beta=-1.0",A/mnar_high_b1.0/50/persistence_r2,0.9914573333,0.991
+B,"2%, Random",Static base,B/bernoulli/2/Static base,0.4189486000,0.419
+B,"2%, Random",Algorithm 1,B/bernoulli/2/Algorithm 1,0.9083404000,0.908
+B,"2%, Random",Kalman,B/bernoulli/2/Kalman,0.9113088667,0.911
+B,"2%, Random",Age-decayed EMA,B/bernoulli/2/Age-decayed EMA,0.9118099333,0.912
+B,"2%, Random",Persistence,B/bernoulli/2/Persistence,0.7797153333,0.780
+B,"2%, Random",Realised (%),B/bernoulli/2/Realised (%),100.1666666667,100
+B,"2%, Outage 12 h",Static base,B/clustered_off12h/2/Static base,0.3859472667,0.386
+B,"2%, Outage 12 h",Algorithm 1,B/clustered_off12h/2/Algorithm 1,0.8677509333,0.868
+B,"2%, Outage 12 h",Kalman,B/clustered_off12h/2/Kalman,0.8703702000,0.870
+B,"2%, Outage 12 h",Age-decayed EMA,B/clustered_off12h/2/Age-decayed EMA,0.8708158000,0.871
+B,"2%, Outage 12 h",Persistence,B/clustered_off12h/2/Persistence,0.7536756667,0.754
+B,"2%, Outage 12 h",Realised (%),B/clustered_off12h/2/Realised (%),89.5833333333,90
+B,"2%, Outage 48 h",Static base,B/clustered_off48h/2/Static base,0.3809036667,0.381
+B,"2%, Outage 48 h",Algorithm 1,B/clustered_off48h/2/Algorithm 1,0.8100081333,0.810
+B,"2%, Outage 48 h",Kalman,B/clustered_off48h/2/Kalman,0.8392326000,0.839
+B,"2%, Outage 48 h",Age-decayed EMA,B/clustered_off48h/2/Age-decayed EMA,0.8392954667,0.839
+B,"2%, Outage 48 h",Persistence,B/clustered_off48h/2/Persistence,0.6371570000,0.637
+B,"2%, Outage 48 h",Realised (%),B/clustered_off48h/2/Realised (%),93.9166666667,94
+B,"2%, beta=-0.5",Static base,B/mnar_high_b0.5/2/Static base,0.2834512667,0.283
+B,"2%, beta=-0.5",Algorithm 1,B/mnar_high_b0.5/2/Algorithm 1,0.8874242667,0.887
+B,"2%, beta=-0.5",Kalman,B/mnar_high_b0.5/2/Kalman,0.8867459333,0.887
+B,"2%, beta=-0.5",Age-decayed EMA,B/mnar_high_b0.5/2/Age-decayed EMA,0.8884156667,0.888
+B,"2%, beta=-0.5",Persistence,B/mnar_high_b0.5/2/Persistence,0.7485920000,0.749
+B,"2%, beta=-0.5",Realised (%),B/mnar_high_b0.5/2/Realised (%),90.2333333333,90
+B,"2%, beta=-1.0",Static base,B/mnar_high_b1.0/2/Static base,-0.0493414667,-0.049
+B,"2%, beta=-1.0",Algorithm 1,B/mnar_high_b1.0/2/Algorithm 1,0.8017578000,0.802
+B,"2%, beta=-1.0",Kalman,B/mnar_high_b1.0/2/Kalman,0.7031495333,0.703
+B,"2%, beta=-1.0",Age-decayed EMA,B/mnar_high_b1.0/2/Age-decayed EMA,0.7823187333,0.782
+B,"2%, beta=-1.0",Persistence,B/mnar_high_b1.0/2/Persistence,0.5549206667,0.555
+B,"2%, beta=-1.0",Realised (%),B/mnar_high_b1.0/2/Realised (%),93.9000000000,94
+B,"10%, Random",Static base,B/bernoulli/10/Static base,0.4212269333,0.421
+B,"10%, Random",Algorithm 1,B/bernoulli/10/Algorithm 1,0.9598872000,0.960
+B,"10%, Random",Kalman,B/bernoulli/10/Kalman,0.9601182000,0.960
+B,"10%, Random",Age-decayed EMA,B/bernoulli/10/Age-decayed EMA,0.9607420000,0.961
+B,"10%, Random",Persistence,B/bernoulli/10/Persistence,0.9462120000,0.946
+B,"10%, Random",Realised (%),B/bernoulli/10/Realised (%),97.4666666667,97
+B,"10%, Outage 12 h",Static base,B/clustered_off12h/10/Static base,0.4043464000,0.404
+B,"10%, Outage 12 h",Algorithm 1,B/clustered_off12h/10/Algorithm 1,0.9427769333,0.943
+B,"10%, Outage 12 h",Kalman,B/clustered_off12h/10/Kalman,0.9459970000,0.946
+B,"10%, Outage 12 h",Age-decayed EMA,B/clustered_off12h/10/Age-decayed EMA,0.9454711333,0.945
+B,"10%, Outage 12 h",Persistence,B/clustered_off12h/10/Persistence,0.8972016667,0.897
+B,"10%, Outage 12 h",Realised (%),B/clustered_off12h/10/Realised (%),96.3466666667,96
+B,"10%, Outage 48 h",Static base,B/clustered_off48h/10/Static base,0.4028736667,0.403
+B,"10%, Outage 48 h",Algorithm 1,B/clustered_off48h/10/Algorithm 1,0.9000803333,0.900
+B,"10%, Outage 48 h",Kalman,B/clustered_off48h/10/Kalman,0.9108450000,0.911
+B,"10%, Outage 48 h",Age-decayed EMA,B/clustered_off48h/10/Age-decayed EMA,0.9090707333,0.909
+B,"10%, Outage 48 h",Persistence,B/clustered_off48h/10/Persistence,0.7501130000,0.750
+B,"10%, Outage 48 h",Realised (%),B/clustered_off48h/10/Realised (%),97.7266666667,98
+B,"10%, beta=-0.5",Static base,B/mnar_high_b0.5/10/Static base,0.2975500667,0.298
+B,"10%, beta=-0.5",Algorithm 1,B/mnar_high_b0.5/10/Algorithm 1,0.9652851333,0.965
+B,"10%, beta=-0.5",Kalman,B/mnar_high_b0.5/10/Kalman,0.9657240667,0.966
+B,"10%, beta=-0.5",Age-decayed EMA,B/mnar_high_b0.5/10/Age-decayed EMA,0.9661549333,0.966
+B,"10%, beta=-0.5",Persistence,B/mnar_high_b0.5/10/Persistence,0.9551973333,0.955
+B,"10%, beta=-0.5",Realised (%),B/mnar_high_b0.5/10/Realised (%),99.1666666667,99
+B,"10%, beta=-1.0",Static base,B/mnar_high_b1.0/10/Static base,0.0406021333,0.041
+B,"10%, beta=-1.0",Algorithm 1,B/mnar_high_b1.0/10/Algorithm 1,0.9371828000,0.937
+B,"10%, beta=-1.0",Kalman,B/mnar_high_b1.0/10/Kalman,0.9300098000,0.930
+B,"10%, beta=-1.0",Age-decayed EMA,B/mnar_high_b1.0/10/Age-decayed EMA,0.9323172667,0.932
+B,"10%, beta=-1.0",Persistence,B/mnar_high_b1.0/10/Persistence,0.9186433333,0.919
+B,"10%, beta=-1.0",Realised (%),B/mnar_high_b1.0/10/Realised (%),97.4666666667,97

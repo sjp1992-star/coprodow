@@ -1,0 +1,45 @@
+key,printed,value,definition
+dow_scored_gap_min_h,1.0,1.0000000000,shortest interval between scored Dow validation assays (h)
+dow_scored_gap_median_h,7.3,7.2997222222,median interval between scored validation assays (h)
+dow_scored_gap_mean_h,9.5,9.5422647528,mean interval between scored validation assays (h)
+dow_scored_gap_max_h,51,51.3333333333,longest interval between scored validation assays (h)
+dow_assays_prev_gap_below_4h_pct,8.9,8.9171974522,"share of the 628 scored assays drawn less than 4 h after the previous one (56 assays, %)"
+dow_train_shutdown_h,495,495.0000000000,training interval not counted as a sampling interval (h)
+dow_turnaround_up_to_1h_unchanged,yes,1,"every base gives the same R^2 at 0 h, 1 h and D=1 under every rule except GS 17 (scored assays >= 1 h apart)"
+dow_alg1_0h,0.738,0.7384742000,"Algorithm 1, mean deployed R^2, fixed 0 h turnaround"
+dow_alg1_24h,0.581,0.5808907000,"Algorithm 1, mean deployed R^2, fixed 24 h turnaround"
+dow_persistence_0h,0.681,0.6811380000,"persistence R^2, 0 h"
+dow_persistence_24h,0.232,0.2318830000,"persistence R^2, 24 h"
+dow_margin_0h,0.057,0.0573362000,"Algorithm 1 minus persistence, 0 h"
+dow_margin_24h,0.349,0.3490077000,"Algorithm 1 minus persistence, 24 h"
+dow_persistence_loses_more_from_4h,yes,1,"margin over persistence at 4, 8, 12 and 24 h exceeds the 0 h margin by more than 0.02"
+dow_lognormal_vs_fixed_max_abs,0.02,0.0156292533,largest |log-normal minus fixed turnaround of the same median| (printed as a bound)
+dow_lost10,0.729,0.7285766533,"Algorithm 1, 10% of results lost at random"
+dow_lost50,0.668,0.6684632267,"Algorithm 1, 50% of results lost at random"
+dow_newest_minus_arrival_max,0.024,0.0242194000,largest gain of the newest-sample rule over one update per result in order of arrival
+dow_gs17_training_1h,0.565,0.5653058000,GS 17 with training bounds at 1h
+dow_gs17_pct_1h,0.671,0.6710264000,GS 17 with 5-95% bounds at 1h
+dow_gs17_training_D1,0.565,0.5645152667,GS 17 with training bounds at D1
+dow_gs17_pct_D1,0.639,0.6393956000,GS 17 with 5-95% bounds at D1
+dow_kalman_ahead_every_condition,yes,1,Kalman above Algorithm 1 in every Dow timing condition
+dow_kalman_minus_alg1_0h,0.004,0.0038356333,"Kalman minus Algorithm 1, 0 h (the range over fixed turnarounds 0-24 h)"
+dow_kalman_minus_alg1_24h,0.031,0.0311745000,"Kalman minus Algorithm 1, 24 h (the range over fixed turnarounds 0-24 h)"
+fcc_margin_grows_with_turnaround,yes,1,margin over persistence does not decrease from 0 h to 24 h at any retention level
+fcc_level_with_persistence_20_50pct,0.001,0.0008122593,"largest |Algorithm 1 minus persistence| at 0 h, 20-50% retention"
+fcc_newest_minus_arrival_max,0.037,0.0365178025,"largest gain of the newest-sample rule over arrival order, any level"
+fcc_newest_minus_arrival_max_1pct,0.007,0.0066184198,the same at 1% retention
+fcc_newest_minus_arrival_max_10pct,0.021,0.0207414815,the same at 10% retention
+fcc_gs17_not_below_alg1,30% fixed_4h gs17_q05_95,1,"the conditions (8 retention levels x 17 timing conditions, two bound choices) in which GS 17 is not below Algorithm 1"
+fcc_missing_outage_max_loss,0.087,0.0870606667,largest fall of Algorithm 1 under outages against the random mask (feedback only)
+fcc_missing_level_max_loss,0.116,0.1158627407,largest fall of Algorithm 1 under level-dependent sampling (feedback only)
+fcc_missing_realised_retention_min_pct,89,88.7666666667,"realised retention, lowest, % of nominal"
+fcc_missing_realised_retention_max_pct,101,100.5513333333,"realised retention, highest, % of nominal"
+fcc_missing_realised_retention_lowest_group,clustered_off12h 1%;clustered_off12h 2%;mnar_high_b0.5 1%;mnar_high_b0.5 2%,4,masks with realised retention below 90.5% of nominal
+fcc_missing_realised_retention_lowest_min_pct,89,88.7666666667,"lowest group, lowest (%)"
+fcc_missing_realised_retention_lowest_max_pct,90,90.2333333333,"lowest group, highest (%)"
+fcc_lost10_cost_1pct,0.01,0.0115480370,"cost of losing 10% of the results at random, 1% retention (about 0.01)"
+dow_replicates_random_conditions,5,5,replicates of each random Dow condition (rows per base / three seeds)
+fcc_replicates_random_conditions,3,3,replicates of each random FCC condition (rows per base / three masks)
+dow_bases,10,10,Dow bases
+fcc_bases,9,9,FCC bases
+fcc_missing_refitted_bases,5,5,bases refitted on mechanism-drawn training labels (2% and 10% retention)

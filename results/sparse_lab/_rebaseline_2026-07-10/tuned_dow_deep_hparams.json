@@ -1,0 +1,113 @@
+{
+  "BiLSTM": {
+    "best_inner_val_r2": 0.60347,
+    "median_seconds_per_trial": 20.0,
+    "n_trials": 25,
+    "params": {
+      "batch_size": 128,
+      "dropout": 0.2012935568365588,
+      "hidden": 32,
+      "lr": 0.000743560420123442,
+      "num_layers": 2
+    },
+    "study_seconds": 664.9
+  },
+  "DLinear": {
+    "best_inner_val_r2": 0.29036,
+    "median_seconds_per_trial": 0.6,
+    "n_trials": 25,
+    "params": {
+      "batch_size": 256,
+      "kernel_size": 3,
+      "lr": 0.009047391895364085
+    },
+    "study_seconds": 23.4
+  },
+  "GRU": {
+    "best_inner_val_r2": 0.59415,
+    "median_seconds_per_trial": 13.4,
+    "n_trials": 25,
+    "params": {
+      "batch_size": 64,
+      "dropout": 0.38844047100049606,
+      "hidden": 256,
+      "lr": 0.0005889854245853996,
+      "num_layers": 2
+    },
+    "study_seconds": 420.0
+  },
+  "LSTM": {
+    "best_inner_val_r2": 0.61662,
+    "median_seconds_per_trial": 15.8,
+    "n_trials": 25,
+    "params": {
+      "batch_size": 128,
+      "dropout": 0.03458745884377136,
+      "hidden": 128,
+      "lr": 0.008788489276076466,
+      "num_layers": 3
+    },
+    "study_seconds": 406.4
+  },
+  "PatchTST": {
+    "best_inner_val_r2": 0.62387,
+    "median_seconds_per_trial": 35.2,
+    "n_trials": 25,
+    "params": {
+      "batch_size": 128,
+      "d_ff": 64,
+      "d_model": 128,
+      "dropout": 0.001108799665191921,
+      "lr": 0.0008292734637629666,
+      "nhead": 4,
+      "num_layers": 3,
+      "patch_len": 2,
+      "stride": 1
+    },
+    "study_seconds": 871.4
+  },
+  "TSMixer": {
+    "best_inner_val_r2": 0.63678,
+    "median_seconds_per_trial": 89.5,
+    "n_trials": 25,
+    "params": {
+      "batch_size": 64,
+      "dropout": 0.2783021264165518,
+      "hidden_feat": 64,
+      "hidden_time": 64,
+      "lr": 0.00010196220092896276,
+      "n_blocks": 2
+    },
+    "study_seconds": 2945.0
+  },
+  "Transformer": {
+    "best_inner_val_r2": 0.63142,
+    "median_seconds_per_trial": 46.8,
+    "n_trials": 25,
+    "params": {
+      "batch_size": 256,
+      "d_ff": 64,
+      "d_model": 128,
+      "dropout": 0.12748585606435886,
+      "lr": 3.6525645041671376e-05,
+      "nhead": 4,
+      "num_layers": 3
+    },
+    "study_seconds": 1382.2
+  },
+  "iTransformer": {
+    "best_inner_val_r2": 0.61967,
+    "median_seconds_per_trial": 69.4,
+    "n_trials": 25,
+    "params": {
+      "batch_size": 256,
+      "d_ff": 64,
+      "d_model": 64,
+      "dropout": 0.2421967586690835,
+      "lr": 0.003180869457967258,
+      "nhead": 4,
+      "num_layers": 1
+    },
+    "study_seconds": 1722.0
+  }
+}

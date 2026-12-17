@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering
+\caption{Drift-size sweep with the PLS base: relative gain change (\%) beyond which the updating method selected on training data, used alone, has a lower deployment MSE than the training-calibrated EMA, by linear interpolation between the sweep sizes ($-100$, $-50$, $-25$, $0$, $+25$, $+50$, $+100$, $+200$, $+400\%$). ``any'': updating is better at every size; ---: not within the sweep. Bold: the settings of Table~\ref{tab:supp_drift_main}. For FCC the mean interval is nominal, $10$~min divided by the retention.}
+\label{tab:supp_drift_threshold}
+\footnotesize
+\begin{tabular}{lrrrrr}
+\toprule
+ & & \multicolumn{2}{c}{Gain step} & \multicolumn{2}{c}{Gain drift} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Setting & Mean interval (h) & Rise & Fall & Rise & Fall \\
+\midrule
+    FCC, 50\% & 0.33 & any & any & any & any \\
+    FCC, 20\% & 0.83 & $+117$ & $-38$ & $+113$ & $-64$ \\
+    \textbf{FCC, 10\%} & 1.7 & $+284$ & $-51$ & $+275$ & $-84$ \\
+    FCC, 5\% & 3.3 & $+63$ & $-42$ & $+77$ & $-69$ \\
+    FCC, 2\% & 8.3 & $+60$ & $-61$ & $+80$ & $-97$ \\
+    \textbf{FCC, 1\%} & 17 & $+88$ & $-86$ & $+135$ & --- \\
+    \textbf{Dow, every assay} & 9.5 & $+369$ & $-59$ & --- & $-79$ \\
+    Dow, every 2nd & 19 & $+132$ & $-16$ & $+190$ & $-22$ \\
+    Dow, every 3rd & 29 & $+155$ & $-15$ & $+219$ & $-15$ \\
+    \textbf{Dow, every 4th} & 38 & $+199$ & $-40$ & $+220$ & $-55$ \\
+    Dow, every 6th & 57 & --- & $-79$ & $+265$ & $-86$ \\
+\bottomrule
+\end{tabular}
+\end{table}

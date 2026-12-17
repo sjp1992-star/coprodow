@@ -1,0 +1,31 @@
+\begin{table*}[t]
+  \centering
+  \caption{Variable selection per process: change in deployed $R^{2}$ relative to all features, mean over five classical bases (Ridge, ElasticNet, RandomForest, XGBoost, HistGBDT), paired on the same masks or seeds and time blocks. Dow, three seeds and one-week blocks; FCC 1--10\%, three masks and blocks of three 144-record bins (about three nominal days) resampled jointly (20,000 replicates); FCC 20--50\%, cell level without intervals. Second line: 95\% interval (Dow, FCC 1--10\%) or the range of the five-base mean over the three masks (FCC 20--50\%). $^{*}$, the interval excludes zero.}
+  \label{tab:supp_fs_per_process}
+  \footnotesize
+  \setlength{\tabcolsep}{2.5pt}
+  \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l ccccccccc@{}}
+    \toprule
+    & & \multicolumn{3}{c}{FCC, cell level} & \multicolumn{5}{c}{FCC} \\
+    \cmidrule(lr){3-5}\cmidrule(lr){6-10}
+    Selector & Dow & 50\% & 30\% & 20\% & 10\% & 5\% & 3\% & 2\% & 1\% \\
+    \midrule
+    LASSO & +0.012 & $-$0.001 & $-$0.001 & $-$0.000 & +0.001 & +0.004 & $-$0.006 & +0.006 & +0.014 \\
+     & {\scriptsize [$-$0.003, +0.029]} & {\scriptsize ($-$0.001, $-$0.000)} & {\scriptsize ($-$0.001, +0.001)} & {\scriptsize ($-$0.002, +0.000)} & {\scriptsize [$-$0.003, +0.005]} & {\scriptsize [$-$0.002, +0.011]} & {\scriptsize [$-$0.047, +0.017]} & {\scriptsize [$-$0.000, +0.011]} & {\scriptsize [$-$0.007, +0.038]} \\
+    Prune+LASSO & +0.010 & $-$0.001 & $-$0.001 & $-$0.000 & $-$0.000 & $-$0.000 & +0.006 & +0.003 & +0.010 \\
+     & {\scriptsize [$-$0.007, +0.030]} & {\scriptsize ($-$0.001, $-$0.001)} & {\scriptsize ($-$0.002, $-$0.000)} & {\scriptsize ($-$0.002, +0.001)} & {\scriptsize [$-$0.006, +0.005]} & {\scriptsize [$-$0.009, +0.008]} & {\scriptsize [$-$0.001, +0.015]} & {\scriptsize [$-$0.006, +0.010]} & {\scriptsize [$-$0.016, +0.035]} \\
+    Stability & +0.001 & $-$0.001 & $-$0.002 & $-$0.001 & $-$0.001 & +0.002 & +0.001 & $-$0.003 & $-$0.028 \\
+     & {\scriptsize [$-$0.015, +0.014]} & {\scriptsize ($-$0.001, $-$0.001)} & {\scriptsize ($-$0.002, $-$0.000)} & {\scriptsize ($-$0.002, $-$0.000)} & {\scriptsize [$-$0.008, +0.007]} & {\scriptsize [$-$0.008, +0.011]} & {\scriptsize [$-$0.013, +0.012]} & {\scriptsize [$-$0.018, +0.010]} & {\scriptsize [$-$0.089, +0.009]} \\
+    KIV stability & +0.001 & $-$0.001 & $-$0.002 & $-$0.002 & $-$0.002 & $-$0.002 & $-$0.001 & $-$0.004 & $-$0.012 \\
+     & {\scriptsize [$-$0.012, +0.013]} & {\scriptsize ($-$0.001, $-$0.001)} & {\scriptsize ($-$0.002, $-$0.000)} & {\scriptsize ($-$0.003, $-$0.001)} & {\scriptsize [$-$0.009, +0.006]} & {\scriptsize [$-$0.012, +0.005]} & {\scriptsize [$-$0.016, +0.011]} & {\scriptsize [$-$0.019, +0.007]} & {\scriptsize [$-$0.047, +0.014]} \\
+    Collinearity prune & $-$0.050 & $-$0.001 & $-$0.001 & $-$0.001 & $-$0.002 & $-$0.002 & $-$0.002 & $-$0.004 & $-$0.007 \\
+     & {\scriptsize [$-$0.100, +0.007]} & {\scriptsize ($-$0.001, $-$0.001)} & {\scriptsize ($-$0.001, $-$0.001)} & {\scriptsize ($-$0.001, $-$0.000)} & {\scriptsize [$-$0.007, +0.002]} & {\scriptsize [$-$0.007, +0.002]} & {\scriptsize [$-$0.008, +0.004]} & {\scriptsize [$-$0.013, +0.003]} & {\scriptsize [$-$0.031, +0.007]} \\
+    Corr.\ top-$k$ & +0.026 & $-$0.003 & $-$0.006 & $-$0.007 & $-$0.016$^{*}$ & $-$0.029$^{*}$ & $-$0.061$^{*}$ & $-$0.065$^{*}$ & $-$0.097$^{*}$ \\
+     & {\scriptsize [$-$0.007, +0.059]} & {\scriptsize ($-$0.004, $-$0.002)} & {\scriptsize ($-$0.007, $-$0.005)} & {\scriptsize ($-$0.009, $-$0.006)} & {\scriptsize [$-$0.038, $-$0.005]} & {\scriptsize [$-$0.070, $-$0.008]} & {\scriptsize [$-$0.144, $-$0.013]} & {\scriptsize [$-$0.142, $-$0.024]} & {\scriptsize [$-$0.283, $-$0.025]} \\
+    Mutual info. & +0.023 & $-$0.002 & $-$0.004 & $-$0.006 & $-$0.013$^{*}$ & $-$0.029$^{*}$ & $-$0.059$^{*}$ & $-$0.064$^{*}$ & $-$0.092$^{*}$ \\
+     & {\scriptsize [$-$0.031, +0.068]} & {\scriptsize ($-$0.003, $-$0.002)} & {\scriptsize ($-$0.005, $-$0.002)} & {\scriptsize ($-$0.006, $-$0.005)} & {\scriptsize [$-$0.034, $-$0.002]} & {\scriptsize [$-$0.069, $-$0.007]} & {\scriptsize [$-$0.139, $-$0.014]} & {\scriptsize [$-$0.141, $-$0.023]} & {\scriptsize [$-$0.277, $-$0.020]} \\
+    Tree importance & $-$0.007 & $-$0.001 & $-$0.002 & $-$0.001 & $-$0.008 & $-$0.014 & $-$0.032$^{*}$ & $-$0.050$^{*}$ & $-$0.062$^{*}$ \\
+     & {\scriptsize [$-$0.034, +0.013]} & {\scriptsize ($-$0.001, $-$0.000)} & {\scriptsize ($-$0.004, $-$0.001)} & {\scriptsize ($-$0.003, +0.001)} & {\scriptsize [$-$0.022, +0.002]} & {\scriptsize [$-$0.042, +0.002]} & {\scriptsize [$-$0.073, $-$0.010]} & {\scriptsize [$-$0.122, $-$0.012]} & {\scriptsize [$-$0.152, $-$0.015]} \\
+    \bottomrule
+  \end{tabular*}
+\end{table*}

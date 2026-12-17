@@ -1,0 +1,32 @@
+{
+  "s1": {
+    "Dow \\texttt{y:Impurity} (published target)": 0.1693168433451119,
+    "Dow $x_{1}$ (reflux flow)": 0.9990184530820573,
+    "Dow $x_{16}$ (tails temp.)": 0.9898900667451904,
+    "Dow reactor-outlet impurity": 0.9983313702394975,
+    "FCC target (LCC yield)": 0.997375
+  },
+  "s2": {
+    "n_segments": 11,
+    "max_len": 457
+  },
+  "s3_full": {
+    "n_selectors": 9
+  },
+  "s3_consensus": {
+    "n_rows": 2
+  },
+  "s4": {
+    "n_bases": 17
+  },
+  "s5_delay": {
+    "rows": 3
+  },
+  "s5_decouple": {
+    "x_dev": 0.005931309274416208
+  },
+  "s5_schedule_ci": {
+    "d_rj_12h": 0.013813703703703606,
+    "block_penalty": 0.05388296296296302
+  }
+}

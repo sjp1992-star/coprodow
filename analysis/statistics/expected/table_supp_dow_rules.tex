@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+  \centering
+  \caption{Dow correction rules on HistGBDT (all 628 scored validation assays; the first assay's persistence prediction is the last training label). MSE red., reduction in mean squared error relative to persistence (\%). Last column, training-calibrated EMA $R^{2}$ minus rule $R^{2}$ (computed before rounding), with 95\% paired circular block bootstrap interval over calendar weeks (one-week blocks, 20,000 replicates, percentile).}
+  \label{tab:supp_dow_rules}
+  \footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{@{}l cc c@{}}
+    \toprule
+    Predictor & $R^{2}$ & MSE red. (\%) & Calibrated EMA $-$ predictor \\
+    \midrule
+    Training-calibrated EMA & 0.791 & +34.5 & --- \\
+    OBL, constant $K=0.74$ & 0.784 & +32.3 & +0.007 [$-$0.014, +0.031] \\
+    OBL, constant $K=0.83$ & 0.777 & +30.2 & +0.014 [$-$0.012, +0.047] \\
+    Decreasing $K=1/(n{+}1)$ & 0.682 & +0.2 & +0.110 [+0.023, +0.257] \\
+    Persistence (no model) & 0.681 & 0 & +0.110 [+0.040, +0.238] \\
+    Static base & 0.681 & $-$0.2 & +0.111 [+0.024, +0.259] \\
+    \bottomrule
+  \end{tabular}
+\end{table}

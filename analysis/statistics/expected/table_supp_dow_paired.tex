@@ -1,0 +1,35 @@
+\begin{table}[htbp]
+  \centering
+  \caption{Dow: paired deployed effects relative to persistence (628 validation assays, persistence
+  $R^{2}=0.681$). Brackets, 95\% intervals from one-week circular blocks with the three seeds
+  resampled (20,000 replicates); seed SD, standard deviation over seeds of the MSE reduction.}
+  \label{tab:supp_dow_paired}
+  \footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{@{}l c c c c@{}}
+    \toprule
+    Base & $R^{2}$ & $\Delta R^{2}$ vs persistence & MSE red.\ (\%) & Seed SD \\
+    \midrule
+    Ridge & 0.650 & $-$0.031 [$-$0.130, +0.120] & $-$9.7 [$-$58.6, 23.3] & 0.0 \\
+    ElasticNet & 0.707 & +0.026 [$-$0.080, +0.168] & 8.1 [$-$30.2, 35.1] & 0.0 \\
+    Lasso & 0.698 & +0.017 [$-$0.091, +0.158] & 5.4 [$-$33.9, 33.1] & 0.0 \\
+    Huber & 0.749 & +0.068 [$-$0.008, +0.189] & 21.2 [$-$3.2, 39.2] & 0.0 \\
+    PLS & 0.731 & +0.050 [$-$0.030, +0.173] & 15.7 [$-$11.5, 35.7] & 0.0 \\
+    Random forest & 0.734 & +0.053 [$-$0.013, +0.151] & 16.7 [$-$4.5, 35.1] & 1.1 \\
+    ExtraTrees & 0.783 & +0.102 [+0.032, +0.223] & 31.9 [12.2, 48.7] & 0.5 \\
+    XGBoost & 0.763 & +0.082 [+0.013, +0.200] & 25.8 [5.2, 43.7] & 2.1 \\
+    HistGBDT & 0.791 & +0.110 [+0.040, +0.238] & 34.5 [15.7, 51.5] & 0.0 \\
+    \midrule
+    KSF-Net & 0.777 & +0.096 [+0.034, +0.204] & 30.2 [13.2, 44.0] & 4.2 \\
+    \midrule
+    DLinear & 0.404 & $-$0.277 [$-$0.492, $-$0.003] & $-$86.8 [$-$226.2, $-$0.5] & 36.6 \\
+    PatchTST & 0.693 & +0.011 [$-$0.139, +0.171] & 3.6 [$-$51.2, 38.3] & 23.8 \\
+    TSMixer & 0.728 & +0.047 [+0.006, +0.114] & 14.8 [2.2, 26.3] & 3.6 \\
+    Transformer & 0.658 & $-$0.023 [$-$0.217, +0.136] & $-$7.2 [$-$74.4, 29.8] & 28.7 \\
+    iTransformer & 0.699 & +0.018 [$-$0.099, +0.131] & 5.6 [$-$33.1, 31.3] & 7.4 \\
+    LSTM & 0.682 & +0.001 [$-$0.108, +0.096] & 0.2 [$-$36.6, 21.5] & 19.1 \\
+    BiLSTM & 0.728 & +0.047 [+0.005, +0.117] & 14.6 [2.1, 25.7] & 1.6 \\
+    GRU & 0.744 & +0.063 [+0.020, +0.146] & 19.9 [8.3, 31.3] & 1.7 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

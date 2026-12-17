@@ -1,0 +1,82 @@
+key,printed,value,definition
+dow_n_bases_lower_mse_than_persistence,15,15,"Dow: corrected bases (of 18) with a lower mean squared error than persistence (seed means, 628 assays)"
+dow_n_bases_interval_above_zero,7,7,"Dow: bases whose 95% interval of the MSE reduction lies above zero (BiLSTM, ExtraTrees, GRU, HistGBDT, KSF-Net, TSMixer, XGBoost)"
+dow_bases_interval_below_zero,DLinear,1,Dow: bases whose interval lies below zero
+dow_hgb_mse_red_pct,35,34.5494720414,"Dow, HistGBDT: reduction in MSE relative to persistence (%)"
+dow_hgb_mse_red_lo_pct,16,15.7164864503,"its 95% interval, lower end (%)"
+dow_hgb_mse_red_hi_pct,52,51.5074546919,"its 95% interval, upper end (%)"
+dow_hgb_dr2_vs_pers_lo,+0.04,0.0400211369,"Dow, HistGBDT: 95% interval of the deployed R2 gain over persistence, lower end"
+dow_hgb_dr2_vs_pers_hi,+0.24,0.2380955568,"the same, upper end"
+dow_Ridge_mse_increase_pct,10,9.6662608321,"Dow, Ridge: increase in MSE over persistence (%)"
+dow_Transformer_mse_increase_pct,7,7.2041090534,"Dow, Transformer: increase in MSE over persistence (%)"
+dow_DLinear_mse_increase_pct,87,86.7656234961,"Dow, DLinear: increase in MSE over persistence (%)"
+dow_classical9_mse_red_pct,17,16.6273515823,"Dow: reduction in MSE relative to persistence, mean of the nine classical bases (%)"
+dow_classical9_mse_red_lo_pct,-3,-3.0523603767,"its 95% interval, lower end (%)"
+dow_classical9_mse_red_hi_pct,33,32.8181206589,"its 95% interval, upper end (%)"
+dow_period1_n_classical_behind_persistence,4,4,"Dow, test period 1 of 4: classical bases with a higher MSE than persistence"
+dow_period2_n_classical_behind_persistence,7,7,"Dow, test period 2 of 4: classical bases with a higher MSE than persistence"
+dow_period3_n_classical_behind_persistence,0,0,"Dow, test period 3 of 4: classical bases with a higher MSE than persistence"
+dow_period4_n_classical_behind_persistence,0,0,"Dow, test period 4 of 4: classical bases with a higher MSE than persistence"
+dow_best_minus_second,0.008,0.0084209525,"Dow: HistGBDT minus ExtraTrees, deployed R2"
+dow_best_minus_second_lo,-0.011,-0.0107163746,"its 95% interval, lower end"
+dow_best_minus_second_hi,0.035,0.035427326,"its 95% interval, upper end"
+dow_n_classical_not_separable_from_best,5,5,Dow: classical bases whose interval of the difference from the best contains zero
+dow_classical_band,0.141,0.1409872439,"Dow: classical band, best minus worst classical base"
+dow_classical_band_lo,0.041,0.0407567562,"its 95% interval, lower end"
+dow_classical_band_hi,0.255,0.2549192757,"its 95% interval, upper end"
+dow_family_gap,0.072,0.0716771379,"Dow: classical minus valid deep and recurrent bases, deployed R2 (three-seed mean)"
+dow_family_gap_lo,0.012,0.0124103352,"its 95% interval over the three seeds, lower end"
+dow_family_gap_hi,0.141,0.1414210463,"its 95% interval over the three seeds, upper end"
+dow_static_min_with_degenerate,-0.14,-0.1391533333,Dow: lowest static R2 including the degenerate fit
+dow_band_all_with_degenerate,0.387,0.387,"Dow: deployed band width, all bases including the degenerate fit"
+dow_band_classical_hybrid_with_degenerate,0.141,0.141,"Dow: deployed band width, classical and hybrid bases including the degenerate fit"
+fcc_static_min_with_degenerate,-0.39,-0.3885733333,FCC: lowest static R2 including the degenerate fit
+fcc_band_all_with_degenerate,0.062,0.062,"FCC: deployed band width, all bases including the degenerate fit"
+fcc_band_classical_hybrid_with_degenerate,0.035,0.035,"FCC: deployed band width, classical and hybrid bases including the degenerate fit"
+fcc_ret1_ksfnet_deployed,0.730,0.73,"FCC 1%: deployed R2 of KSF-Net (degenerate static fit), three canonical masks"
+fcc_ret1_band_classical_hybrid_valid,0.040,0.04,FCC 1%: deployed band of the valid classical and hybrid bases
+fcc_ret1_band_classical_hybrid_with_ksfnet,0.113,0.113,FCC 1%: the same band including KSF-Net
+fcc_ret50_mse_red_pct,8\% higher,-8.0389989118,"FCC 50%: reduction in MSE relative to persistence, mean of the nine classical bases, ten masks (%; negative, printed as the increase)"
+fcc_ret10_mse_red_pct,19,19.1008977872,"FCC 10%: reduction in MSE relative to persistence, mean of the nine classical bases, ten masks (%)"
+fcc_ret10_mse_red_lo_pct,-1.2,-1.2255894295,"its 95% interval, lower end (%)"
+fcc_ret10_mse_red_hi_pct,33,33.3199371432,"its 95% interval, upper end (%)"
+fcc_ret1_mse_red_pct,50,50.0179199908,"FCC 1%: reduction in MSE relative to persistence, mean of the nine classical bases, ten masks (%)"
+fcc_ret1_n_classical_interval_above_zero,9,9,FCC 1%: classical bases whose interval lies above zero
+fcc_ret50_n_classical_behind_per_period,two or three,2/3,"FCC 50%: classical bases with an interval below zero, per test period (range over the four periods)"
+fcc_ret1_best_minus_second,0.000,0.0003951733,"FCC 1%: best minus second classical base, deployed R2"
+fcc_ret1_best_minus_second_lo,-0.006,-0.0055645479,"its 95% interval, lower end"
+fcc_ret1_best_minus_second_hi,0.004,0.0044097807,"its 95% interval, upper end"
+fcc_ret1_n_other_classical_not_separable,at $1\%$ none of the other classical bases can be separated from the best,8,FCC 1%: other classical bases whose interval of the difference from the best contains zero (of eight)
+fs_dow_ridge_mutual_info,0.115,0.1150651661,"Dow, Ridge: change in deployed R2 from mutual_info relative to all features"
+fs_dow_ridge_mutual_info_lo,0.014,0.0140944079,"its 95% interval, lower end"
+fs_dow_ridge_mutual_info_hi,0.213,0.2125966204,"its 95% interval, upper end"
+fs_dow_ridge_corr_topk,0.108,0.1081499221,"Dow, Ridge: change in deployed R2 from corr_topk relative to all features"
+fs_dow_ridge_corr_topk_lo,0.049,0.0487404061,"its 95% interval, lower end"
+fs_dow_ridge_corr_topk_hi,0.172,0.1721213857,"its 95% interval, upper end"
+fs_dow_ridge_collinearity_prune_drop,0.241,0.2412811385,"Dow, Ridge: decrease in deployed R2 from collinearity_prune relative to all features"
+fs_dow_ridge_collinearity_prune_drop_lo,0.035,0.0353562557,"its 95% interval, lower end"
+fs_dow_ridge_collinearity_prune_drop_hi,0.453,0.4533996043,"its 95% interval, upper end"
+fs_dow_mean5_corr_topk,0.026,0.0255396421,Dow: five-base mean change in deployed R2 from corr_topk
+fs_dow_mean5_corr_topk_lo,-0.007,-0.0072123526,"its 95% interval, lower end"
+fs_dow_mean5_corr_topk_hi,0.059,0.0586734734,"its 95% interval, upper end"
+fs_dow_mean5_mutual_info,0.023,0.0228512282,Dow: five-base mean change in deployed R2 from mutual_info
+fs_dow_mean5_mutual_info_lo,-0.031,-0.0314170869,"its 95% interval, lower end"
+fs_dow_mean5_mutual_info_hi,0.068,0.0675563865,"its 95% interval, upper end"
+fs_fcc_ret10_univariate_loss_min,0.013,0.0126884812,FCC 10%: smaller five-base loss of deployed R2 of the two univariate filters
+fs_fcc_ret10_univariate_loss_max,0.016,0.0161214877,the larger one
+fs_fcc_ret2_univariate_loss_min,0.064,0.0644120278,FCC 2%: smaller five-base loss of deployed R2 of the two univariate filters
+fs_fcc_ret2_univariate_loss_max,0.065,0.0646169332,the larger one
+fs_fcc_ret1_univariate_loss_min,0.092,0.092377805,FCC 1%: smaller five-base loss of deployed R2 of the two univariate filters
+fs_fcc_ret1_univariate_loss_max,0.097,0.0973161267,the larger one
+fs_fcc_dense_max_loss,0.007,0.0069953333,FCC 20-50%: largest five-base loss of deployed R2 of any selector
+fs_gap_fcc_ret2_h,8.5,8.5,FCC 2%: mean gap between returned labels (h)
+dow_hgb_r2_ema_adaptive,0.791,0.7913030284,"Dow, HistGBDT, 628 assays: deployed R2 of the training-calibrated EMA"
+dow_hgb_r2_obl_constK_0.83,0.777,0.7773828942,"Dow, HistGBDT, 628 assays: deployed R2 of the constant gain K = 0.83"
+dow_hgb_r2_obl_constK_0.74,0.784,0.784096577,"Dow, HistGBDT, 628 assays: deployed R2 of the constant gain K = 0.74"
+dow_hgb_r2_qin_obl,0.682,0.6816719136,"Dow, HistGBDT, 628 assays: deployed R2 of the decreasing gain"
+dow_hgb_r2_persistence,0.681,0.6811378332,"Dow, HistGBDT, 628 assays: deployed R2 of the persistence"
+dow_hgb_r2_static,0.681,0.6805999382,"Dow, HistGBDT, 628 assays: deployed R2 of the static base"
+dow_hgb_ema_minus_k083_lo,-0.012,-0.0123465262,"Dow, HistGBDT: 95% interval of the training-calibrated EMA minus constant gain K = 0.83, lower end"
+dow_hgb_ema_minus_k083_hi,+0.047,0.0473360704,"the same, upper end"
+decouple_trainfix_max_dev,0.006,0.0059296732,"FCC, three canonical masks: largest |cell X - joint| over the levels (at 1%), rounded up"
+decouple_feedfix_deployed_drop,0.003,0.003289015,"FCC, three canonical masks: cell Y at 50% minus cell Y at 1% (feedback fixed at 50%; printed values)"

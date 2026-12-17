@@ -1,0 +1,16 @@
+recon,model,setting,canonical_setting,static_r2,diff_vs_canonical_same_setting
+canonical,Huber,"epsilon=2, alpha=10000",True,0.646722,0.0
+canonical,Huber,"epsilon=1.35, alpha=100",False,-4.995199,0.0
+canonical,Huber,"epsilon=2, alpha=100",False,-5.60946,0.0
+canonical,PLS,n_components=3,True,0.599006,0.0
+canonical,PLS,n_components=5,False,0.513778,0.0
+alt01,Huber,"epsilon=2, alpha=10000",True,0.638103,-0.00862
+alt01,Huber,"epsilon=1.35, alpha=100",False,-5.558824,-0.563625
+alt01,Huber,"epsilon=2, alpha=100",False,-6.428694,-0.819234
+alt01,PLS,n_components=3,True,0.611353,0.012347
+alt01,PLS,n_components=5,False,0.382827,-0.130951
+alt02,Huber,"epsilon=2, alpha=10000",True,0.646974,0.000251
+alt02,Huber,"epsilon=1.35, alpha=100",False,-5.207584,-0.212386
+alt02,Huber,"epsilon=2, alpha=100",False,-5.895143,-0.285682
+alt02,PLS,n_components=3,True,0.603509,0.004502
+alt02,PLS,n_components=5,False,0.493831,-0.019948

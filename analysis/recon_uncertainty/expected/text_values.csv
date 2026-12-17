@@ -1,0 +1,40 @@
+key,printed,value,definition
+synthetic_reps,"Four synthetic designs, each replicated $20$ times on both splits",20,"replicates per design and split (synthetic_reps.csv, rounding bounds x1, straddles collapsed)"
+synthetic_recall,the recovery finds $98$--$100\%$ of the assays,97.96..99.98,"mean recall per design and split, range over S1, S2, S3 and both splits (%)"
+synthetic_isolated_1min,essentially exactly ($99.6$--$99.8\%$ within one minute),99.63..99.82,mean share of isolated matched assays (no recovered neighbour within 2 h) with |time error| < 1 min (%)
+alt_count,twenty alternatives are drawn from the set consistent with it,20,"random alternative schedules (alt_summary.csv, fam == random)"
+alt_moved_added,Each alternative moves $19$--$24$ training and $17$--$20$ validation assays and adds $45$--$72$ hidden training and $3$--$15$ hidden validation assays,19..24;17..20;45..72;3..15,"per random schedule: assays moved within their feasible intervals and hidden assays added (training, validation)"
+alt_seed42_vs_mean,on the canonical schedule this run differs from the three-seed means of the main text by at most $0.008$ in deployed $R^{2}$,0.0076,"largest |deployed R2 of the canonical schedule, seed 42 - mean over seeds 42, 52, 62| over the ten bases (an upper bound, rounded up)"
+alt_flip_count_supp,In the other two alternatives Huber and PLS,2,random schedules on which the cross-validated Huber or PLS hyperparameters differ from the canonical ones
+alt_within,"within $0.02$ of its canonical value, except KSF-Net, which stays within $0.04$",0.0193;0.0360,"largest |change in deployed R2| on the random schedules with unchanged hyperparameters, bases other than KSF-Net; KSF-Net (upper bounds, rounded up)"
+alt_flip_settings,favours a hundredfold weaker Huber penalty and five instead of three PLS components,"canonical: epsilon=2.0 alpha=10000.0, n_components=3; alt01: epsilon=1.35 alpha=100.0, n_components=5; alt02: epsilon=2.0 alpha=100.0, n_components=5","selected hyperparameters (canonical, then the two schedules)"
+alt_flip_huber,(deployed $R^{2}$ from $-3.5$ to $-3.0$),-3.5032..-3.0317,deployed R2 of Huber on the two schedules
+alt_flip_pls,PLS loses about $0.06$,0.0618..0.0634,canonical deployed R2 of PLS minus that on each of the two schedules
+alt_flip_beat,seven of ten bases are more accurate than persistence,7;7,bases with lower MSE than persistence (of ten)
+alt_flip_tau,falls to $0.56$--$0.64$,0.5556..0.6444,"Kendall tau of the deployed R2 of the ten bases, against canonical"
+alt_fixed_hyper,stays within $0.013$ of its canonical value,0.0123,"largest |static R2 on the schedule - static R2 on the canonical schedule| with the canonical hyperparameters, Huber and PLS on the two schedules (an upper bound, rounded up)"
+alt_settings_worse_on_canonical,the settings selected on them are also worse on the canonical schedule,"Huber epsilon=2, alpha=10000: 0.647; Huber epsilon=1.35, alpha=100: -4.995; Huber epsilon=2, alpha=100: -5.609; PLS n_components=3: 0.599; PLS n_components=5: 0.514",static R2 on the canonical schedule with each setting (canonical setting first)
+dense_hidden_gap,shortens from $7.3$ to $7.1$~h,7.300;7.093,"median gap between scored assays, canonical and densest hidden-assay schedule (h)"
+dense_hidden_margin,narrows from $34.5\%$ to $33.7\%$,34.55;33.67,"MSE reduction of the best base against persistence (%), canonical and densest hidden-assay schedule"
+dense_hidden_persistence_gain,persistence gains slightly more than the corrected bases do on average,0.0132;0.0114,change in R2 on the densest hidden-assay schedule: persistence; mean of the ten bases
+tolerance_val_count,moves the recovered validation count only from $756$ to $751$,756;751,recovered validation assays at the exact rounding bounds and at three times them
+ties_replaced,replaces $14$ of the $\PaperNumDowValAssays$ validation assays by $8$ others ($623$ scored assays instead of $\PaperNumDowValModelAssays$),14;8;623,validation assays only in the canonical schedule; only with the tolerance headroom; scored assays then
+ties_r2,changes no deployed $R^{2}$ of the canonical cell (seed 42) by more than $0.0003$,0.000222,"largest |change in deployed R2| over the ten bases (an upper bound, rounded up)"
+suspect_ratios_ms,roughly two and four times the training maximum and six and nine times the mean of their neighbours,1.957;3.860;5.830;8.724,"suspect value / largest recovered training assay; / mean of the two neighbouring assays (30 July, 12 July)"
+suspect_ratios_supp,the two values are four and two times the largest training assay and nine and six times the mean of their neighbours,3.860;1.957;8.724;5.830,"as suspect_ratios_ms (12 July, 30 July)"
+suspect_next_hour,Each is followed one hour later by a normal-range value,1.000;1.000,gap to the next recovered assay (h)
+suspect_12jul_unscored,cannot be scored under any treatment,0;1,"lag features complete at the suspect hour (12 July, 30 July)"
+suspect_z_other,"the largest $|z|$ of the other inputs, $2.0$ and $3.2$, is at the 14th and 76th percentiles",1.98;3.24;14;76,largest |z| over the inputs except x39 at the suspect hour; its percentile over the validation hours
+suspect_x39,in $95\%$ of them,0.95,share of validation hours with x39 more than three training standard deviations above its training mean
+spike_deployed_drop,\newcommand{\PaperNumDowSpikeInclDeployedDropMin}{0.24},0.2428..0.3607,"deployed R2 excluded - retained, smallest over the ten bases (macro)"
+spike_deployed_drop_max,\newcommand{\PaperNumDowSpikeInclDeployedDropMax}{0.36},0.3607,"deployed R2 excluded - retained, largest over the ten bases (macro)"
+spike_static_drop,\newcommand{\PaperNumDowSpikeInclStaticDropMin}{0.05},0.0529..0.1521,"static R2 excluded - retained, smallest over the ten bases (macro)"
+spike_static_drop_max,\newcommand{\PaperNumDowSpikeInclStaticDropMax}{0.15},0.1521,"static R2 excluded - retained, largest over the ten bases (macro)"
+spike_persistence_drop_ms,that of persistence by $0.38$,0.3842,persistence R2 excluded - retained
+spike_persistence_drop_supp,loses more ($0.38$) than any corrected base,0.3842,as spike_persistence_drop_ms; larger than every base's drop
+spike_beat_ms,all ten corrected bases then have a lower mean squared error than persistence,9;10,"bases with lower MSE than persistence (of ten), excluded; retained"
+spike_beat_supp,against nine of ten with it excluded,9;10,as spike_beat_ms
+spike_mae_tau_supp,unchanged but for one swap ($\tau=0.96$),0.9556;1,"Kendall tau of the deployed MAE of the ten bases, excluded vs retained; discordant pairs"
+spike_r2_tau_ms,changes the $R^{2}$ ranking (Kendall $\tau=0.64$),0.6444,"Kendall tau of the deployed R2 of the ten bases, excluded vs retained"
+spike_rank_change,"(Kendall $\tau=0.64$: ExtraTrees moves to first, and KSF-Net, whose calibrated feedback gain is the largest, falls from third to ninth)",0.6444;3;9;0.767,"tau; KSF-Net's rank by deployed R2 excluded, retained; its calibrated gain (mean over seeds, retained)"
+spike_scored,adds exactly one scored assay ($\PaperNumDowValModelAssays$ to $629$),628;629,"scored assays, excluded; retained"

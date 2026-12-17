@@ -1,0 +1,22 @@
+\begin{table}[t]
+  \centering
+  \caption{Variable selection per process: change in deployed $R^{2}$ versus all features, mean over five classical bases; $^{*}$, the 95\% interval excludes zero. All retention levels and the intervals in Table~S4.}
+  \label{tab:fs_per_process}
+  \footnotesize
+  \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccc@{}}
+    \toprule
+    & & \multicolumn{3}{c}{FCC} \\
+    \cmidrule(l){3-5}
+    Selector & Dow & 10\% & 2\% & 1\% \\
+    \midrule
+    LASSO & +0.012 & +0.001 & +0.006 & +0.014 \\
+    Prune+LASSO & +0.010 & $-$0.000 & +0.003 & +0.010 \\
+    Stability & +0.001 & $-$0.001 & $-$0.003 & $-$0.028 \\
+    KIV stability & +0.001 & $-$0.002 & $-$0.004 & $-$0.012 \\
+    Collinearity prune & $-$0.050 & $-$0.002 & $-$0.004 & $-$0.007 \\
+    Corr.\ top-$k$ & +0.026 & $-$0.016$^{*}$ & $-$0.065$^{*}$ & $-$0.097$^{*}$ \\
+    Mutual info. & +0.023 & $-$0.013$^{*}$ & $-$0.064$^{*}$ & $-$0.092$^{*}$ \\
+    Tree importance & $-$0.007 & $-$0.008 & $-$0.050$^{*}$ & $-$0.062$^{*}$ \\
+    \bottomrule
+  \end{tabular*}
+\end{table}

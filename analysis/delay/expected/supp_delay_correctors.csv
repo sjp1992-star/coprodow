@@ -1,0 +1,181 @@
+panel,row,column,key,value,printed
+A,0 h,Algorithm 1,fixed_0h/newest,0.7384742000,0.738
+A,0 h,GS 12,fixed_0h/closedloop_k1,0.7013409667,0.701
+A,0 h,"GS 17, training bounds",fixed_0h/gs17_minmax,0.5653364000,0.565
+A,0 h,"GS 17, 5-95% bounds",fixed_0h/gs17_q05_95,0.6723214667,0.672
+A,0 h,Kalman,fixed_0h/kalman_ou,0.7423098333,0.742
+A,0 h,Age-decayed EMA,fixed_0h/decay_newest,0.7584139667,0.758
+A,2 h,Algorithm 1,fixed_2h/newest,0.7240087667,0.724
+A,2 h,GS 12,fixed_2h/closedloop_k1,0.6433195667,0.643
+A,2 h,"GS 17, training bounds",fixed_2h/gs17_minmax,0.5650893667,0.565
+A,2 h,"GS 17, 5-95% bounds",fixed_2h/gs17_q05_95,0.6664146000,0.666
+A,2 h,Kalman,fixed_2h/kalman_ou,0.7276731333,0.728
+A,2 h,Age-decayed EMA,fixed_2h/decay_newest,0.7436356000,0.744
+A,4 h,Algorithm 1,fixed_4h/newest,0.6810131333,0.681
+A,4 h,GS 12,fixed_4h/closedloop_k1,0.3313916000,0.331
+A,4 h,"GS 17, training bounds",fixed_4h/gs17_minmax,0.5645084333,0.565
+A,4 h,"GS 17, 5-95% bounds",fixed_4h/gs17_q05_95,0.6547523333,0.655
+A,4 h,Kalman,fixed_4h/kalman_ou,0.6877706000,0.688
+A,4 h,Age-decayed EMA,fixed_4h/decay_newest,0.6966614333,0.697
+A,8 h,Algorithm 1,fixed_8h/newest,0.6419129333,0.642
+A,8 h,GS 12,fixed_8h/closedloop_k1,-2.7076649333,-2.7
+A,8 h,"GS 17, training bounds",fixed_8h/gs17_minmax,0.5640773000,0.564
+A,8 h,"GS 17, 5-95% bounds",fixed_8h/gs17_q05_95,0.6422842667,0.642
+A,8 h,Kalman,fixed_8h/kalman_ou,0.6556101333,0.656
+A,8 h,Age-decayed EMA,fixed_8h/decay_newest,0.6648607000,0.665
+A,12 h,Algorithm 1,fixed_12h/newest,0.6169434667,0.617
+A,12 h,GS 12,fixed_12h/closedloop_k1,-70.4607153667,-70.5
+A,12 h,"GS 17, training bounds",fixed_12h/gs17_minmax,0.5637341000,0.564
+A,12 h,"GS 17, 5-95% bounds",fixed_12h/gs17_q05_95,0.6297285667,0.630
+A,12 h,Kalman,fixed_12h/kalman_ou,0.6401048000,0.640
+A,12 h,Age-decayed EMA,fixed_12h/decay_newest,0.6511867000,0.651
+A,24 h,Algorithm 1,fixed_24h/newest,0.5808907000,0.581
+A,24 h,GS 12,fixed_24h/closedloop_k1,-147.8905987333,-147.9
+A,24 h,"GS 17, training bounds",fixed_24h/gs17_minmax,0.5630040000,0.563
+A,24 h,"GS 17, 5-95% bounds",fixed_24h/gs17_q05_95,0.5985944667,0.599
+A,24 h,Kalman,fixed_24h/kalman_ou,0.6120652000,0.612
+A,24 h,Age-decayed EMA,fixed_24h/decay_newest,0.6176236667,0.618
+A,D=2 intervals,Algorithm 1,interval_D2/newest,0.6567058333,0.657
+A,D=2 intervals,GS 12,interval_D2/closedloop_k1,-21.6353652000,-21.6
+A,D=2 intervals,"GS 17, training bounds",interval_D2/gs17_minmax,0.5637785667,0.564
+A,D=2 intervals,"GS 17, 5-95% bounds",interval_D2/gs17_q05_95,0.5899247000,0.590
+A,D=2 intervals,Kalman,interval_D2/kalman_ou,0.6784845667,0.678
+A,D=2 intervals,Age-decayed EMA,interval_D2/decay_newest,0.6900835333,0.690
+A,D=3 intervals,Algorithm 1,interval_D3/newest,0.5981509333,0.598
+A,D=3 intervals,GS 12,interval_D3/closedloop_k1,-169.7209211333,-169.7
+A,D=3 intervals,"GS 17, training bounds",interval_D3/gs17_minmax,0.5637758333,0.564
+A,D=3 intervals,"GS 17, 5-95% bounds",interval_D3/gs17_q05_95,0.5819958000,0.582
+A,D=3 intervals,Kalman,interval_D3/kalman_ou,0.6390195667,0.639
+A,D=3 intervals,Age-decayed EMA,interval_D3/decay_newest,0.6503330000,0.650
+A,"Log-normal, 2 h, sigma=0.5",Algorithm 1,lognorm_med2h_s0.5/newest,0.7103657800,0.710
+A,"Log-normal, 2 h, sigma=0.5",GS 12,lognorm_med2h_s0.5/closedloop_k1,0.5707142733,0.571
+A,"Log-normal, 2 h, sigma=0.5","GS 17, training bounds",lognorm_med2h_s0.5/gs17_minmax,0.5648806267,0.565
+A,"Log-normal, 2 h, sigma=0.5","GS 17, 5-95% bounds",lognorm_med2h_s0.5/gs17_q05_95,0.6628335467,0.663
+A,"Log-normal, 2 h, sigma=0.5",Kalman,lognorm_med2h_s0.5/kalman_ou,0.7158312333,0.716
+A,"Log-normal, 2 h, sigma=0.5",Age-decayed EMA,lognorm_med2h_s0.5/decay_newest,0.7289784133,0.729
+A,"Log-normal, 2 h, sigma=1.0",Algorithm 1,lognorm_med2h_s1.0/newest,0.7083795133,0.708
+A,"Log-normal, 2 h, sigma=1.0",GS 12,lognorm_med2h_s1.0/closedloop_k1,0.5557075000,0.556
+A,"Log-normal, 2 h, sigma=1.0","GS 17, training bounds",lognorm_med2h_s1.0/gs17_minmax,0.5647668000,0.565
+A,"Log-normal, 2 h, sigma=1.0","GS 17, 5-95% bounds",lognorm_med2h_s1.0/gs17_q05_95,0.6598383467,0.660
+A,"Log-normal, 2 h, sigma=1.0",Kalman,lognorm_med2h_s1.0/kalman_ou,0.7144168933,0.714
+A,"Log-normal, 2 h, sigma=1.0",Age-decayed EMA,lognorm_med2h_s1.0/decay_newest,0.7276398867,0.728
+A,"Log-normal, 4 h, sigma=0.5",Algorithm 1,lognorm_med4h_s0.5/newest,0.6820485333,0.682
+A,"Log-normal, 4 h, sigma=0.5",GS 12,lognorm_med4h_s0.5/closedloop_k1,0.2409168400,0.241
+A,"Log-normal, 4 h, sigma=0.5","GS 17, training bounds",lognorm_med4h_s0.5/gs17_minmax,0.5644462733,0.564
+A,"Log-normal, 4 h, sigma=0.5","GS 17, 5-95% bounds",lognorm_med4h_s0.5/gs17_q05_95,0.6543018533,0.654
+A,"Log-normal, 4 h, sigma=0.5",Kalman,lognorm_med4h_s0.5/kalman_ou,0.6914674400,0.691
+A,"Log-normal, 4 h, sigma=0.5",Age-decayed EMA,lognorm_med4h_s0.5/decay_newest,0.7015737333,0.702
+A,"Log-normal, 4 h, sigma=1.0",Algorithm 1,lognorm_med4h_s1.0/newest,0.6798279467,0.680
+A,"Log-normal, 4 h, sigma=1.0",GS 12,lognorm_med4h_s1.0/closedloop_k1,0.2067543667,0.207
+A,"Log-normal, 4 h, sigma=1.0","GS 17, training bounds",lognorm_med4h_s1.0/gs17_minmax,0.5645529067,0.565
+A,"Log-normal, 4 h, sigma=1.0","GS 17, 5-95% bounds",lognorm_med4h_s1.0/gs17_q05_95,0.6512378400,0.651
+A,"Log-normal, 4 h, sigma=1.0",Kalman,lognorm_med4h_s1.0/kalman_ou,0.6934666733,0.693
+A,"Log-normal, 4 h, sigma=1.0",Age-decayed EMA,lognorm_med4h_s1.0/decay_newest,0.7000883467,0.700
+A,"Log-normal, 8 h, sigma=0.5",Algorithm 1,lognorm_med8h_s0.5/newest,0.6433272200,0.643
+A,"Log-normal, 8 h, sigma=0.5",GS 12,lognorm_med8h_s0.5/closedloop_k1,-3.2606575333,-3.3
+A,"Log-normal, 8 h, sigma=0.5","GS 17, training bounds",lognorm_med8h_s0.5/gs17_minmax,0.5640867600,0.564
+A,"Log-normal, 8 h, sigma=0.5","GS 17, 5-95% bounds",lognorm_med8h_s0.5/gs17_q05_95,0.6382695200,0.638
+A,"Log-normal, 8 h, sigma=0.5",Kalman,lognorm_med8h_s0.5/kalman_ou,0.6627006133,0.663
+A,"Log-normal, 8 h, sigma=0.5",Age-decayed EMA,lognorm_med8h_s0.5/decay_newest,0.6692086867,0.669
+A,"Log-normal, 8 h, sigma=1.0",Algorithm 1,lognorm_med8h_s1.0/newest,0.6494647133,0.649
+A,"Log-normal, 8 h, sigma=1.0",GS 12,lognorm_med8h_s1.0/closedloop_k1,-1.6323632933,-1.6
+A,"Log-normal, 8 h, sigma=1.0","GS 17, training bounds",lognorm_med8h_s1.0/gs17_minmax,0.5639653067,0.564
+A,"Log-normal, 8 h, sigma=1.0","GS 17, 5-95% bounds",lognorm_med8h_s1.0/gs17_q05_95,0.6366844800,0.637
+A,"Log-normal, 8 h, sigma=1.0",Kalman,lognorm_med8h_s1.0/kalman_ou,0.6676157800,0.668
+A,"Log-normal, 8 h, sigma=1.0",Age-decayed EMA,lognorm_med8h_s1.0/decay_newest,0.6747706867,0.675
+A,10% lost,Algorithm 1,loss10_fixed_0h/newest,0.7285766533,0.729
+A,10% lost,GS 12,loss10_fixed_0h/closedloop_k1,0.6936282667,0.694
+A,10% lost,"GS 17, training bounds",loss10_fixed_0h/gs17_minmax,0.5652963800,0.565
+A,10% lost,"GS 17, 5-95% bounds",loss10_fixed_0h/gs17_q05_95,0.6686143867,0.669
+A,10% lost,Kalman,loss10_fixed_0h/kalman_ou,0.7362178933,0.736
+A,10% lost,Age-decayed EMA,loss10_fixed_0h/decay_newest,0.7525107600,0.753
+A,30% lost,Algorithm 1,loss30_fixed_0h/newest,0.7061461267,0.706
+A,30% lost,GS 12,loss30_fixed_0h/closedloop_k1,0.6670134933,0.667
+A,30% lost,"GS 17, training bounds",loss30_fixed_0h/gs17_minmax,0.5646794933,0.565
+A,30% lost,"GS 17, 5-95% bounds",loss30_fixed_0h/gs17_q05_95,0.6440006600,0.644
+A,30% lost,Kalman,loss30_fixed_0h/kalman_ou,0.7209679600,0.721
+A,30% lost,Age-decayed EMA,loss30_fixed_0h/decay_newest,0.7340125533,0.734
+A,50% lost,Algorithm 1,loss50_fixed_0h/newest,0.6684632267,0.668
+A,50% lost,GS 12,loss50_fixed_0h/closedloop_k1,0.6291024000,0.629
+A,50% lost,"GS 17, training bounds",loss50_fixed_0h/gs17_minmax,0.5641675133,0.564
+A,50% lost,"GS 17, 5-95% bounds",loss50_fixed_0h/gs17_q05_95,0.6197809200,0.620
+A,50% lost,Kalman,loss50_fixed_0h/kalman_ou,0.6945941067,0.695
+A,50% lost,Age-decayed EMA,loss50_fixed_0h/decay_newest,0.7013654133,0.701
+A,"30% lost, log-normal 4 h, sigma=0.5",Algorithm 1,loss30_lognorm_med4h_s0.5/newest,0.6470422600,0.647
+A,"30% lost, log-normal 4 h, sigma=0.5",GS 12,loss30_lognorm_med4h_s0.5/closedloop_k1,0.3275480467,0.328
+A,"30% lost, log-normal 4 h, sigma=0.5","GS 17, training bounds",loss30_lognorm_med4h_s0.5/gs17_minmax,0.5640056067,0.564
+A,"30% lost, log-normal 4 h, sigma=0.5","GS 17, 5-95% bounds",loss30_lognorm_med4h_s0.5/gs17_q05_95,0.6118723200,0.612
+A,"30% lost, log-normal 4 h, sigma=0.5",Kalman,loss30_lognorm_med4h_s0.5/kalman_ou,0.6674986867,0.667
+A,"30% lost, log-normal 4 h, sigma=0.5",Age-decayed EMA,loss30_lognorm_med4h_s0.5/decay_newest,0.6786296400,0.679
+B,1%,"Kalman - Alg. 1, min",1/Kalman - Alg. 1/min,0.0167375062,+0.017
+B,1%,"Kalman - Alg. 1, max",1/Kalman - Alg. 1/max,0.0493282469,+0.049
+B,1%,"Age-decayed EMA - Alg. 1, min",1/Age-decayed EMA - Alg. 1/min,0.0174981111,+0.017
+B,1%,"Age-decayed EMA - Alg. 1, max",1/Age-decayed EMA - Alg. 1/max,0.0546561235,+0.055
+B,1%,"Age-decayed EMA - Kalman, min",1/Age-decayed EMA - Kalman/min,0.0000558395,+0.000
+B,1%,"Age-decayed EMA - Kalman, max",1/Age-decayed EMA - Kalman/max,0.0053278765,+0.005
+B,1%,"GS 17 - Alg. 1, maximum, training bounds",1/gs17_minmax-newest/max,-0.1803536667,-0.180
+B,1%,"GS 17 - Alg. 1, maximum, 5-95% bounds",1/gs17_q05_95-newest/max,-0.1699285926,-0.170
+B,1%,GS 12 < 0 from (h),1/closedloop_k1/onset_h,12,12
+B,2%,"Kalman - Alg. 1, min",2/Kalman - Alg. 1/min,0.0010329753,+0.001
+B,2%,"Kalman - Alg. 1, max",2/Kalman - Alg. 1/max,0.0314943704,+0.031
+B,2%,"Age-decayed EMA - Alg. 1, min",2/Age-decayed EMA - Alg. 1/min,0.0040150988,+0.004
+B,2%,"Age-decayed EMA - Alg. 1, max",2/Age-decayed EMA - Alg. 1/max,0.0307030000,+0.031
+B,2%,"Age-decayed EMA - Kalman, min",2/Age-decayed EMA - Kalman/min,-0.0007913704,-0.001
+B,2%,"Age-decayed EMA - Kalman, max",2/Age-decayed EMA - Kalman/max,0.0037213457,+0.004
+B,2%,"GS 17 - Alg. 1, maximum, training bounds",2/gs17_minmax-newest/max,-0.2075992963,-0.208
+B,2%,"GS 17 - Alg. 1, maximum, 5-95% bounds",2/gs17_q05_95-newest/max,-0.1841857407,-0.184
+B,2%,GS 12 < 0 from (h),2/closedloop_k1/onset_h,8,8
+B,3%,"Kalman - Alg. 1, min",3/Kalman - Alg. 1/min,-0.0020032716,-0.002
+B,3%,"Kalman - Alg. 1, max",3/Kalman - Alg. 1/max,0.0264417407,+0.026
+B,3%,"Age-decayed EMA - Alg. 1, min",3/Age-decayed EMA - Alg. 1/min,0.0017005185,+0.002
+B,3%,"Age-decayed EMA - Alg. 1, max",3/Age-decayed EMA - Alg. 1/max,0.0279938148,+0.028
+B,3%,"Age-decayed EMA - Kalman, min",3/Age-decayed EMA - Kalman/min,0.0015520741,+0.002
+B,3%,"Age-decayed EMA - Kalman, max",3/Age-decayed EMA - Kalman/max,0.0053355679,+0.005
+B,3%,"GS 17 - Alg. 1, maximum, training bounds",3/gs17_minmax-newest/max,-0.2159121111,-0.216
+B,3%,"GS 17 - Alg. 1, maximum, 5-95% bounds",3/gs17_q05_95-newest/max,-0.1807666667,-0.181
+B,3%,GS 12 < 0 from (h),3/closedloop_k1/onset_h,8,8
+B,5%,"Kalman - Alg. 1, min",5/Kalman - Alg. 1/min,-0.0036004815,-0.004
+B,5%,"Kalman - Alg. 1, max",5/Kalman - Alg. 1/max,0.0262589259,+0.026
+B,5%,"Age-decayed EMA - Alg. 1, min",5/Age-decayed EMA - Alg. 1/min,0.0021820370,+0.002
+B,5%,"Age-decayed EMA - Alg. 1, max",5/Age-decayed EMA - Alg. 1/max,0.0284322963,+0.028
+B,5%,"Age-decayed EMA - Kalman, min",5/Age-decayed EMA - Kalman/min,0.0021733704,+0.002
+B,5%,"Age-decayed EMA - Kalman, max",5/Age-decayed EMA - Kalman/max,0.0075738765,+0.008
+B,5%,"GS 17 - Alg. 1, maximum, training bounds",5/gs17_minmax-newest/max,-0.2119346296,-0.212
+B,5%,"GS 17 - Alg. 1, maximum, 5-95% bounds",5/gs17_q05_95-newest/max,-0.1229861111,-0.123
+B,5%,GS 12 < 0 from (h),5/closedloop_k1/onset_h,4,4
+B,10%,"Kalman - Alg. 1, min",10/Kalman - Alg. 1/min,0.0000188642,+0.000
+B,10%,"Kalman - Alg. 1, max",10/Kalman - Alg. 1/max,0.0247987778,+0.025
+B,10%,"Age-decayed EMA - Alg. 1, min",10/Age-decayed EMA - Alg. 1/min,0.0014964815,+0.001
+B,10%,"Age-decayed EMA - Alg. 1, max",10/Age-decayed EMA - Alg. 1/max,0.0123734444,+0.012
+B,10%,"Age-decayed EMA - Kalman, min",10/Age-decayed EMA - Kalman/min,-0.0124253333,-0.012
+B,10%,"Age-decayed EMA - Kalman, max",10/Age-decayed EMA - Kalman/max,0.0030479383,+0.003
+B,10%,"GS 17 - Alg. 1, maximum, training bounds",10/gs17_minmax-newest/max,-0.1758292593,-0.176
+B,10%,"GS 17 - Alg. 1, maximum, 5-95% bounds",10/gs17_q05_95-newest/max,-0.0588341481,-0.059
+B,10%,GS 12 < 0 from (h),10/closedloop_k1/onset_h,2,2
+B,20%,"Kalman - Alg. 1, min",20/Kalman - Alg. 1/min,0.0006433827,+0.001
+B,20%,"Kalman - Alg. 1, max",20/Kalman - Alg. 1/max,0.0249475185,+0.025
+B,20%,"Age-decayed EMA - Alg. 1, min",20/Age-decayed EMA - Alg. 1/min,0.0008765556,+0.001
+B,20%,"Age-decayed EMA - Alg. 1, max",20/Age-decayed EMA - Alg. 1/max,0.0057118148,+0.006
+B,20%,"Age-decayed EMA - Kalman, min",20/Age-decayed EMA - Kalman/min,-0.0235205185,-0.024
+B,20%,"Age-decayed EMA - Kalman, max",20/Age-decayed EMA - Kalman/max,0.0023322222,+0.002
+B,20%,"GS 17 - Alg. 1, maximum, training bounds",20/gs17_minmax-newest/max,-0.0955298889,-0.096
+B,20%,"GS 17 - Alg. 1, maximum, 5-95% bounds",20/gs17_q05_95-newest/max,-0.0018421481,-0.002
+B,20%,GS 12 < 0 from (h),20/closedloop_k1/onset_h,1,1
+B,30%,"Kalman - Alg. 1, min",30/Kalman - Alg. 1/min,0.0001061235,+0.000
+B,30%,"Kalman - Alg. 1, max",30/Kalman - Alg. 1/max,0.0233167037,+0.023
+B,30%,"Age-decayed EMA - Alg. 1, min",30/Age-decayed EMA - Alg. 1/min,0.0002730370,+0.000
+B,30%,"Age-decayed EMA - Alg. 1, max",30/Age-decayed EMA - Alg. 1/max,0.0092569630,+0.009
+B,30%,"Age-decayed EMA - Kalman, min",30/Age-decayed EMA - Kalman/min,-0.0140597407,-0.014
+B,30%,"Age-decayed EMA - Kalman, max",30/Age-decayed EMA - Kalman/max,0.0025096790,+0.003
+B,30%,"GS 17 - Alg. 1, maximum, training bounds",30/gs17_minmax-newest/max,-0.0598583704,-0.060
+B,30%,"GS 17 - Alg. 1, maximum, 5-95% bounds",30/gs17_q05_95-newest/max,0.0023239259,+0.002
+B,30%,GS 12 < 0 from (h),30/closedloop_k1/onset_h,1,1
+B,50%,"Kalman - Alg. 1, min",50/Kalman - Alg. 1/min,0.0001880247,+0.000
+B,50%,"Kalman - Alg. 1, max",50/Kalman - Alg. 1/max,0.0203794074,+0.020
+B,50%,"Age-decayed EMA - Alg. 1, min",50/Age-decayed EMA - Alg. 1/min,0.0000548519,+0.000
+B,50%,"Age-decayed EMA - Alg. 1, max",50/Age-decayed EMA - Alg. 1/max,0.0210476296,+0.021
+B,50%,"Age-decayed EMA - Kalman, min",50/Age-decayed EMA - Kalman/min,-0.0002439012,-0.000
+B,50%,"Age-decayed EMA - Kalman, max",50/Age-decayed EMA - Kalman/max,0.0024155556,+0.002
+B,50%,"GS 17 - Alg. 1, maximum, training bounds",50/gs17_minmax-newest/max,-0.0133908519,-0.013
+B,50%,"GS 17 - Alg. 1, maximum, 5-95% bounds",50/gs17_q05_95-newest/max,-0.0115431481,-0.012
+B,50%,GS 12 < 0 from (h),50/closedloop_k1/onset_h,1,1

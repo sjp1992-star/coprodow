@@ -1,0 +1,41 @@
+{
+  "BiLSTM": {
+    "best_inner_val_r2": 0.6449,
+    "median_seconds_per_trial": 265.4,
+    "n_trials": 15,
+    "params": {
+      "batch_size": 128,
+      "dropout": 0.3178032718438943,
+      "hidden": 128,
+      "lr": 0.0001245365375442331,
+      "num_layers": 1
+    },
+    "study_seconds": 4787.2
+  },
+  "GRU": {
+    "best_inner_val_r2": 0.67747,
+    "median_seconds_per_trial": 71.2,
+    "n_trials": 15,
+    "params": {
+      "batch_size": 128,
+      "dropout": 0.256897699120728,
+      "hidden": 32,
+      "lr": 0.000604576136089787,
+      "num_layers": 1
+    },
+    "study_seconds": 1783.9
+  },
+  "LSTM": {
+    "best_inner_val_r2": 0.62185,
+    "median_seconds_per_trial": 131.0,
+    "n_trials": 15,
+    "params": {
+      "batch_size": 128,
+      "dropout": 0.1849378345686582,
+      "hidden": 32,
+      "lr": 0.0014293584268844548,
+      "num_layers": 1
+    },
+    "study_seconds": 2299.9
+  }
+}

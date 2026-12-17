@@ -1,0 +1,13 @@
+Figure 4 (fig_feature_value_v3b): change in deployed R2 versus all features, mean over five classical bases, Dow and FCC 2%
+checked against the printed table: 72 cells (value and interval or range, 3 decimals, stars)
+mean gap (h): Dow 9.542, FCC 2% 8.547
+x-axis -0.105 to +0.085; intervals drawn from -0.10; cut: Corr. top-k FCC (to -0.1421); Mutual info. FCC (to -0.1414); Tree importance FCC (to -0.1223)
+selector: Dow change [95% interval] | FCC 2% change [95% interval]
+LASSO: +0.0124 [-0.0034, +0.0287] | +0.0057 [-0.0003, +0.0113]
+Prune+LASSO: +0.0103 [-0.0073, +0.0297] | +0.0027 [-0.0059, +0.0096]
+Stability: +0.0005 [-0.0154, +0.0138] | -0.0030 [-0.0182, +0.0105]
+KIV stability: +0.0014 [-0.0122, +0.0131] | -0.0042 [-0.0194, +0.0069]
+Collinearity prune: -0.0501 [-0.0997, +0.0069] | -0.0044 [-0.0135, +0.0035]
+Corr. top-k: +0.0255 [-0.0072, +0.0587] | -0.0646 [-0.1421, -0.0237]
+Mutual info.: +0.0229 [-0.0314, +0.0676] | -0.0644 [-0.1414, -0.0232]
+Tree importance: -0.0075 [-0.0337, +0.0126] | -0.0500 [-0.1223, -0.0118]

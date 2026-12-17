@@ -1,0 +1,73 @@
+key,printed,value,definition
+fcc_age_0.5_1h_mse_increase_pct,23,22.8219595739,"FCC, all levels pooled: increase in mean squared error over persistence at 0.5-1 h of age (%)"
+fcc_age_0.5_1h_mse_increase_lo_pct,9,8.5276606045,"its 95% interval, lower end (%)"
+fcc_age_0.5_1h_mse_increase_hi_pct,39,39.2921462888,"its 95% interval, upper end (%)"
+fcc_age_2_4h_mse_reduction_pct,28,28.1129896548,"FCC, all levels pooled: reduction in mean squared error relative to persistence at 2-4 h (%)"
+fcc_age_2_4h_mse_reduction_lo_pct,12,11.7294348091,"its 95% interval, lower end (%)"
+fcc_age_2_4h_mse_reduction_hi_pct,40,39.7881024320,"its 95% interval, upper end (%)"
+fcc_age_8_16h_mse_reduction_pct,53,52.9519296232,"FCC, all levels pooled: reduction in mean squared error relative to persistence at 8-16 h (%)"
+fcc_age_8_16h_mse_reduction_lo_pct,35,35.2161252783,"its 95% interval, lower end (%)"
+fcc_age_8_16h_mse_reduction_hi_pct,64,63.7733247745,"its 95% interval, upper end (%)"
+fcc_age_16_64h_mse_reduction_min_pct,60,60.2854286023,"FCC, 16-32 h and 32-64 h bins: smaller reduction (%)"
+fcc_age_16_64h_mse_reduction_max_pct,64,63.5092516958,"FCC, 16-32 h and 32-64 h bins: larger reduction (%)"
+dow_native_age_4_16h_share_pct,82,81.5286624204,"Dow, native cadence: share of the scored assays with an age of 4-16 h (%)"
+dow_native_age_4_8h_mse_reduction_pct,32,31.8725970764,"Dow, native cadence: reduction in mean squared error relative to persistence at 4-8 h (%)"
+dow_native_age_4_8h_mse_reduction_lo_pct,4,3.7702996340,"its 95% interval, lower end (%)"
+dow_native_age_4_8h_mse_reduction_hi_pct,48,47.9819559032,"its 95% interval, upper end (%)"
+dow_native_age_8_16h_mse_reduction_pct,16,16.4355653911,"Dow, native cadence: reduction in mean squared error relative to persistence at 8-16 h (%)"
+dow_native_age_8_16h_mse_reduction_lo_pct,-3,-3.0080885698,"its 95% interval, lower end (%)"
+dow_native_age_8_16h_mse_reduction_hi_pct,34,33.8818335070,"its 95% interval, upper end (%)"
+dow_thin_age_4_8h_mse_reduction_pct,18,18.1838656501,"Dow, thinned schedules pooled (alpha-hat held): reduction at 4-8 h (%)"
+dow_thin_age_16_32h_mse_reduction_pct,43,43.4421501231,"Dow, thinned schedules pooled: reduction at 16-32 h (%)"
+dow_thin_age_16_32h_mse_reduction_lo_pct,31,30.8959216687,"its 95% interval, lower end (%)"
+dow_thin_age_16_32h_mse_reduction_hi_pct,52,52.1023797534,"its 95% interval, upper end (%)"
+dow_thin_age_32_128h_mse_reduction_near_pct,40,39.6030350865,"Dow, thinned schedules pooled: reduction at 32-64 h and 64-128 h, both within 35-45% (mean of the two given)"
+mr_persistence_max_reduction_pct,17,16.7260145610,largest reduction of the persistence error by mean-reverting persistence in any age bin with at least 1% of the scored steps (%)
+fcc_age_aware_added_16_64h_min_pp,3,3.4853257205,FCC 16-64 h: smallest gain of the age-aware rules over the EMA (percentage points)
+fcc_age_aware_added_16_64h_max_pp,8,7.9415431629,FCC 16-64 h: largest gain (percentage points)
+dow_thin_age_aware_added_8_128h_min_pp,3,2.6997396898,thinned Dow 8-128 h: smallest gain of the age-aware rules over the held EMA (pp)
+dow_thin_age_aware_added_8_128h_max_pp,13,12.5474121943,thinned Dow 8-128 h: largest gain (pp)
+dow_native_age_decayed_minus_ema,0.021,0.0213782137,Dow native: age-decayed EMA minus EMA
+dow_native_age_decayed_minus_ema_lo,0.001,0.0014216378,"its 95% interval, lower end"
+fcc_1pct_kalman_ou_minus_ema,0.017,0.0174149084,FCC 1%: Kalman (OU) minus EMA
+fcc_1pct_age_decayed_minus_ema,0.017,0.0174982018,FCC 1%: age-decayed EMA minus EMA
+fcc_3pct_up_age_aware_max_abs_diff,0.002,0.0021821612,FCC 3-50%: largest |difference| of either age-aware rule from the EMA
+dow_native_ema_minus_mr_persistence,0.038,0.0381798502,Dow native: EMA minus mean-reverting persistence
+dow_k6_ema_minus_mr_persistence,0.196,0.1961535318,"Dow, every sixth assay: held EMA minus mean-reverting persistence"
+fcc_10pct_ema_minus_mr_persistence,0.006,0.0062858994,FCC 10%: EMA minus mean-reverting persistence
+fcc_1pct_ema_minus_mr_persistence,0.151,0.1511555414,FCC 1%: EMA minus mean-reverting persistence
+dow_native_age_decayed_bases_better,9,9,Dow native: bases on which the age-decayed EMA beats the EMA
+dow_native_ar1_minus_ema,-0.002,-0.0018150756,Dow native: AR(1) minus EMA
+dow_native_ar1_minus_ema_lo,-0.042,-0.0421360946,"its 95% interval, lower end"
+dow_native_ar1_minus_ema_hi,+0.023,0.0230195228,"its 95% interval, upper end"
+dow_k6_ar1_r2,0.617,0.6172433356,"Dow, every sixth assay: AR(1) mean R^2"
+dow_k6_ema_r2,0.587,0.5872391618,"Dow, every sixth assay: held EMA mean R^2"
+dow_thin_ar1_minus_ema_min,+0.009,0.0086611750,"thinned Dow: AR(1) minus held EMA, smallest"
+dow_thin_ar1_minus_ema_max,+0.031,0.0308210514,"thinned Dow: AR(1) minus held EMA, largest"
+dow_k3_huber_ar1_minus_ema,0.026,0.0261628614,"Dow, every third assay: Huber AR(1) minus held EMA (interval excludes zero)"
+dow_k4_huber_ar1_minus_ema,0.027,0.0266574038,"Dow, every fourth assay: Huber AR(1) minus held EMA (interval excludes zero)"
+dow_k6_huber_ar1_minus_ema,0.040,0.0397607129,"Dow, every sixth assay: Huber AR(1) minus held EMA (interval excludes zero)"
+fcc_20pct_up_max_gain_over_persistence_bound,0.002,0.0013099925,FCC 20-50%: largest gain of any rule over persistence (printed as the bound 0.002)
+dow_thin_persistence_k1,0.681,0.6811378364,"persistence R^2, every assay returned"
+dow_thin_persistence_k6,0.308,0.3083193573,"persistence R^2, every sixth assay returned"
+dow_thin_gap_mean_k1_h,9.5,9.5422647528,"mean gap between returned assays, every assay (h)"
+dow_thin_gap_mean_k6_h,57.3,57.3461538462,"mean gap between returned assays, every sixth assay (h)"
+dow_thin_ema_k1,0.791,0.7913030371,"corrected HistGBDT R^2, every assay"
+dow_thin_ema_k6,0.695,0.6948260766,"corrected HistGBDT R^2, every sixth assay"
+dow_thin_scored_k2,314,314,assays scored with every second assay returned
+dow_thin_max_mse_reduction_pct,56,55.8793604237,largest reduction in mean squared error over persistence in the thinning table (%)
+dow_hgb_ema_r2,0.791,0.7913000000,"HistGBDT, training-calibrated EMA R^2 (628 assays, three seeds)"
+dow_hgb_constK083_r2,0.777,0.7773800000,"HistGBDT, constant-gain OBL K = 0.83, R^2"
+dow_hgb_constK074_r2,0.784,0.7841000000,"HistGBDT, constant-gain OBL K = 0.74, R^2"
+dow_hgb_level_rules_min,0.681,0.6806000000,"HistGBDT: lowest of persistence, static base and decreasing gain"
+dow_hgb_level_rules_max,0.682,0.6816700000,"HistGBDT: highest of persistence, static base and decreasing gain"
+dow_classical_constK_below_ema_min,0.001,0.0011400000,classical bases: smallest amount by which a constant gain trails the EMA
+dow_classical_constK_below_ema_max,0.021,0.0208700000,classical bases: largest amount
+dow_networks_constK_within_0.025_count,5,5,networks on which both constant gains stay within 0.025 of the EMA (KSF-Net too)
+dow_lstm_patchtst_transformer_constK_above_ema_min,0.045,0.0452266667,"LSTM, PatchTST, Transformer: smallest amount by which a constant gain beats the EMA"
+dow_lstm_patchtst_transformer_constK_above_ema_max,0.106,0.1063733333,and the largest
+dow_lstm_patchtst_transformer_low_alpha_min,0.05,0.0500000000,their alpha-hat in the seeds where it is below 0.5: lowest
+dow_lstm_patchtst_transformer_low_alpha_max,0.20,0.2000000000,and highest
+dow_networks_n_oof,238,238,"out-of-fold residuals that select alpha-hat for LSTM, PatchTST and Transformer (early-stopping tail)"
+dow_bases_beating_persistence,15,15,corrected bases (of 18) with a lower mean squared error than persistence (point estimates)
+dow_bases_not_beating_persistence,Transformer;Ridge;DLinear,3,the others
